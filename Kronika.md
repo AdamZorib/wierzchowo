@@ -166,7 +166,7 @@ Niemcy jeździli do Prus Wschodnich przez Polskę. 26 marca 1927 roku oba kraje
 
 Tekst niemiecki i polski obok siebie. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
-Kto jechał bez przerwy z Wierzchowa do Malborka, nie potrzebował paszportu. W Polsce wsiadać i wysiadać można było tylko w Chojnicach i Tczewie. A kto chciał jechać dalej, nie mógł tam nawet zejść na peron. Niczego nie wolno było też podawać przez okno. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372) Zwykłego podróżnego sprawdzano dwa razy: najpierw w Wierzchowie, a dwanaście kilometrów dalej w Chojnicach. [35](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607)
+Kto jechał bez przerwy z Wierzchowa do Malborka, nie potrzebował paszportu. W Polsce wsiadać i wysiadać można było tylko w Chojnicach i Tczewie. A kto chciał jechać dalej, nie mógł tam nawet zejść na peron. Niczego nie wolno było też podawać do pociągu ani z pociągu. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372) Zwykłego podróżnego sprawdzano dwa razy: najpierw w Wierzchowie, a dwanaście kilometrów dalej w Chojnicach. [35](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607)
 
 Węzeł kolejowy w Chojnicach został w Polsce. Niemcy zbudowali więc objazd: tor z Wierzchowa do [Brzeźna](https://adamzorib.github.io/brzezno/). [34](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
 
