@@ -342,6 +342,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1925 | 609 | Pięć lat po powstaniu granicy. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html) |
 | 1933 | 590 | Spis powszechny. Cała gmina. [58](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 618 | 145 gospodarstw domowych. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) |
+| 2002 | 331 | Spis powszechny, sama wieś. Dworzec osobno: 751. [59](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
+| 2021 | 270 | Spis powszechny, sama wieś. Dworzec osobno: 579. [59](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
 | 2025 | 302 | Sama wieś. Dworzec osobno: 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) |
 
 ### Imiona i nazwiska
@@ -370,7 +372,7 @@ W niemieckich wykazach szukaj zestawu *Firchau, Kreis Schlochau*. Osadę przy t
 
 W 1910 roku katolicy ze wsi należeli do parafii w Debrznie, po niemiecku Preußisch Friedland. Ewangelicy ze wsi należeli do Starego Gronowa, po niemiecku Grunau. Ewangelicy z dworca należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był na miejscu. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [59](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -642,7 +644,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 58. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Firchau: 1925: 530, 1933: 590, 1939: 618. — Sprawdzono ze źródłem · XII 2026
 
-59. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+59. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) · PL  
+   Mieszkańcy w spisach powszechnych: 331 w 2002 roku i 270 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
