@@ -46,7 +46,7 @@ Młynarz płacił też wsi pięć grzywien rocznie. Były na wypadek wojny, żeb
 
 ### Jeden z szesnastu
 
-Potem przyszła wojna ze Szwedami. W 1664 roku, cztery lata po niej, urzędnicy zapisali: „Gburów bywało 16, teraz tylko jeden i dwóch połgburków”. Było jeszcze dwóch sołtysów. Trzej ogrodnicy mieszkali w chałupach po gospodarzach. Gęsi, kur ani jaj nikt nie oddawał, „dla ubóstwa”. Z trzech karczem została jedna. Przy kościele stoi jedno słowo: „pusty”. [43](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W latach 1655–1660 trwała wojna ze Szwedami. W 1664 roku, cztery lata po niej, urzędnicy zapisali: „Gburów bywało 16, teraz tylko jeden i dwóch połgburków”. Było jeszcze dwóch sołtysów. Trzej ogrodnicy mieszkali w chałupach po gospodarzach. Gęsi, kur ani jaj nikt nie oddawał, „dla ubóstwa”. Z trzech karczem została jedna. Przy kościele stoi jedno słowo: „pusty”. [43](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz tylko jeden”](assets/wies1664.webp)
 
