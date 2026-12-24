@@ -70,6 +70,10 @@ Georg Jeschke urodził się w Wierzchowie w 1808 roku. [31](https://polona.pl
 
 Jako proboszcz w Tucholi walczył z pijaństwem. Tam ciężko zachorował na płuca. Lekarz napisał do biskupa, że Jeschkego „nie ma już wśród żywych”. W Pelplinie odprawiono za niego mszę żałobną. Jeschke po pół roku wyzdrowiał. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
+![„Nie ma go już wśród żywych”](assets/jeschke1881.webp)
+
+Nekrolog biskupa Jeschkego w gazecie „Germania”. Słowa lekarza są w szóstym wierszu. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+
 W 1856 roku sam został biskupem pomocniczym. Zmarł w 1881 roku. Dzień wcześniej zasłabł pod koniec mszy we własnej kaplicy. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
 ## 1871–1918 · Dworzec na dwóch gruntach
@@ -85,6 +89,10 @@ Urzędowe pismo o tym, dokąd mieszkańcy stacji mają chodzić do kościoła. 
 ### 20 marca 1875
 
 Tego dnia na stacji zderzyły się dwa pociągi towarowe. Lokomotywa i kilka wagonów wypadły z szyn. Pięciu kolejarzy odniosło rany. [17](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255) Pisała o tym gazeta w dalekim Lipsku.
+
+![„Wypadki”](assets/zderzenie1875.webp)
+
+Notatka z tygodnika wydawanego w Lipsku. [17](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255)
 
 ### Dwie osady
 
@@ -118,7 +126,11 @@ Kto jechał bez przerwy z Wierzchowa do Malborka, nie potrzebował paszportu. W
 
 ### Nowy kościół
 
-Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano. Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Zdjęcie starego kościoła zachowało się w albumie z 1927 roku. [29](https://polona.pl/preview/ee21c10f-3cc7-4dd9-bfbc-b10c25afdd0c)
+Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano. Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+
+![Stary kościół](assets/kosciol1927.webp)
+
+Fotografia z albumu wydanego tuż przed budową nowego kościoła. [29](https://polona.pl/preview/ee21c10f-3cc7-4dd9-bfbc-b10c25afdd0c)
 
 ### Kanclerz na peronie
 
@@ -167,6 +179,10 @@ W 2009 roku Dom Dziecka przeniósł się do Człuchowa. [44](https://bibliotek
 ### Dziś
 
 W 2025 roku wieś miała 302 mieszkańców, a Dworzec 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Osada przy torach jest dziś większa od wsi, od której wzięła nazwę.
+
+![Stacja dzisiaj](assets/dzisstacja.webp)
+
+28 czerwca 2024 roku. Fot. Stiopa, CC BY 4.0, zdjęcie zmniejszono. [46](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg)
 
 ## Kalendarium
 
@@ -273,7 +289,7 @@ W niemieckich wykazach szukaj zestawu *Firchau, Kreis Schlochau*. Osadę przy t
 
 W 1910 roku katolicy ze wsi należeli do parafii w Debrznie, po niemiecku Preußisch Friedland. Ewangelicy ze wsi należeli do Starego Gronowa, po niemiecku Grunau. Ewangelicy z dworca należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był na miejscu. [21](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [46](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [47](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -506,7 +522,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 45. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) · PL  
    „Nasze parafie”: historia parafii i rozmowa z proboszczem Zenonem Machem. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+46. [Stiopa, zdjęcie „Wierzchowo Człuchowskie”, 28 czerwca 2024, Wikimedia Commons, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg) · PL  
+   Pociąg przy peronie stacji Wierzchowo Człuchowskie. — Sprawdzono ze źródłem · XII 2026
+
+47. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

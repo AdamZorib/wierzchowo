@@ -23,5 +23,5 @@ Skrypty korzystają ze standardowej biblioteki Pythona 3.
 
 ## Źródła i prawa do materiałów
 
-- Okładka: Wierzchowo i jego dworzec na mapie 1:25 000 z 1935 roku.
+- Okładka: Wierzchowo z powietrza, fot. GCZ94CA, CC BY-SA 4.0.
 - Pochodzenie pozostałych materiałów podano w podpisach i wykazie źródeł. Przy dalszym wykorzystaniu zachowaj podpisy i sprawdź warunki właściwe dla danego materiału. Licencje krojów pisma znajdują się w katalogu `assets`.

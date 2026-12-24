@@ -14,7 +14,7 @@ function show(title,html,wide=false){
 }
 one('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
-one('#credit').onclick=()=>show('Ilustracja na okładce',"<img src=\"assets/krajobraz.webp\" style=\"width:100%;height:auto\" alt=\"Wycinek mapy z 1935 roku\"><p>Firchau i dworzec na mapie 1∶25 000 z 1935 roku. Wolnego zdjęcia wsi jeszcze nie mamy. Jeśli masz własne i chcesz je udostępnić, chętnie je tu pokażemy.</p><a href=\"http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg\">Zobacz całą mapę →</a>",true);
+one('#credit').onclick=()=>show('Ilustracja na okładce',"<img src=\"assets/krajobraz.webp\" style=\"width:100%;height:auto\" alt=\"Wierzchowo z powietrza\"><p>Wierzchowo z powietrza, 11 czerwca 2017 roku. Fot. GCZ94CA, Wikimedia Commons, CC BY-SA 4.0. Zdjęcie przycięto i zmniejszono.</p><a href=\"https://commons.wikimedia.org/wiki/File:Wierzchowo.jpg\">Zobacz całe zdjęcie →</a>",true);
 const filters=all('[data-filter]'),sources=all('#zrodla li');
 const refsearch=one('#refsearch'),matches=one('#matches');
 let category='ALL';
