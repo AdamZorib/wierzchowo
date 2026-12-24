@@ -18,7 +18,7 @@ Druk z 1921 roku. „Von erbarn altsessenen luten” znaczy „od czcigodnych,
 
 Wieś miała 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Cztery dostał pleban, „wszystkim wiernym duszom ku pociesze”. Od każdego czynszowego łanu trzeba było oddać pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna), dwie kury, owies i trzy dni pracy przy sianie. Sołtys mógł łowić ryby za własnym podwórzem, wędką albo saczkiem. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi sędzia Kunke Zcenge. Wśród świadków był Rudiger z Lessin, pisarz komtura. Był chyba także plebanem w sąsiednim Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi sędzia Kunke Zcenge. Wśród świadków był Rudiger z Lessin, pisarz komtura. Był chyba także plebanem w sąsiednim [Bukowie](https://adamzorib.github.io/bukowo/). [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Woda przerwała groblę
 
@@ -112,7 +112,9 @@ Notatka z tygodnika wydawanego w Lipsku. [18](https://www.digitale-sammlungen.
 
 ### Nauczyciel Esch
 
-W 1872 roku nauczyciel Esch dostał od króla order. [14](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262) Dwa lata później w Wierzchowie zaczął działać urząd stanu cywilnego. Zapisywano w nim narodziny, śluby i zgony także z Bukowa. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+W 1872 roku nauczyciel Esch dostał od króla order. [14](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262) Piętnaście lat później uczył tu Adalbert Esch. Miał 107 uczniów i żadnej pomocy. W roku orderu miał dopiero 24 lata, więc nagrodzono raczej kogoś starszego, może jego ojca. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
+
+W 1874 roku w Wierzchowie zaczął działać urząd stanu cywilnego. Zapisywano w nim narodziny, śluby i zgony także z Bukowa. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 ### Dwie osady
 
@@ -166,7 +168,7 @@ Tekst niemiecki i polski obok siebie. [23](https://www.digitale-sammlungen.de/d
 
 Kto jechał bez przerwy z Wierzchowa do Malborka, nie potrzebował paszportu. W Polsce wsiadać i wysiadać można było tylko w Chojnicach i Tczewie. A kto chciał jechać dalej, nie mógł tam nawet zejść na peron. Niczego nie wolno było też podawać przez okno. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372) Zwykłego podróżnego sprawdzano dwa razy: najpierw w Wierzchowie, a dwanaście kilometrów dalej w Chojnicach. [35](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607)
 
-Węzeł kolejowy w Chojnicach został w Polsce. Niemcy zbudowali więc objazd: tor z Wierzchowa do Brzeźna. [34](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
+Węzeł kolejowy w Chojnicach został w Polsce. Niemcy zbudowali więc objazd: tor z Wierzchowa do [Brzeźna](https://adamzorib.github.io/brzezno/). [34](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
 
 ### Szkoła dla wszystkich
 
@@ -340,10 +342,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 454 | 303 katolików, 151 ewangelików. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 383 | 374 osoby mówiły po niemiecku, 9 po polsku. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
 | 1925 | 609 | Pięć lat po powstaniu granicy. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html) |
-| 1933 | 590 | Spis powszechny. Cała gmina. [58](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 590 | Spis powszechny. Cała gmina. [59](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 618 | 145 gospodarstw domowych. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) |
-| 2002 | 331 | Spis powszechny, sama wieś. Dworzec osobno: 751. [59](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
-| 2021 | 270 | Spis powszechny, sama wieś. Dworzec osobno: 579. [59](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
+| 2002 | 331 | Spis powszechny, sama wieś. Dworzec osobno: 751. [60](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
+| 2021 | 270 | Spis powszechny, sama wieś. Dworzec osobno: 579. [60](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
 | 2025 | 302 | Sama wieś. Dworzec osobno: 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) |
 
 ### Imiona i nazwiska
@@ -372,7 +374,7 @@ W niemieckich wykazach szukaj zestawu *Firchau, Kreis Schlochau*. Osadę przy t
 
 W 1910 roku katolicy ze wsi należeli do parafii w Debrznie, po niemiecku Preußisch Friedland. Ewangelicy ze wsi należeli do Starego Gronowa, po niemiecku Grunau. Ewangelicy z dworca należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był na miejscu. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -418,7 +420,7 @@ W 1874 roku miało z Wierzchowem wspólny urząd stanu cywilnego. [17](https:
 
 Od 1635 roku tutejsi młynarze mieli mleć ludziom stamtąd za połowę zapłaty. [42](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Wierzchowie z mapy
 
@@ -641,13 +643,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 57. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 30 „Firchau”: 372 osoby, 44 domy, w tym Bruchmühle 30 i dworzec 29 osób; w 1867 roku 314 osób. — Odczyt ze skanu · XII 2026
 
-58. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+58. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) · DE  
+   S. 124, nr 19: jednoklasowa szkoła katolicka, 107 uczniów, nauczyciel Adalbert Esch, ur. 4 I 1848, seminarium w Kościerzynie 1869. — Odczyt ze skanu · XII 2026
+
+59. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Firchau: 1925: 530, 1933: 590, 1939: 618. — Sprawdzono ze źródłem · XII 2026
 
-59. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) · PL  
+60. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 331 w 2002 roku i 270 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
