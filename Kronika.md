@@ -415,7 +415,7 @@ W 1874 roku miało z Wierzchowem wspólny urząd stanu cywilnego. [17](https:
 
 Od 1635 roku tutejsi młynarze mieli mleć ludziom stamtąd za połowę zapłaty. [42](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**Kroniki okolicy** [Dębnica](https://adamzorib.github.io/debnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Wierzchowie z mapy
 
