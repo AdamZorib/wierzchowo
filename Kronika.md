@@ -60,7 +60,7 @@ W 1695 roku w dzwonnicy wisiały trzy dzwony. Ksiądz przyjeżdżał co drug�
 
 ## 1772–1871 · Msza za żywego
 
-W 1773 roku wieś miała 113 mieszkańców. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) W 1868 roku było ich 295. [38](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) W 1813 roku przechodzili tędy żołnierze wracający spod Moskwy. Przynieśli zarazę. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+W 1773 roku wieś miała 113 mieszkańców. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) W grudniu 1867 roku było ich 314, a cztery lata później 372, razem z młynem i dworcem. [57](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) W 1813 roku przechodzili tędy żołnierze wracający spod Moskwy. Przynieśli zarazę. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ![Dwa młyny i klasztor](assets/mapa17961802.webp)
 
@@ -202,9 +202,9 @@ To relacja sprawcy, pisana dla przełożonych. Kolejarza z Chojnic, który nie 
 
 ### Luty 1945
 
-20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i Dębnicy ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i [Dębnicy](https://adamzorib.github.io/debnica/) ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
-Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, Słupi i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
+Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, [Słupi](https://adamzorib.github.io/slupia/) i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
 
 ## Od 1945 · Zapas na sto lat
 
@@ -300,9 +300,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 III 1927** — Umowa o pociągach przez Polskę. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
-**I 1931** — Kanclerz Brüning na peronie. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
-
 **1930** — Nowy kościół jest gotowy i poświęcony. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+
+**I 1931** — Kanclerz Brüning na peronie. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
 
 **1 IX 1939** — Pociąg pancerny atakuje dworzec w Chojnicach. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/)
 
@@ -332,7 +332,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 113 | Kataster po rozbiorze. Większość to katolicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) |
 | 1789 | 19 dymów | Domy z kominem. [39](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) |
-| 1868 | 295 | Sama wieś. 194 katolików, 101 ewangelików. [38](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) |
+| przed 1867 | 295 | Sama wieś. 194 katolików, 101 ewangelików. Druk z 1868 roku. [38](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) |
+| 1867 | 314 | Cała gmina. [57](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 372 | 44 domy. We wsi 313 osób, w młynie 30, na dworcu 29. 197 katolików, 175 ewangelików. [57](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 445 | 275 katolików, 170 ewangelików. Na dworcu 84 osoby. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 492 | 308 katolików, 184 ewangelików. [20](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 454 | 303 katolików, 151 ewangelików. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
@@ -367,7 +369,7 @@ W niemieckich wykazach szukaj zestawu *Firchau, Kreis Schlochau*. Osadę przy t
 
 W 1910 roku katolicy ze wsi należeli do parafii w Debrznie, po niemiecku Preußisch Friedland. Ewangelicy ze wsi należeli do Starego Gronowa, po niemiecku Grunau. Ewangelicy z dworca należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był na miejscu. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [57](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [58](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -413,7 +415,7 @@ W 1874 roku miało z Wierzchowem wspólny urząd stanu cywilnego. [17](https:
 
 Od 1635 roku tutejsi młynarze mieli mleć ludziom stamtąd za połowę zapłaty. [42](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Dębnica](https://adamzorib.github.io/debnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Wierzchowie z mapy
 
@@ -633,7 +635,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 56. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
    S. 209. 20 lutego 1945 roku dywizja zajmuje linię Wierzchowo–Bukowo–Debrzno — Sprawdzono ze źródłem · XII 2026
 
-57. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+57. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 30 „Firchau”: 372 osoby, 44 domy, w tym Bruchmühle 30 i dworzec 29 osób; w 1867 roku 314 osób. — Odczyt ze skanu · XII 2026
+
+58. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
