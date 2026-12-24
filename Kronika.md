@@ -8,59 +8,59 @@ Są dwa Wierzchowa. Stara wieś leży nad strugą, w gminie Człuchów. Dwa kil
 
 ### Heyne od wdowy
 
-Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) obiecał pierwszemu sołtysowi ziemię i prawa. O dokumencie nikt nie wspomina. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) obiecał pierwszemu sołtysowi ziemię i prawa. O dokumencie nikt nie wspomina. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-22 lipca 1372 roku następny komtur postanowił to naprawić. Zapytał ludzi, którzy żyli tu najdłużej. Oni wiedzieli, co obiecano. Na ich słowo dał przywilej sołtysowi Heynemu, zwanemu „od wdowy”. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+22 lipca 1372 roku inny komtur, Heinrich von Grobitz, to naprawił. Co obiecano, dowiedział się od ludzi, którzy żyli tu najdłużej. Na ich słowo dał przywilej sołtysowi Heynemu, zwanemu „od wdowy”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![Przywilej dla Heynego](assets/przywilej1372.webp)
 
-Druk z 1921 roku. „Von erbarn altsessenen luten” znaczy „od czcigodnych, dawno osiadłych ludzi”. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Druk z 1921 roku. „Von erbarn altsessenen luten” znaczy „od czcigodnych, dawno osiadłych ludzi”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Wieś miała 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Cztery dostał pleban, „wszystkim wiernym duszom ku pociesze”. Od każdego czynszowego łanu trzeba było oddać pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna), dwie kury, owies i trzy dni pracy przy sianie. Sołtys mógł łowić ryby za własnym podwórzem, wędką albo saczkiem. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś miała 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Cztery dostał pleban, „wszystkim wiernym duszom ku pociesze”. Od każdego czynszowego łanu trzeba było oddać pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna), dwie kury, owies i trzy dni pracy przy sianie. Sołtys mógł łowić ryby za własnym podwórzem, wędką albo saczkiem. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Spisano też granice, wieś po wsi, aż do jeziora. Wśród świadków był Rudiger, pisarz komtura i zarazem pleban w sąsiednim Bukowie. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi sędzia Kunke Zcenge. Wśród świadków był Rudiger z Lessin, pisarz komtura. Był chyba także plebanem w sąsiednim Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Woda przerwała groblę
 
 ### Kościół i karczma
 
-W 1570 roku wieś miała kościół, karczmę i 60 łanów. Dziewięć stało pustych. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) Drewniany kościół świętej Anny zbudowano podobno w 1546 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+W 1570 roku wieś miała kościół, karczmę i 60 łanów. Dziewięć stało pustych. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) Drewniany kościół świętej Anny zbudowano podobno w 1546 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 ### Trzy lata bez młyna
 
-Około 1606 roku woda przerwała groblę przy młynie nad jeziorem Mąkowo. Właściciel nie żył. Młyn niszczał prawie trzy lata. 20 maja 1609 roku odbudowy podjął się Joannes Bonin, młynarz z Wierzchowa. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Około 1606 roku woda przerwała groblę przy młynie nad jeziorem Mąkowo. Właściciel nie żył. Młyn niszczał prawie trzy lata. 20 maja 1609 roku odbudowy podjął się Joannes Bonin, młynarz z Wierzchowa. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![„Woda przerwała groblę”](assets/mlyn1609.webp)
 
-Pismo dla młynarza Bonina, druk z 1935 roku. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Pismo dla młynarza Bonina, druk z 1935 roku. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-W zamian chłopi z czterech wsi mieli mleć tylko w tutejszych młynach. Bonin miał za to żywić zamkowe psy myśliwskie i co roku utuczyć wieprza. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W zamian chłopi z czterech wsi mieli mleć tylko w tutejszych młynach. Bonin miał za to żywić zamkowe psy myśliwskie i co roku utuczyć wieprza. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Pismo potwierdził w Warszawie król Zygmunt III. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Pismo potwierdził w Warszawie król Zygmunt III. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Dniem i nocą
 
-Drugi młyn stał we wsi. W 1622 roku objął go Christoff Bonin. Wieś musiała mu pomagać, kiedy przychodziła wielka woda. Ludzie mieli stawać przy grobli „za dnia i w nocy, ilekroć trzeba”. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Drugi młyn nazywano wierzchowskim. W 1622 roku starosta zatwierdził w nim Christoffa Bonina. Wieś musiała mu pomagać, kiedy przychodziła wielka woda. Ludzie mieli stawać przy grobli „za dnia i w nocy, ilekroć trzeba”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Młynarz płacił też wsi pięć grzywien rocznie. Były na wypadek wojny, żeby wieś mogła wystawić żołnierza. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Młynarz płacił też wsi pięć grzywien rocznie. Były na wypadek wojny, żeby wieś mogła wystawić żołnierza. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Jeden z szesnastu
 
-Wojna przyszła. W 1664 roku urzędnicy zapisali: „Gburów bywało 16, teraz tylko jeden i dwóch połgburków”. Trzej ogrodnicy mieszkali w chałupach po gospodarzach. Gęsi, kur ani jaj nikt nie oddawał, „dla ubóstwa”. Z trzech karczem została jedna. Przy kościele stoi jedno słowo: „pusty”. [42](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Potem przyszła wojna ze Szwedami. W 1664 roku, cztery lata po niej, urzędnicy zapisali: „Gburów bywało 16, teraz tylko jeden i dwóch połgburków”. Było jeszcze dwóch sołtysów. Trzej ogrodnicy mieszkali w chałupach po gospodarzach. Gęsi, kur ani jaj nikt nie oddawał, „dla ubóstwa”. Z trzech karczem została jedna. Przy kościele stoi jedno słowo: „pusty”. [43](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz tylko jeden”](assets/wies1664.webp)
 
-Opis wsi po wojnie, wydanie z 1938 roku. Ostatnie słowo o kościele: „pusty”. [42](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Opis wsi po wojnie, wydanie z 1938 roku. Ostatnie słowo o kościele: „pusty”. [43](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Młyn jednak działał. Prowadził go Jerzy Bonin i tuczył dla zamku już dwa wieprze. Drugi młyn był w ruinie. Odbudowywał go właśnie Jan Wysocki. [42](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Młyn jednak działał. Prowadził go Jerzy Bonin. Miał tuczyć dla zamku dwa wieprze. Drugi młyn był w ruinie. Odbudowywał go właśnie Jan Wysocki. [43](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Ksiądz co drugą niedzielę
 
-W 1695 roku w dzwonnicy wisiały trzy dzwony. Ksiądz przyjeżdżał co drugą niedzielę. Gospodarze, którzy dzierżawili kościelną ziemię, dawali mu żyto i gęsi. Jeździli też z wozem do Gdańska. [36](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) Kiedy księdza brakowało, przychodzili zakonnicy z Zamartego. [5](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+W 1695 roku w dzwonnicy wisiały trzy dzwony. Ksiądz przyjeżdżał co drugą niedzielę. Gospodarze, którzy dzierżawili kościelną ziemię, dawali mu żyto i gęsi. Jeździli też z wozem do Gdańska. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) Kiedy księdza brakowało, przychodzili zakonnicy z Zamartego. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ## 1772–1871 · Msza za żywego
 
-W 1773 roku wieś miała 113 mieszkańców. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) W 1868 roku było ich 295. [37](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) W 1813 roku przechodzili tędy żołnierze wracający spod Moskwy. Przynieśli zarazę. [5](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+W 1773 roku wieś miała 113 mieszkańców. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) W 1868 roku było ich 295. [38](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) W 1813 roku przechodzili tędy żołnierze wracający spod Moskwy. Przynieśli zarazę. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ![Dwa młyny i klasztor](assets/mapa17961802.webp)
 
@@ -68,7 +68,7 @@ Firchau i Bruchmühle, a za wodą klasztor w Jakobsdorfie, dziś Zamarte. [29
 
 ### Chałupa i młyn
 
-W 1832 roku na sprzedaż poszło wolne sołectwo Gottlieba Hellera. Wyceniono je na 950 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [11](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) W 1836 roku sąd ogłosił sprzedaż domu Daniela Schütta, razem ze stodołą i ogrodem. Ten był wart 61 talarów. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) Jedenaście lat później na sprzedaż poszedł młyn Ernsta Rosenowa. Był wart 20 475 talarów. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) Za taką sumę można by kupić ponad trzysta chałup Schütta.
+W 1834 roku w człuchowskiej gospodzie „Pod Komturem” licytowano prawo do polowania na polach wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) Dwa lata wcześniej na sprzedaż poszło wolne sołectwo Gottlieba Hellera. Wyceniono je na 950 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) W 1836 roku sąd ogłosił sprzedaż domu Daniela Schütta, razem ze stodołą i ogrodem. Ten był wart 61 talarów. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) Jedenaście lat później na sprzedaż poszedł młyn Ernsta Rosenowa. Był wart 20 475 talarów. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) Za taką sumę można by kupić ponad trzysta chałup Schütta.
 
 ![Chałupa za 61 talarów](assets/chalupa1836.webp)
 
@@ -80,17 +80,17 @@ Ogłoszenie o sprzedaży młyna Rosenowa. [13](https://www.digitale-sammlungen.
 
 ### Georg Jeschke
 
-Georg Jeschke urodził się w Wierzchowie w 1808 roku. [36](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) Rodzice byli chłopami. Chodził do wiejskiej szkoły, potem do gimnazjum w Chojnicach i na uniwersytet we Wrocławiu. Został księdzem. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+Georg Jeschke urodził się w Wierzchowie w 1808 roku. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) Rodzice byli chłopami. Chodził do wiejskiej szkoły, potem do gimnazjum w Chojnicach i na uniwersytet we Wrocławiu. Został księdzem. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
-Jako proboszcz w Tucholi walczył z „zarazą wódki”. Tam ciężko zachorował na płuca. Lekarz napisał do biskupa, że Jeschkego „nie ma już wśród żywych”. W Pelplinie odprawiono za niego mszę żałobną. Jeschke po pół roku wyzdrowiał. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+Jako proboszcz w Tucholi walczył z „zarazą wódki”. Tam ciężko zachorował na płuca. Lekarz napisał do biskupa, że Jeschkego „nie ma już wśród żywych”. W Pelplinie odprawiono za niego mszę żałobną. Jeschke po pół roku wyzdrowiał. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
 ![„Nie ma go już wśród żywych”](assets/jeschke1881.webp)
 
-Nekrolog biskupa Jeschkego w gazecie „Germania”. Słowa lekarza są w szóstym wierszu. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+Nekrolog biskupa Jeschkego w gazecie „Germania”. Słowa lekarza stoją w cudzysłowie, w siódmym wierszu. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
-W 1856 roku sam został biskupem pomocniczym. W Pelplinie zaczął budować dom dla chorych i dziewcząt. Od króla dostał trzy ordery. Potem państwo pokłóciło się z Kościołem i w 1875 roku wstrzymało mu pensję. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+W 1856 roku sam został biskupem pomocniczym. W Pelplinie zaczął budować dom dla chorych i dziewcząt. Od króla dostał trzy ordery. Potem państwo pokłóciło się z Kościołem i w 1875 roku wstrzymało mu pensję. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
-Zmarł w 1881 roku. Dzień wcześniej zasłabł pod koniec mszy we własnej kaplicy. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+Zmarł w 1881 roku. Dzień wcześniej zasłabł pod koniec mszy we własnej kaplicy. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
 ## 1871–1918 · Dworzec na dwóch gruntach
 
@@ -100,7 +100,7 @@ Stację zbudowano między wsiami. Część budynków stanęła na ziemi Wierzcho
 
 ![Dworzec na dwóch gruntach](assets/stacja1874.webp)
 
-Urzędowe pismo o tym, dokąd mieszkańcy stacji mają chodzić do kościoła. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
+Urzędowe pismo o tym, dokąd ewangelicy ze stacji mają chodzić do kościoła. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
 
 ### 20 marca 1875
 
@@ -116,13 +116,13 @@ W 1872 roku nauczyciel Esch dostał od króla order. [14](https://www.digitale
 
 ### Dwie osady
 
-W 1885 roku na dworcu mieszkały 84 osoby, w siedmiu domach. Cała gmina miała 445 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Wieś żyła z rolnictwa oraz handlu zbożem i drewnem. [36](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
+W 1885 roku na dworcu mieszkały 84 osoby, w siedmiu domach. Cała gmina miała 445 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Wieś żyła z rolnictwa oraz handlu zbożem i drewnem. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
 
 ## 1918–1945 · Ostatnia stacja
 
 ### Nowa granica
 
-W 1920 roku Chojnice wróciły do Polski. Wierzchowo zostało w Niemczech, tuż przy granicy. [3](https://pl.wikipedia.org/wiki/Wierzchowo_Cz%C5%82uchowskie) Stację rozbudowano. Powstał urząd celny i domy dla pracowników. [5](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) Wieś szybko rosła: z 383 mieszkańców w 1910 roku do 609 w 1925. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
+W 1920 roku Chojnice wróciły do Polski. Wierzchowo zostało w Niemczech, tuż przy granicy. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) Stację rozbudowano. Powstał urząd celny i domy dla pracowników. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) Wieś szybko rosła: z 383 mieszkańców w 1910 roku do 609 w 1925. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
 
 ![Stacja, dom celny i pusta kartka](assets/mapa1935.webp)
 
@@ -146,7 +146,7 @@ Wiadomość z Nowego nad Wisłą, gazeta z 21 stycznia 1923 roku. [30](https:
 
 ### Dwie pocztówki
 
-Z tamtych lat zostały dwie widokówki. Na jednej jest ceglana stacja i ludzie na peronie. Na drugiej szlaban w poprzek drogi, trzej mężczyźni i dwa rowery. W 2000 roku ich właściciel, zbieracz z Władysławowa, nie wiedział, gdzie leży Firchau. Zapytał o to czytelników pisma o zabytkach. [31](https://polona.pl/preview/fe7b1e81-75fd-4dc8-9d7e-522427a987ac)
+Z tamtych lat znamy dwie widokówki. Na jednej jest ceglana stacja i ludzie na peronie. Na drugiej szlaban w poprzek drogi, trzej mężczyźni i dwa rowery. W 2000 roku ich właściciel, zbieracz z Władysławowa, nie wiedział, gdzie leży Firchau. Zapytał o to redakcję pisma o zabytkach. Szukała długo, ale znalazła. [31](https://polona.pl/preview/fe7b1e81-75fd-4dc8-9d7e-522427a987ac)
 
 ![Stacja graniczna](assets/pocztowkastacja.webp)
 
@@ -164,7 +164,9 @@ Niemcy jeździli do Prus Wschodnich przez Polskę. 26 marca 1927 roku oba kraje
 
 Tekst niemiecki i polski obok siebie. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
-Kto jechał bez przerwy z Wierzchowa do Malborka, nie potrzebował paszportu. W Polsce wsiadać i wysiadać można było tylko w Chojnicach i Tczewie. A kto chciał jechać dalej, nie mógł tam nawet zejść na peron. Niczego nie wolno było też podawać przez okno. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372) Zwykłego podróżnego sprawdzano dwa razy: najpierw w Wierzchowie, a dwanaście kilometrów dalej w Chojnicach. [34](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607)
+Kto jechał bez przerwy z Wierzchowa do Malborka, nie potrzebował paszportu. W Polsce wsiadać i wysiadać można było tylko w Chojnicach i Tczewie. A kto chciał jechać dalej, nie mógł tam nawet zejść na peron. Niczego nie wolno było też podawać przez okno. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372) Zwykłego podróżnego sprawdzano dwa razy: najpierw w Wierzchowie, a dwanaście kilometrów dalej w Chojnicach. [35](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607)
+
+Węzeł kolejowy w Chojnicach został w Polsce. Niemcy zbudowali więc objazd: tor z Wierzchowa do Brzeźna. [34](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
 
 ### Szkoła dla wszystkich
 
@@ -172,7 +174,7 @@ W 1927 roku szkoła miała trzy klasy i 86 dzieci: 65 katolickich i 21 ewang
 
 ### Nowy kościół
 
-Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano. Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
+Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano. Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
 
 ![Stary kościół](assets/kosciol1927.webp)
 
@@ -180,129 +182,145 @@ Fotografia z albumu wydanego tuż przed budową nowego kościoła. [33](https:/
 
 ### Kanclerz na peronie
 
-W styczniu 1931 roku na stacji zatrzymał się pociąg kanclerza Niemiec, Heinricha Brüninga. Z peronu dziękował delegacjom za trwanie „na wysuniętej placówce”. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up) Opisał to tygodnik, który domagał się zmiany granicy.
+W styczniu 1931 roku na stacji zatrzymał się pociąg kanclerza Niemiec, Heinricha Brüninga. Do delegacji zebranych na peronie wygłosił przemówienie. Dziękował im za ofiarną walkę o niemczyznę „na wysuniętej placówce”. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up) Opisał to tygodnik, który domagał się zmiany granicy.
 
 ![„Na wysuniętej placówce”](assets/kanclerz1931.webp)
 
-Wzmianka w tygodniku „Ostland”. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
+Wzmianka w tygodniku „Ostland”. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
 
 ### 1 września 1939
 
-Nad ranem niemiecki pociąg pancerny wjechał na dworzec w Chojnicach. Polacy go odparli, a dowódca zginął. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/) [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Pociąg najpewniej przejechał przez Wierzchowo, bo była to ostatnia niemiecka stacja na tej linii.
+Nad ranem niemiecki pociąg pancerny wjechał na dworzec w Chojnicach. Polacy go odparli, a dowódca pociągu zginął. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/) [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Po południu Niemcy i tak zajęli miasto. [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Według jednego z opracowań pociąg ruszył właśnie stąd, około czwartej rano. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ### 12 grudnia 1941
 
-O dziesiątej rano ze stacji Firchau zatelefonowano do Chojnic. Dowódca eskorty prosił, by jego pociąg mógł tam stanąć na bocznym torze. Wiózł z Düsseldorfu do Rygi 1007 Żydów, od niemowląt po ludzi 65-letnich. Jechali od poprzedniego dnia. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
+Tego dnia przez stację Firchau przejechał pociąg, którym niemiecka policja wywoziła Żydów z Nadrenii do getta w Rydze. Wiemy o tym z poufnego raportu, który napisał dowódca eskorty, kapitan policji Paul Salitter. Według niego w wagonach było 1007 osób, od niemowląt po ludzi 65-letnich. Jechali od poprzedniego dnia. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
 
-Tuż przed Chojnicami przeciążony wagon się rozerwał. Pękła rura ogrzewania. Pociąg naprawiono byle jak i pojechał dalej. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632) Wiemy o tym z raportu, który napisał dowódca eskorty. Głosu ludzi z wagonów w nim nie ma.
+Salitter zapisał, że o dziesiątej rano kazał ze stacji Firchau zawiadomić Chojnice. Pociąg miał tam stanąć na godzinę na bocznym torze. Dowódca chciał przesadzić część ludzi do pustego wagonu, dać im wodę i przestawić wagon swojej straży. Tuż przed Chojnicami przeciążony wagon się rozerwał. Pociąg naprawiono prowizorycznie i pojechał dalej. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
+
+To relacja sprawcy, pisana dla przełożonych. Kolejarza z Chojnic, który nie chciał przestawić wagonu straży, Salitter wytknął jako jednego z tych, co wciąż mówią o „biednych Żydach”. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632) Głosu ludzi z wagonów w raporcie nie ma.
+
+### Luty 1945
+
+20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i Dębnicy ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+
+Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, Słupi i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
 
 ## Od 1945 · Zapas na sto lat
 
-Do 1954 roku Wierzchowo było siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) Dworzec nazywał się wtedy przez jakiś czas Załęże. [43](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+Do 1954 roku Wierzchowo było siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) Dworzec nazywał się wtedy przez jakiś czas Załęże. [44](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+
+### Sto czternaście rodzin
+
+We wrześniu 1947 roku mieszkały w Wierzchowie 103 rodziny polskie i 11 ukraińskich. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Dom Dziecka
 
-W marcu 1949 roku otwarto tu Państwowy Dom Dziecka. Pierwszych mieszkańców było trzydzieścioro. Wrócili do Polski z Niemiec. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968) Zamieszkali w budynkach po straży granicznej. [5](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) W 1989 roku, na czterdziestolecie, dom zaprosił dawnych wychowanków na zjazd. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
+W marcu 1949 roku otwarto tu Państwowy Dom Dziecka. Pierwszych mieszkańców było trzydzieścioro. Wrócili do Polski z Niemiec. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968) Zamieszkali w budynkach po straży granicznej. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) W 1989 roku, na czterdziestolecie, dom zaprosił dawnych wychowanków na zjazd. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
 
 ### Szkoła na Dworcu
 
-Około 1960 roku zaczęto budować szkołę na Dworcu. Wiejską szkołę, z jednym nauczycielem, zamknięto. [5](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+W 1960 roku zaczęto budować szkołę na Dworcu. Wiejską szkołę, z jednym nauczycielem, zamknięto. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 ### Bułki pod ladą
 
-8 kwietnia 1983 roku klient sklepu poprosił o trzy bułki. Sprzedawczyni porozmawiała z koleżanką, schowała bułki pod ladę i wróciła z wiadomością, że już ich nie ma. Wszystko widział. Opisał to w książce skarg i wniosków. Miejsce na odpowiedź zostało puste. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+8 kwietnia 1983 roku klient sklepu poprosił o trzy bułki. Sprzedawczyni porozmawiała z koleżanką, schowała bułki pod ladę i wróciła z wiadomością, że już ich nie ma. Wszystko widział. Opisał to w książce skarg i wniosków. Miejsce na odpowiedź zostało puste. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
-Inny klient chciał się w sklepie schronić przed ulewą. Nie dał rady wejść, bo lało się z urwanej rynny. „Nie można wymagać od klienta, aby kupił sobie parasol wchodząc do waszego sklepu”, napisał. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) W 1986 roku ktoś dla odmiany pochwalił „miłe panie”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+Inny klient chciał się w sklepie schronić przed ulewą. Nie dał rady wejść, bo lało się z urwanej rynny. „Nie można wymagać od klienta, aby kupił sobie parasol wchodząc do waszego sklepu”, napisał. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) W 1986 roku ktoś dla odmiany pochwalił „miłe panie”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
 ### Domy kolejarzy
 
-W 2000 roku na Dworcu mieszkało w kolejowych domach około 700 osób. Kolej nie robiła remontów od piętnastu lat. Na ścianach wciąż było widać ślady wojennych kul. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876)
+W 2000 roku na Dworcu mieszkało w kolejowych domach około 700 osób. Mieszkańcy skarżyli się, że kolej nie robiła remontów od piętnastu lat. Na ścianach wciąż było widać ślady wojennych kul. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876)
 
-Potem z dworca zaczęły znikać rzeczy. Do wiosny 2002 roku przepadło około stu przęseł płotu, 111 metrów siatki, cztery słupy, kilkanaście lamp i kostka z chodnika. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
+Potem z dworca zaczęły znikać rzeczy. Do wiosny 2002 roku przepadło około stu przęseł płotu, 111 metrów siatki, cztery słupy, kilkanaście lamp i kostka z chodnika. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
 
 ### Domek z zapałek
 
-W 2001 roku Stanisław Gradowski skleił domek z 27 tysięcy zapałek. Sprzedano go za 900 złotych, na rzecz Domu Dziecka. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
+Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 roku na zlocie motocyklistów wylicytowano go za 900 złotych dla Domu Dziecka. Ale domu nie było stać na kolejny wyjazd i nikt nie przyjechał po pieniądze. Motocykliści zabrali swoją część. Do odebrania zostało 450 złotych i domek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
 
 ### Sznurówki
 
-Jesienią 2001 roku do Domu Dziecka przyjechały dary z Anglii i Holandii. Sami Holendrzy przywieźli ponad jedenaście ton: telewizory, komputery, meble, rowery. W jednym z transportów było też kilka wielkich worków kolorowych sznurówek. „Starczyłoby ich chyba na 100 lat”, mówiła z uśmiechem dyrektorka. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
+Jesienią 2001 roku do Domu Dziecka przyjechały dary z Anglii i Holandii. Anglicy dali tapety i pokoje zmieniły wygląd. Sami Holendrzy przywieźli ponad jedenaście ton: telewizory, komputery, meble, rowery. W jednym z transportów było też kilka wielkich worków kolorowych sznurówek. „Starczyłoby ich chyba na 100 lat”, mówiła z uśmiechem dyrektorka. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
-W 2009 roku Dom Dziecka przeniósł się do Człuchowa. W Wierzchowie mieszkało wtedy 78 dzieci. Nowe przepisy pozwalały na trzydzieści w jednym budynku. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+W 2009 roku Dom Dziecka przeniósł się do Człuchowa, a część dzieci do Czarnego. W Wierzchowie mieszkało wtedy 78 dzieci. Nowe przepisy pozwalały na trzydzieści w jednym budynku. Dzieci miały odtąd mieszkać w grupach po dziesięcioro, „na kształt dużego rodzeństwa”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
 
 ### Dziś
 
-W 2025 roku wieś miała 302 mieszkańców, a Dworzec 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Osada przy torach jest dziś większa od wsi, od której wzięła nazwę.
+W 2025 roku wieś miała 302 mieszkańców, a Dworzec 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Osada przy torach jest dziś większa od wsi, od której wzięła nazwę. Duży kościół parafialny został jednak we wsi. Proboszcz nazwał to w 2009 roku paradoksem. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 ![Stacja dzisiaj](assets/dzisstacja.webp)
 
-28 czerwca 2024 roku. Fot. Stiopa, CC BY 4.0, zdjęcie zmniejszono. [52](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg)
+28 czerwca 2024 roku. Fot. Stiopa, CC BY 4.0, zdjęcie zmniejszono. [53](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg)
 
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**22 VII 1372** — Przywilej dla sołtysa Heynego. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**22 VII 1372** — Przywilej dla sołtysa Heynego. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1570** — Kościół, karczma i 60 łanów. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up)
+**1570** — Kościół, karczma i 60 łanów. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up)
 
-**20 V 1609** — Joannes Bonin odbudowuje młyn. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**20 V 1609** — Joannes Bonin odbudowuje młyn. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**4 VIII 1615** — Król Zygmunt III potwierdza prawa młynarza. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**4 VIII 1615** — Król Zygmunt III potwierdza prawa młynarza. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**18 II 1622** — Wieś ma pomagać przy grobli. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**18 II 1622** — Wieś ma pomagać przy grobli. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**8 IV 1635** — Młynarze mają mleć taniej dla Mosin i Słupi. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**8 IV 1635** — Młynarze mają mleć taniej dla Mosin i Słupi. [42](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**1664** — Z szesnastu gospodarzy zostaje jeden. [42](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+**1664** — Z szesnastu gospodarzy zostaje jeden. [43](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-**1695** — Trzy dzwony, ksiądz co drugą niedzielę. [36](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
+**1695** — Trzy dzwony, ksiądz co drugą niedzielę. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
 
-**1808** — Rodzi się Georg Jeschke. [36](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
+**1808** — Rodzi się Georg Jeschke. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
 
-**14 VI 1832** — Na sprzedaż idzie wolne sołectwo Hellera. [11](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377)
+**14 VI 1832** — Na sprzedaż idzie wolne sołectwo Hellera. [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377)
 
 **6 X 1836** — Ogłoszenie o sprzedaży chałupy Schütta. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887)
 
 **16 IX 1847** — Ogłoszenie o sprzedaży młyna Rosenowa. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043)
 
-**20 VII 1856** — Jeschke zostaje biskupem pomocniczym. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+**20 VII 1856** — Jeschke zostaje biskupem pomocniczym. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
 **1872** — Order dla nauczyciela Escha. [14](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262)
 
-**1872** — Roboty przy drugim torze do Chojnic. [15](https://www.digitale-sammlungen.de/de/view/bsb10934041?page=1173)
+**1872** — Zaczynają się przygotowania do budowy drugiego toru. [15](https://www.digitale-sammlungen.de/de/view/bsb10934041?page=1173)
 
-**22 IV 1874** — Ewangelicy z dworca trafiają do parafii w Człuchowie. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
+**26 II 1874** — Ewangelicy z dworca trafiają do parafii w Człuchowie. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
 
 **20 III 1875** — Zderzenie pociągów towarowych. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255)
 
-**7 XI 1881** — Umiera biskup Jeschke. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+**7 XI 1881** — Umiera biskup Jeschke. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
-**1920** — Wierzchowo staje się stacją graniczną. [3](https://pl.wikipedia.org/wiki/Wierzchowo_Cz%C5%82uchowskie)
+**1920** — Wierzchowo staje się stacją graniczną. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w))
 
 **XII 1922** — Podróżny zostaje na stacji bez kapelusza i płaszcza. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101589/page/n5/mode/1up)
 
-**1923** — Własna parafia katolicka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+**1923** — Własna parafia katolicka. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 **26 III 1927** — Umowa o pociągach przez Polskę. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
-**I 1931** — Kanclerz Brüning na peronie. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
+**I 1931** — Kanclerz Brüning na peronie. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
 
-**18 VII 1932** — Poświęcenie nowego kościoła. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+**1930** — Nowy kościół jest gotowy i poświęcony. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 **1 IX 1939** — Pociąg pancerny atakuje dworzec w Chojnicach. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/)
 
 **12 XII 1941** — Przez stację przejeżdża transport 1007 Żydów do Rygi. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
 
-**III 1949** — Otwarcie Domu Dziecka. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
+**24 II 1945** — Wieś zajmuje radziecka 19. armia. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**8 IV 1983** — Bułki pod ladą. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+**14 IX 1947** — 103 rodziny polskie i 11 ukraińskich. [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**VII 2001** — Domek z 27 tysięcy zapałek. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
+**III 1949** — Otwarcie Domu Dziecka. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
 
-**XI 2001** — Holendrzy przywożą jedenaście ton darów. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
+**8 IV 1983** — Bułki pod ladą. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
-**2009** — Dom Dziecka przenosi się do Człuchowa. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+**VII 2001** — Licytacja domku z 27 tysięcy zapałek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
+
+**XI 2001** — Holendrzy przywożą jedenaście ton darów. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
+
+**2009** — Dom Dziecka przenosi się do Człuchowa i Czarnego. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
 
 ## Liczby, nazwy, osoby
 
@@ -312,15 +330,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1773 | 113 | Kataster po rozbiorze. Większość to katolicy. [7](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) |
-| 1789 | 19 dymów | Domy z kominem. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) |
-| 1868 | 295 | Sama wieś. 194 katolików, 101 ewangelików. [37](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) |
+| 1773 | 113 | Kataster po rozbiorze. Większość to katolicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) |
+| 1789 | 19 dymów | Domy z kominem. [39](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) |
+| 1868 | 295 | Sama wieś. 194 katolików, 101 ewangelików. [38](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) |
 | 1885 | 445 | 275 katolików, 170 ewangelików. Na dworcu 84 osoby. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 492 | 308 katolików, 184 ewangelików. [20](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 454 | 303 katolików, 151 ewangelików. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 383 | 374 osoby mówiły po niemiecku, 9 po polsku. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
-| 1925 | 609 | Pięć lat po powstaniu granicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html) |
-| 1939 | 618 | 145 gospodarstw domowych. [4](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) |
+| 1925 | 609 | Pięć lat po powstaniu granicy. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html) |
+| 1939 | 618 | 145 gospodarstw domowych. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) |
 | 2025 | 302 | Sama wieś. Dworzec osobno: 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) |
 
 ### Imiona i nazwiska
@@ -341,15 +359,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Alojzy Wenda** — pierwszy proboszcz
 
-**Heinrich Brüning** — kanclerz Niemiec, przemawiał na peronie
+**Heinrich Brüning** — kanclerz Niemiec, przemawiał na stacji w 1931 roku
 
 ### Gdzie szukać śladów rodziny?
 
-W niemieckich wykazach szukaj zestawu *Firchau, Kreis Schlochau*. Osadę przy torach zapisywano jako *Bahnhof Firchau*, a młyn jako *Bruchmühle*. Starsze zapisy to Virchow, Virchaw i Firchow. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201)
+W niemieckich wykazach szukaj zestawu *Firchau, Kreis Schlochau*. Osadę przy torach zapisywano jako *Bahnhof Firchau*, a młyn jako *Bruchmühle*. Starsze zapisy to Virchow, Virchaw i Firchow. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) [39](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201)
 
 W 1910 roku katolicy ze wsi należeli do parafii w Debrznie, po niemiecku Preußisch Friedland. Ewangelicy ze wsi należeli do Starego Gronowa, po niemiecku Grunau. Ewangelicy z dworca należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był na miejscu. [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [53](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [57](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -361,11 +379,11 @@ Dotknij punktu na mapie, aby poznać jego związek z Wierzchowem. Możesz prze�
 
 ### Wierzchowo (Firchau)
 
-Wieś nad strugą, założona najpewniej w latach dwudziestych XIV wieku. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś nad strugą, założona najpewniej w latach dwudziestych XIV wieku. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Dworzec (Bahnhof Firchau)
 
-Od 1920 roku ostatnia stacja przed granicą. [3](https://pl.wikipedia.org/wiki/Wierzchowo_Cz%C5%82uchowskie)
+Od 1920 roku ostatnia stacja przed granicą. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w))
 
 ### Granica (Zollhaus)
 
@@ -373,11 +391,11 @@ Mapa z 1935 roku pokazuje tu, przy szosie do Zamartego, dom celny. [28](http:/
 
 ### Młyn (Bruchmühle)
 
-W 1664 roku stał pusty. Jan Wysocki właśnie go naprawiał. [42](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku był w ruinie. Jan Wysocki właśnie go naprawiał. [43](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Mąkowo (Mankau)
 
-Około 1606 roku woda zniszczyła młyn nad tutejszym jeziorem. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Około 1606 roku woda zniszczyła młyn nad tutejszym jeziorem. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Jęczniki (Groß Jenznick)
 
@@ -393,7 +411,7 @@ W 1874 roku miało z Wierzchowem wspólny urząd stanu cywilnego. [17](https:
 
 ### Mosiny (Mossin)
 
-Od 1635 roku tutejsi młynarze mieli mleć ludziom stamtąd za połowę zapłaty. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Od 1635 roku tutejsi młynarze mieli mleć ludziom stamtąd za połowę zapłaty. [42](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -403,7 +421,7 @@ Mapa z 1935 roku. Zaczynamy na dworcu, idziemy wzdłuż torów do wsi, a pote
 
 ### Dworzec (Bahnhof Firchau)
 
-Tu w 1931 roku kanclerz przemawiał z peronu. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Tu w 1931 roku kanclerz przemawiał do ludzi na peronie. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Szkoła (Schule)
 
@@ -415,15 +433,15 @@ Skrót „Molk.” oznacza mleczarnię. Szosa biegnie stąd do granicy. [28](htt
 
 ### Dwa tory (Eisenbahn)
 
-Drugi tor do Chojnic budowano w 1872 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb10934041?page=1173) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Drugi tor zaczęto szykować w 1872 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb10934041?page=1173) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Most na strudze (Brücke)
 
-W razie powodzi wieś musiała ratować groblę dniem i nocą. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+W razie powodzi wieś musiała ratować groblę dniem i nocą. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Wieś (Firchau)
 
-W 1789 roku stało tu 19 domów z kominem. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+W 1789 roku stało tu 19 domów z kominem. [39](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) [28](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Młyn (Bruchmühle)
 
@@ -435,9 +453,9 @@ Litera D z numerem oznacza kamień graniczny. [28](http://maps.mapywig.org/m/Ge
 
 ## Firchau im Kreis Schlochau
 
-Wierzchowo, bis 1945 Firchau, erhielt am 22. Juli 1372 seine Handfeste. Komtur Heinrich von Grobitz verlieh sie dem Schulzen Heyne „der witwen genant” nach dem Zeugnis der alten Einwohner. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1609 übernahm Joannes Bonin den Wiederaufbau der vom Wasser zerstörten Mühle, der späteren Bruchmühle. [39](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Wierzchowo, bis 1945 Firchau, erhielt am 22. Juli 1372 seine Handfeste. Komtur Heinrich von Grobitz verlieh sie dem Schulzen Heyne „der witwen genant” nach dem Zeugnis der alten Einwohner. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1609 übernahm Joannes Bonin den Wiederaufbau der vom Wasser zerstörten Mühle, vermutlich der späteren Bruchmühle. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Aus Firchau stammte Georg Jeschke (1808–1881), Weihbischof von Kulm. [10](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205) [36](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) Von 1920 bis 1939 war Bahnhof Firchau die letzte deutsche Station vor der polnischen Grenze. [3](https://pl.wikipedia.org/wiki/Wierzchowo_Cz%C5%82uchowskie) Das Abkommen vom 26. März 1927 regelte den Durchgangsverkehr Firchau–Konitz–Dirschau–Marienburg. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
+Aus Firchau stammte Georg Jeschke (1808–1881), Weihbischof von Kulm. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205) [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) Von 1920 bis 1939 war Bahnhof Firchau die letzte deutsche Station vor der polnischen Grenze. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) Das Abkommen vom 26. März 1927 regelte den Durchgangsverkehr Firchau–Konitz–Dirschau–Marienburg. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
 Einwohner der Gemeinde: 445 im Jahr 1885, 492 im Jahr 1895, 454 im Jahr 1905, 383 im Jahr 1910. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [20](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [22](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
@@ -453,32 +471,32 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 2. [Wierzchowo-Dworzec, Wikipedia](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) · PL  
    Osada kolejowa, osobne sołectwo, 535 mieszkańców w 2025 r., nazwy Bahnhof Firchau i Firchau-Ostbahn, współrzędne. — Opracowanie wtórne · odczyt XII 2026
 
-3. [Wierzchowo Człuchowskie (stacja), Wikipedia](https://pl.wikipedia.org/wiki/Wierzchowo_Cz%C5%82uchowskie) · PL  
-   Linia 203 Tczew–Kostrzyn, łącznica do Człuchowa po 1920 r., wymiana pasażerska 2017 i 2022. — Opracowanie wtórne · odczyt XII 2026
-
-4. [Wierzchowo (Człuchów), Wikipedia niemiecka](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) · DE  
+3. [Wierzchowo (Człuchów), Wikipedia niemiecka](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) · DE  
    Pole urnowe z epoki brązu, graniczna stacja 1920–1939, 618 mieszkańców w 1939 r., przysiółki, kościół. — Opracowanie wtórne · odczyt XII 2026
 
-5. [Rys historyczny – Wierzchowo (wg A. Kisielowskiego), archiwalna strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) · PL  
+4. [Rys historyczny – Wierzchowo (wg A. Kisielowskiego), archiwalna strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) · PL  
    Lustracje 1565 i 1624, urząd celny, budowa kościoła 1927–1930, pociąg pancerny 1 IX 1939, szkoła, Dom Dziecka. — Opracowanie wtórne · odczyt XII 2026
 
-6. [Wierzchowo – ewangelicki dom modlitwy przy dworcu, atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html) · PL  
+5. [Wierzchowo – ewangelicki dom modlitwy przy dworcu, atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html) · PL  
    Dzwony z Apoldy 1929, wizytacje 1653 i 1695, ludność 1818–1925; podaje swoje źródła. — Opracowanie wtórne · odczyt XII 2026
 
-7. [Wierzchowo – cmentarz ewangelicki, atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) · PL  
+6. [Wierzchowo – cmentarz ewangelicki, atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) · PL  
    Karta cmentarza z 30 IX 1992, dwie mogiły przy drodze do młyna w Łężku; kataster z 20 II 1773. — Opracowanie wtórne · odczyt XII 2026
 
-8. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 95](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+7. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 95](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 110–111 (obrazy 132–133): Człuchów, 22 VII 1372, przywilej komtura Heinricha von Grobitz dla sołtysa Heynego „der witwen genant”. — Odczyt ze skanu · XII 2026
 
-9. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) · ŁAC  
+8. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) · ŁAC  
    S. 220–221, „Virchaw”: wieś z kościołem, 60 łanów, karczma, trzy koła młyńskie; dalej „Mannekaw” braci Störmerów. — Odczyt ze skanu · XII 2026
 
-10. [Germania. Zeitung für das deutsche Volk, nr 254, Berlin, 7 XI 1881](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205) · DE  
+9. [Germania. Zeitung für das deutsche Volk, nr 254, Berlin, 7 XI 1881](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205) · DE  
    S. 1, szp. 2–3: nekrolog biskupa pomocniczego Georga Jeschkego, syna chłopskiego z Firchau. — Odczyt ze skanu · XII 2026
 
-11. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1832](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) · DE  
+10. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1832](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) · DE  
    S. 159: sprzedaż wydzielonego gruntu wolnego sołectwa Gottlieba Hellera w Firchau. — Odczyt ze skanu · XII 2026
+
+11. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1834](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) · DE  
+   S. 399: dzierżawa polowania na drobną zwierzynę na polach Firchau. — Odczyt ze skanu · XII 2026
 
 12. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1836](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) · DE  
    S. 529: przymusowa sprzedaż chałupy nr 7 Daniela Schütta, termin 6 II 1837. — Odczyt ze skanu · XII 2026
@@ -546,66 +564,78 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 33. [Ostmark: mittlere Ostmark, Grenzmark Posen-Westpreussen, 1927](https://polona.pl/preview/ee21c10f-3cc7-4dd9-bfbc-b10c25afdd0c) · DE  
    S. 31 (obraz 39): fotografia „Katholische Holzkirche zu Firchau, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
 
-34. [Ostpreussen: Danzig, Memelgebiet, przewodnik, 1934](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607) · DE  
+34. [Reichstag, IV. Wahlperiode, druk o budowie linii kolejowych, 1930](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) · DE  
+   S. 26: utrata węzła w Chojnicach, łącznica Firchau–Deutsch Briesen, planowana linia Linde–Pr. Friedland–Bischofswalde. — Odczyt ze skanu · XII 2026
+
+35. [Ostpreussen: Danzig, Memelgebiet, przewodnik, 1934](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607) · DE  
    S. 4–5, trasa z Berlina: Firchau jako niemiecka stacja graniczna, 330. kilometr, kontrola paszportowa i celna. — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Ostland, nr 2, 9 I 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up) · DE  
+36. [Ostland, nr 2, 9 I 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up) · DE  
    Kanclerz Brüning przemawia na peronie stacji granicznej Firchau. — Odczyt ze skanu · XII 2026
 
-36. [Słownik geograficzny Królestwa Polskiego, t. XIII, 1893, hasło Wierzchowo](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) · PL  
+37. [Słownik geograficzny Królestwa Polskiego, t. XIII, 1893, hasło Wierzchowo](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) · PL  
    S. 415 (obraz 421): dworzec, poczta, wizytacje 1653 i 1695, trzy dzwony, 19 dymów w 1789 r., narodziny Jeschkego w 1808 r. — Odczyt ze skanu · XII 2026
 
-37. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) · DE  
+38. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) · DE  
    S. 130–131, nr 76: wieś, 4892,55 morgi, 90 budynków, 33 domy, 295 mieszkańców; Bruchmühle s. 128–129: 3 domy, 25 osób. — Odczyt ze skanu · XII 2026
 
-38. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) · DE  
+39. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) · DE  
    S. 53, „Firchow”: wieś królewska z katolickim kościołem, filią Debrzna, 19 dymów. — Odczyt ze skanu · XII 2026
 
-39. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 46 i 49](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+40. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 46 i 49](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    S. 60–61 i 64–65 (obrazy 82–83, 86–87): Człuchów, 20 V 1609, młyn nad jeziorem Mankowi dla Joannesa Bonina; potwierdzenie Zygmunta III, 4 VIII 1615. — Odczyt ze skanu · XII 2026
 
-40. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 62–64 (18 II, 20 III i 19 IV 1622)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+41. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 62–64 (18 II, 20 III i 19 IV 1622)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
    S. 80–84 (obrazy 102–106), nr 62: śmierć Hansa Bonina, prawa młynarza Christoffa Bonina; pomoc wsi przy powodzi, pieniądze na wybrańca. — Odczyt ze skanu · XII 2026
 
-41. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 80](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+42. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 80](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
    S. 101 (obraz 123): umowa z oboma młynarzami z Wierzchowa, 8 IV 1635. — Odczyt ze skanu · XII 2026
 
-42. [J. Paczkowski, Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+43. [J. Paczkowski, Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 153–154 (obrazy 171–172): „Wieś Firchowo alias Wierzchowo”; s. 176 (obraz 194): młyn Firschowski i Bruchmel. — Odczyt ze skanu · XII 2026
 
-43. [Szczeciński Dziennik Wojewódzki 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+44. [Szczeciński Dziennik Wojewódzki 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
    Urzędowy wykaz nazw powiatu człuchowskiego (obrazy 12–13): Wierzchowo; Firchau Bahnhof – Załęże. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Głos Pomorza, nr 89, IV 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968) · PL  
+45. [Głos Pomorza, nr 89, IV 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968) · PL  
    40-lecie Domu Dziecka w Wierzchowie Człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
-45. [Dziennik Człuchowski, nr 26, 18 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) · PL  
+46. [Dziennik Człuchowski, nr 26, 18 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) · PL  
    „Niepewny los kolejarzy”: mieszkania kolejowe na Dworcu, ok. 700 osób. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 30, 27 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) · PL  
+47. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 30, 27 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) · PL  
    Domek z zapałek sprzedany na licytacji dla Domu Dziecka. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 45, 9 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) · PL  
+48. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 45, 9 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) · PL  
    „Zapas sznurówek na 100 lat”: dary z Holandii i Anglii. — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) · PL  
+49. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) · PL  
    „Bułki pod ladą i bezcenna pompa”: wpisy z książki skarg i wniosków z lat osiemdziesiątych. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 V 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383) · PL  
+50. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 V 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383) · PL  
    „Kolejowy zawrót głowy”: kradzieże na dworcu. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) · PL  
+51. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) · PL  
    Dom Dziecka przenosi się z Wierzchowa do Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) · PL  
+52. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) · PL  
    „Nasze parafie”: historia parafii i rozmowa z proboszczem Zenonem Machem. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Stiopa, zdjęcie „Wierzchowo Człuchowskie”, 28 czerwca 2024, Wikimedia Commons, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg) · PL  
+53. [Stiopa, zdjęcie „Wierzchowo Człuchowskie”, 28 czerwca 2024, Wikimedia Commons, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg) · PL  
    Pociąg przy peronie stacji Wierzchowo Człuchowskie. — Sprawdzono ze źródłem · XII 2026
 
-53. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+54. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Wierzchowo: 103 rodziny polskie i 11 ukraińskich. — Odczyt ze skanu · XII 2026
+
+55. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+   S. 209. 20 lutego 1945 roku dywizja zajmuje linię Wierzchowo–Bukowo–Debrzno — Sprawdzono ze źródłem · XII 2026
+
+57. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1372–1635 znamy z wydań drukowanych, nie z oryginałów. Zapis o transporcie z 1941 roku pochodzi z raportu niemieckiego policjanta i znamy go z wydrukowanego tekstu. Tygodnik „Ostland” był pismem propagandowym. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1372–1635 znamy z wydań drukowanych, nie z oryginałów. Zapis o transporcie z 1941 roku pochodzi z raportu dowódcy eskorty. Znamy go z odpisu, który w 2011 roku ogłosiła Ingrid Schupetta. Tygodnik „Ostland” był pismem propagandowym. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
