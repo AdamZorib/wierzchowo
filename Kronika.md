@@ -238,7 +238,7 @@ Potem z dworca zaczęły znikać rzeczy. Do wiosny 2002 roku przepadło około
 
 ### Domek z zapałek
 
-Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 roku na zlocie motocyklistów wylicytowano go za 900 złotych dla Domu Dziecka. Ale domu nie było stać na kolejny wyjazd i nikt nie przyjechał po pieniądze. Motocykliści zabrali swoją część. Do odebrania zostało 450 złotych i domek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
+Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 roku na zlocie motocyklistów wylicytowano go za 900 złotych dla Domu Dziecka. Ale Domu Dziecka nie było stać na kolejny wyjazd i nikt nie przyjechał po pieniądze. Motocykliści zabrali swoją część. Do odebrania zostało 450 złotych i domek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
 
 ### Sznurówki
 
