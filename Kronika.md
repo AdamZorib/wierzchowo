@@ -70,6 +70,12 @@ W 1773 roku wieś miała 113 mieszkańców. [6](https://poewangelicku.pl/przew
 
 Firchau i Bruchmühle, a za wodą klasztor w Jakobsdorfie, dziś Zamarte. [29](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Firchau”, czyli szkoła wiejska w Wierzchowie. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Kilka lat wcześniej chodził do niej chłopak, który miał zostać biskupem, Georg Jeschke.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Chałupa i młyn
 
 W 1834 roku w człuchowskiej gospodzie „Pod Komturem” licytowano prawo do polowania na polach wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) Dwa lata wcześniej na sprzedaż poszło wolne sołectwo Gottlieba Hellera. Wyceniono je na 950 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) W 1836 roku sąd ogłosił sprzedaż domu Daniela Schütta, razem ze stodołą i ogrodem. Ten był wart 61 talarów. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) Jedenaście lat później na sprzedaż poszedł młyn Ernsta Rosenowa. Był wart 20 475 talarów. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) Za taką sumę można by kupić ponad trzysta chałup Schütta.
@@ -313,6 +319,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1695** — Trzy dzwony, ksiądz co drugą niedzielę. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
 
 **1808** — Rodzi się Georg Jeschke. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
+
+**1823** — Szkoła w Wierzchowie zamawia kronikę wydaną w Królewcu. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **14 VI 1832** — Na sprzedaż idzie wolne sołectwo Hellera. [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377)
 
@@ -738,6 +746,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 75. [Mittelalterliche und spätere Siedlungsräume, dargestellt am Schlochauer Land, Zeitschrift für Ostforschung 5, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) · DE  
    S. 365: Dębnicę i Wierzchowo założył komtur Dietrich von Lichtenhain (1323–1326). — Opracowanie wtórne · odczyt XII 2026
+
+76. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Die Dorfschule zu Firchau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
