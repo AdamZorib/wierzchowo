@@ -12,7 +12,7 @@ Nad strugą mieszkano na długo przed Krzyżakami. Archeolodzy zapisali tu ponad
 
 ### Heyne od wdowy
 
-Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) obiecał pierwszemu sołtysowi ziemię i prawa. O dokumencie nikt nie wspomina. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) obiecał pierwszemu sołtysowi ziemię i prawa. O dokumencie nikt nie wspomina. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur nazywał się najpewniej Dietrich von Lichtenhain i rządził w latach 1323–1326. [75](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379)
 
 22 lipca 1372 roku inny komtur, Heinrich von Grobitz, to naprawił. Co obiecano, dowiedział się od ludzi, którzy żyli tu najdłużej. Na ich słowo dał przywilej sołtysowi Heynemu, zwanemu „od wdowy”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -735,6 +735,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 74. [Posener Tageblatt, nr 288, 14 XII 1929](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) · DE  
    Na dworcu granicznym Firchau, gdzie od wytyczenia granicy mieszka kolonia ewangelickich urzędników i robotników, zbudowano kościół ewangelicki. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [Mittelalterliche und spätere Siedlungsräume, dargestellt am Schlochauer Land, Zeitschrift für Ostforschung 5, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) · DE  
+   S. 365: Dębnicę i Wierzchowo założył komtur Dietrich von Lichtenhain (1323–1326). — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
