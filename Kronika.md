@@ -152,6 +152,10 @@ Na roboty do Saksonii jeździło stąd około 1890 roku tylko dwoje ludzi. W b
 
 Latem 1893 roku cegielnia z Piły wysłała koleją kilkaset tysięcy cegieł. Z dworca w Wierzchowie woźnica miał je zawieźć na budowę. Przy odbiorze okazało się, że brakuje około trzydziestu tysięcy. Cegłami, jak napisała gazeta, prowadzono już podobno „ożywiony handel”. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up) Kto je kupował, nie wiemy.
 
+### Nauczyciel wraca z dworca
+
+W środę 23 stycznia 1895 roku późnym wieczorem nauczyciel Dobrindt z Wierzchowa szedł do domu z dworca w Bukowie. Nagle ktoś zaczął go bić po głowie. Stracił przytomność i spadł ze skarpy. Leżał tam kilka godzin, w styczniu. Potem z trudem doszedł z powrotem do dworca i tam opatrzył go lekarz. Płaszcz i czapkę miał pocięte nożem. Sprawców nie znaleziono. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4)
+
 ### Skok z pociągu
 
 W połowie sierpnia 1904 roku nocnym pociągiem wieziono kobietę do aresztu w Królewcu. Między Wierzchowem a Chojnicami wyskoczyła z jadącego wagonu i uciekła. Pociąg stanął i zaczęto szukać. Na próżno. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1) Kim była i o co ją podejrzewano, gazeta nie napisała.
@@ -351,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 XI 1881** — Umiera biskup Jeschke. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
 **VIII 1893** — Za dworcem giną cegły. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up)
+
+**23 I 1895** — Napad na nauczyciela Dobrindta. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4)
 
 **VIII 1904** — Aresztowana kobieta wyskakuje z pociągu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1)
 
@@ -770,6 +776,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [Thorner Zeitung, 17 VIII 1904](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1) · DE  
    Wiadomość z Chojnic z 15 sierpnia o kobiecie, która wyskoczyła z pociągu. — Odczyt ze skanu · XII 2026
+
+80. [„Der Gesellige”, Grudziądz, nr 24, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4) · DE  
+   Wiadomość z Człuchowa z 26 stycznia: napad na nauczyciela Dobrindta — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
