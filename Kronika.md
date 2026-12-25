@@ -120,9 +120,31 @@ W 1872 roku nauczyciel Esch dostał od króla order. [14](https://www.digitale
 
 W 1874 roku w Wierzchowie zaczął działać urząd stanu cywilnego. Zapisywano w nim narodziny, śluby i zgony także z Bukowa. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+### Cesarz się nie pokazał
+
+We wrześniu 1881 roku pod Chojnicami ćwiczyła kawaleria. Miał przyjechać cesarz Wilhelm I. Plan był dokładny. 8 września o siódmej wieczorem cesarz wysiądzie na dworcu w Wierzchowie i pojedzie do zamku w Jakobsdorf, dziś Zamarte. Dwa dni później zje na dworcu obiad i wróci do Berlina. [64](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665768/page/n1/mode/1up) Przez dziesięć dni miały się tu w razie potrzeby zatrzymywać nawet pociągi kurierskie. [65](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=367)
+
+![Kurierski staje w Wierzchowie](assets/kurier1881.webp)
+
+Ogłoszenie kolei na dni od 1 do 10 września 1881 roku. [65](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=367)
+
+W Chojnicach pleciono wieńce i girlandy. Dziewczynki miały stanąć na dworcu w jasnych sukienkach, z koszyczkami kwiatów. Chłopcy mieli trzymać kolorowe chorągiewki. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665798/page/n1/mode/1up) Przyszły jednak chłód i ulewa. Ludzie i tak oblegali dworzec. Cesarz się im nie pokazał. Patrzyli za pociągiem z Gdańska i, jak zapewniała gazeta, nikt nie powiedział złego słowa. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0423_NDIGCZAS042923_110114024/page/n1/mode/1up)
+
+![Cesarz się nie pokazał](assets/firchau1881.webp)
+
+Gazeta ze Szczecina o ludziach, którzy w ulewie oblegali dworzec w Wierzchowie. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0423_NDIGCZAS042923_110114024/page/n1/mode/1up)
+
+10 września osobny pociąg przywiózł całe gimnazjum z Chojnic. Cesarz w ostatniej chwili zmienił plan i pojechał prosto do Berlina. Uczniowie powitali więc jego syna. Następca tronu porozmawiał z dyrektorem i z kilkoma chłopcami. [68](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=54) Zjadł na dworcu śniadanie i też odjechał. [69](https://www.digitale-sammlungen.de/de/view/bsb00085440?page=184) Wcześniej, przy zamku w Zamartem, spotkał szkołę z [Debrzna](https://adamzorib.github.io/debrzno/#najmniejszy1881) i podniósł wysoko najmniejszego ucznia.
+
 ### Dwie osady
 
 W 1885 roku na dworcu mieszkały 84 osoby, w siedmiu domach. Cała gmina miała 445 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Wieś żyła z rolnictwa oraz handlu zbożem i drewnem. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
+
+Na roboty do Saksonii jeździło stąd około 1890 roku tylko dwoje ludzi. W biedniejszej [Łękini](https://adamzorib.github.io/lekinia/#saksonia) wyjeżdżał co szósty mieszkaniec. [73](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
+
+### Trzydzieści tysięcy cegieł
+
+Latem 1893 roku cegielnia z Piły wysłała koleją kilkaset tysięcy cegieł. Z dworca w Wierzchowie woźnica miał je zawieźć na budowę. Przy odbiorze okazało się, że brakuje około trzydziestu tysięcy. Cegłami, jak napisała gazeta, prowadzono już podobno „ożywiony handel”. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up) Kto je kupował, nie wiemy.
 
 ## 1918–1945 · Ostatnia stacja
 
@@ -180,7 +202,7 @@ W 1927 roku szkoła miała trzy klasy i 86 dzieci: 65 katolickich i 21 ewang
 
 ### Nowy kościół
 
-Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano. Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
+Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano. Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. Mieszkali tam urzędnicy i robotnicy, którzy przyjechali z nową granicą. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
 
 ![Stary kościół](assets/kosciol1927.webp)
 
@@ -208,7 +230,7 @@ To relacja sprawcy, pisana dla przełożonych. Kolejarza z Chojnic, który nie 
 
 ### Luty 1945
 
-20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–[Debrzno](https://adamzorib.github.io/debrzno/). Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i [Dębnicy](https://adamzorib.github.io/debnica/) ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i [Dębnicy](https://adamzorib.github.io/debnica/) ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, [Słupi](https://adamzorib.github.io/slupia/) i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
 
@@ -223,6 +245,12 @@ We wrześniu 1947 roku mieszkały w Wierzchowie 103 rodziny polskie i 11 ukra
 ### Dom Dziecka
 
 W marcu 1949 roku otwarto tu Państwowy Dom Dziecka. Pierwszych mieszkańców było trzydzieścioro. Wrócili do Polski z Niemiec. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968) Zamieszkali w budynkach po straży granicznej. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) W 1989 roku, na czterdziestolecie, dom zaprosił dawnych wychowanków na zjazd. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
+
+### Kur nie było
+
+Jeden z chłopców trafił do Domu Dziecka w wieku czterech lat, koło 1954 roku. Wyszedł w 1969 roku. Prawie czterdzieści lat później opowiedział gazecie, jak tam było. Mieszkało ich sześćdziesięcioro dziewięcioro, starsi razem z młodszymi. Do wychowawczyni mówili „ciocia Jadzia”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82582)
+
+„Mieliśmy krowy, konie, świnie, kur nie było. Potem dostaliśmy traktor”, wspominał. Remonty robili sami. Własnymi rękami zbudowali salę gimnastyczną, wtedy, jak mówił, największą w powiecie. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82582)
 
 ### Szkoła na Dworcu
 
@@ -243,6 +271,10 @@ Potem z dworca zaczęły znikać rzeczy. Do wiosny 2002 roku przepadło około
 ### Domek z zapałek
 
 Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 roku na zlocie motocyklistów wylicytowano go za 900 złotych dla Domu Dziecka. Ale Domu Dziecka nie było stać na kolejny wyjazd i nikt nie przyjechał po pieniądze. Motocykliści zabrali swoją część. Do odebrania zostało 450 złotych i domek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
+
+### Lalka pod choinkę
+
+Na Boże Narodzenie 2000 roku część dzieci miała wyjechać do rodzin. Około trzydzieściorga miało zostać w Domu Dziecka. Pięcioletnia dziewczynka chciała dostać lalkę, która siusia. Miała już taką, która płacze i mówi. „Tu chcę spędzić święta, bo tu mi się podoba”, powiedziała gazecie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
 ### Sznurówki
 
@@ -298,7 +330,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 III 1875** — Zderzenie pociągów towarowych. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255)
 
+**10 IX 1881** — Uczniowie z Chojnic witają na dworcu następcę tronu. [68](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=54)
+
 **7 XI 1881** — Umiera biskup Jeschke. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+
+**VIII 1893** — Za dworcem giną cegły. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up)
 
 **1920** — Wierzchowo staje się stacją graniczną. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w))
 
@@ -666,6 +702,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 63. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+64. [Danziger Zeitung, nr 12953, 22 VIII 1881](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665768/page/n1/mode/1up) · DE  
+   Plan pobytu cesarza na manewrach kawalerii: zamiast w Złotowie zamieszka w Jakobsdorf; przyjazd na dworzec Firchau 8 IX o 19, obiad na dworcu i odjazd do Berlina 10 IX o 14.30; 67 osób. — Odczyt ze skanu · XII 2026
+
+65. [Amts-Blatt der Königlichen Regierung zu Cöslin, nr 36, 8 IX 1881, poz. 340](https://www.digitale-sammlungen.de/de/view/bsb11481047?page=367) · DE  
+   S. 199: od 1 do 10 IX 1881 na stacji Firchau zatrzymują się w razie potrzeby pociągi kurierskie 1 i 2, odjazd 14.08 do Złotowa i 15.35 do Chojnic. — Odczyt ze skanu · XII 2026
+
+66. [Danziger Zeitung, nr 12981, 7 IX 1881, „Konitz, 6. Septbr.”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665798/page/n1/mode/1up) · DE  
+   Uczniowie z Chojnic mają jechać na dworzec Firchau witać cesarza: jasne sukienki, koszyczki kwiatów, kolorowe chorągiewki; pleciono girlandy; Złotów sprzedaje 500 zamówionych chorągiewek. — Odczyt ze skanu · XII 2026
+
+67. [Stettiner Zeitung, nr 425, 13 IX 1881, „Von der hinterpommerschen Grenze, 10. September”](https://archive.org/details/jbc.bj.uj.edu.pl.0423_NDIGCZAS042923_110114024/page/n1/mode/1up) · DE  
+   Zimno i ulewy: cesarz nie pokazał się ludziom, którzy oblegali dworzec Firchau; w zastępstwie przyjedzie następca tronu. — Odczyt ze skanu · XII 2026
+
+68. [Program gimnazjum w Chojnicach, 1882](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=54) · DE  
+   S. 54: 10 IX 1881 cała szkoła pojechała osobnym pociągiem do Firchau; cesarz zmienił plan w ostatniej godzinie, uczniowie powitali następcę tronu, który rozmawiał z dyrektorem i uczniami. — Odczyt ze skanu · XII 2026
+
+69. [Allgemeine Zeitung (Augsburg), 13 IX 1881, „Aus Konitz, 10. Sept.”](https://www.digitale-sammlungen.de/de/view/bsb00085440?page=184) · DE  
+   Po paradzie 48 szwadronów następca tronu zjadł śniadanie na dworcu Firchau i odjechał do Berlina. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Posener Zeitung, nr 551, 9 VIII 1893, „Schneidemühl, 7. Aug.”](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up) · DE  
+   Cegły z Piły jadą koleją na dworzec Firchau, stamtąd furmanką na budowę; przy odbiorze brakuje około 30 000 sztuk. — Odczyt ze skanu · XII 2026
+
+71. [Dziennik Człuchowski (Dziennik Bałtycki), 24 X 2008, „Niczego mi tam nie brakowało”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82582) · PL  
+   Wspomnienia wychowanka Domu Dziecka w Wierzchowie z lat ok. 1954–1969: gospodarstwo, traktor, sala gimnastyczna, ciocia Jadzia. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Dziennik Człuchowski, nr 51, 22 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
+   Święta w Domu Dziecka w Wierzchowie: około trzydzieściorga dzieci zostaje na miejscu; lalka, ciężarówka. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276) · DE  
+   S. 264, tabela XVI, powiat człuchowski: Firchau, 445 mieszkańców, 2 wyjeżdżających na roboty, 0,4 procent. — Odczyt ze skanu · XII 2026
+
+74. [Posener Tageblatt, nr 288, 14 XII 1929](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) · DE  
+   Na dworcu granicznym Firchau, gdzie od wytyczenia granicy mieszka kolonia ewangelickich urzędników i robotników, zbudowano kościół ewangelicki. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
