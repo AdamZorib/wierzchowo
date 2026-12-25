@@ -204,7 +204,7 @@ To relacja sprawcy, pisana dla przełożonych. Kolejarza z Chojnic, który nie 
 
 ### Luty 1945
 
-20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i [Dębnicy](https://adamzorib.github.io/debnica/) ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–[Debrzno](https://adamzorib.github.io/debrzno/). Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i [Dębnicy](https://adamzorib.github.io/debnica/) ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, [Słupi](https://adamzorib.github.io/slupia/) i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
 
