@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Starzy ludzie pamiętają
 
-Są dwa Wierzchowa. Stara wieś leży nad strugą, w gminie Człuchów. Dwa kilometry dalej jest Wierzchowo-Dworzec, które wyrosło przy kolei. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Do 1945 roku nazywały się Firchau i Bahnhof Firchau.
+Są dwa Wierzchowa. Stara wieś leży nad strugą, w gminie [Człuchów](https://adamzorib.github.io/czluchow/). Dwa kilometry dalej jest Wierzchowo-Dworzec, które wyrosło przy kolei. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Do 1945 roku nazywały się Firchau i Bahnhof Firchau.
 
 ### Heyne od wdowy
 
@@ -420,7 +420,7 @@ W 1874 roku miało z Wierzchowem wspólny urząd stanu cywilnego. [17](https:
 
 Od 1635 roku tutejsi młynarze mieli mleć ludziom stamtąd za połowę zapłaty. [42](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Wierzchowie z mapy
 
