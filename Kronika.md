@@ -152,6 +152,14 @@ Na roboty do Saksonii jeździło stąd około 1890 roku tylko dwoje ludzi. W b
 
 Latem 1893 roku cegielnia z Piły wysłała koleją kilkaset tysięcy cegieł. Z dworca w Wierzchowie woźnica miał je zawieźć na budowę. Przy odbiorze okazało się, że brakuje około trzydziestu tysięcy. Cegłami, jak napisała gazeta, prowadzono już podobno „ożywiony handel”. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up) Kto je kupował, nie wiemy.
 
+### Skok z pociągu
+
+W połowie sierpnia 1904 roku nocnym pociągiem wieziono kobietę do aresztu w Królewcu. Między Wierzchowem a Chojnicami wyskoczyła z jadącego wagonu i uciekła. Pociąg stanął i zaczęto szukać. Na próżno. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1) Kim była i o co ją podejrzewano, gazeta nie napisała.
+
+### Śmierć w Afryce
+
+8 grudnia 1905 roku pod Sandfontein, w dzisiejszej Namibii, zginął żołnierz Franz Bruessau „z Firchau”, najpewniej z naszego Wierzchowa. Dostał kulę w pierś. Razem z nim poległo czterech innych. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0) Niemieckie wojsko tłumiło tam powstanie miejscowych ludów, Herero i Nama. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [78](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
+
 ## 1918–1945 · Ostatnia stacja
 
 ### Nowa granica
@@ -343,6 +351,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 XI 1881** — Umiera biskup Jeschke. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
 **VIII 1893** — Za dworcem giną cegły. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up)
+
+**VIII 1904** — Aresztowana kobieta wyskakuje z pociągu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1)
+
+**8 XII 1905** — W Afryce ginie Franz Bruessau. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0)
 
 **1920** — Wierzchowo staje się stacją graniczną. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w))
 
@@ -749,6 +761,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX: „Die Dorfschule zu Firchau”. — Odczyt ze skanu · XII 2026
+
+77. [Thorner Zeitung, 17 XII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0) · DE  
+   Telegram z Windhuku: lista zabitych 8 grudnia pod Sandfontein. — Odczyt ze skanu · XII 2026
+
+78. [Wikipedia, „Ludobójstwo Herero i Nama”](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama) · PL  
+   Wojna w Niemieckiej Afryce Południowo-Zachodniej w latach 1904–1908. — Strona internetowa · XII 2026
+
+79. [Thorner Zeitung, 17 VIII 1904](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1) · DE  
+   Wiadomość z Chojnic z 15 sierpnia o kobiecie, która wyskoczyła z pociągu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
