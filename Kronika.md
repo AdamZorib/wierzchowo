@@ -6,6 +6,10 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Są dwa Wierzchowa. Stara wieś leży nad strugą, w gminie [Człuchów](https://adamzorib.github.io/czluchow/). Dwa kilometry dalej jest Wierzchowo-Dworzec, które wyrosło przy kolei. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Do 1945 roku nazywały się Firchau i Bahnhof Firchau.
 
+### Najpierw były osady
+
+Nad strugą mieszkano na długo przed Krzyżakami. Archeolodzy zapisali tu ponad pięćdziesiąt stanowisk. Są wśród nich osady z epoki kamienia, z epoki brązu i z wczesnego średniowiecza. [62](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ### Heyne od wdowy
 
 Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) obiecał pierwszemu sołtysowi ziemię i prawa. O dokumencie nikt nie wspomina. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -254,6 +258,8 @@ W 2025 roku wieś miała 302 mieszkańców, a Dworzec 535. [1](https://pl.wik
 
 28 czerwca 2024 roku. Fot. Stiopa, CC BY 4.0, zdjęcie zmniejszono. [53](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg)
 
+Z dawnego folwarku zostały zabudowania, kuźnia i „sześciorak”, dom dla sześciu rodzin z 1891 roku. Wszystko to jest w wykazie zabytków gminy. [62](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -346,7 +352,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1939 | 618 | 145 gospodarstw domowych. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w)) |
 | 2002 | 331 | Spis powszechny, sama wieś. Dworzec osobno: 751. [60](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
 | 2021 | 270 | Spis powszechny, sama wieś. Dworzec osobno: 579. [60](https://www.polskawliczbach.pl/wies_Wierzchowo_czluchow_pomorskie) |
-| 2025 | 302 | Sama wieś. Dworzec osobno: 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) |
+| 2025 | 302 | Sama wieś. Dworzec osobno: 535. Zameldowani na stałe, dane gminy. [63](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -654,6 +660,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+62. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+63. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
