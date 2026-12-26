@@ -1074,7 +1074,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 6: zdjęcie i podpis: kościół w Firchau przed rozbiórką — Odczyt ze skanu · XII 2026
 
 108. [Westdeutsche Landeszeitung (Mönchengladbach), 24 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) · DE  
-   s. 16: ta sama wiadomość bez zdjęcia — Tekst rozpoznany maszynowo · XII 2026
+   s. 16: ta sama wiadomość i to samo zdjęcie — Odczyt ze skanu · XII 2026
 
 109. [Harburger Tageblatt, 10 I 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6ASI2JE3R7PNGFKIYM3H4ACGJD5O7AGH?issuepage=8) · DE  
    s. 8: wypadek przy odśnieżaniu torów koło Firchau. Skan obejrzany — Odczyt ze skanu · XII 2026
