@@ -334,6 +334,10 @@ Fotografia z albumu wydanego tuż przed budową nowego kościoła. [33](https:/
 
 Przed rozbiórką zrobiono staremu kościołowi zdjęcie. W czerwcu 1927 roku wydrukowała je gazeta z zachodu Niemiec. Podpis mówi, że kościół zbudowano z drewna w 1599 roku i że zawieziono go już do muzeum w Pile. Strona parafii podaje inną datę budowy, 1546 rok. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Wieża była w ostatnim czasie tak słaba, że dzwon wisiał obok kościoła, na drewnianym rusztowaniu. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) Gazeta nazwała ten kościół najstarszym w Niemczech. To nieprawda, wiele kościołów jest dużo starszych.
 
+![Kościół przed rozbiórką](assets/u_kosciol1927.webp)
+
+Zdjęcie i podpis z gazety z 27 czerwca 1927 roku. Po lewej widać rusztowanie, najpewniej to, na którym wisiał dzwon. Autora zdjęcia nie podano. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6)
+
 ### Kanclerz na peronie
 
 W styczniu 1931 roku na stacji zatrzymał się pociąg kanclerza Niemiec, Heinricha Brüninga. Do delegacji zebranych na peronie wygłosił przemówienie. Dziękował im za ofiarną walkę o niemczyznę „na wysuniętej placówce”. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up) Opisał to tygodnik, który domagał się zmiany granicy.
@@ -1063,7 +1067,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 10: to samo sprawozdanie: placówkę zlikwidowano, pociąg do odwszawiania przeniesiono do Kreuz — Tekst rozpoznany maszynowo · XII 2026
 
 107. [Stadtanzeiger für Castrop-Rauxel und Umgebung, 27 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) · DE  
-   s. 6: zdjęcie i podpis: kościół w Firchau przed rozbiórką — Tekst rozpoznany maszynowo · XII 2026
+   s. 6: zdjęcie i podpis: kościół w Firchau przed rozbiórką — Odczyt ze skanu · XII 2026
 
 108. [Westdeutsche Landeszeitung (Mönchengladbach), 24 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) · DE  
    s. 16: ta sama wiadomość bez zdjęcia — Tekst rozpoznany maszynowo · XII 2026
