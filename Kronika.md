@@ -444,6 +444,14 @@ Jeden z chłopców trafił do Domu Dziecka w wieku czterech lat, koło 1954 r
 
 W 1960 roku zaczęto budować szkołę na Dworcu. Wiejską szkołę, z jednym nauczycielem, zamknięto. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
+### Kolejka w oborze
+
+Jeden z rolników osiedlił się w Wierzchowie w 1947 roku. W 1972 roku miał 23 hektary i dostał jedną z czterech wojewódzkich nagród w konkursie „Złotej Wiechy” za przebudowę budynku dla zwierząt. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71989)
+
+Pod dachem obory jeździła zawieszona kolejka. Woziła kiszonkę z dwóch betonowych silosów i wywoziła obornik. „Obsługa inwentarza zabiera nam dziś o połowę mniej czasu”, mówiła żona rolnika. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71989)
+
+Reporter wyliczył, co mają w domu. Był tam telefon, telewizor, pianino i „szafa pełna rolniczych książek”. Zagrodę stawiał innym za wzór. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71989)
+
 ### Nuty i cztery ściany
 
 We wrześniu 1982 roku ognisko muzyczne z Człuchowa otworzyło w Wierzchowie filię. Uczyło się w niej czterdzieścioro dzieci z Domu Dziecka. Gazeta napisała, że grają „z takim zapałem, że chyba niedługo… zaczną koncertować publicznie”. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688)
@@ -647,6 +655,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IX 1947** — 103 rodziny polskie i 11 ukraińskich. [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **III 1949** — Otwarcie Domu Dziecka. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
+
+**IX 1972** — Gazeta opisuje nagrodzoną oborę z zawieszoną kolejką. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71989)
 
 **IX 1982** — Filia ogniska muzycznego dla Domu Dziecka. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688)
 
@@ -1296,6 +1306,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 157. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 XI 2001, nr 45 (158)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) · PL  
    S. 4: reportaż o dawnej granicy polsko-niemieckiej. — Tekst rozpoznany maszynowo · XII 2026
+
+158. [„Głos Koszaliński”, nr 250 (6371), 6 IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71989) · PL  
+   S. 5: „Na inwestycje nie szczędzić pieniędzy...”, gospodarstwo w Wierzchowie w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
