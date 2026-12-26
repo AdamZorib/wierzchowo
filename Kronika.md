@@ -260,7 +260,7 @@ Węzeł kolejowy w Chojnicach został w Polsce. Niemcy zbudowali więc objazd:
 
 ### Szkoła dla wszystkich
 
-W 1927 roku szkoła miała trzy klasy i 86 dzieci: 65 katolickich i 21 ewangelickich. Uczyło w niej dwóch nauczycieli, po jednym z każdego wyznania. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1887 roku szkoła była katolicka i miała jednego nauczyciela. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) W wykazie z listopada 1900 roku przy Wierzchowie są już dwie posady i oba wyznania. [89](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku szkoła miała trzy klasy i 86 dzieci: 65 katolickich i 21 ewangelickich. Uczyło w niej dwóch nauczycieli, po jednym z każdego wyznania. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ### Nowy kościół
 
@@ -861,6 +861,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [„Thorner Zeitung”, Toruń, nr 293, 15 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1) · DE  
    Wiadomość z Chojnic z 12 grudnia: stolarz z Gr.-Jenznik jedzie na zderzakach — Odczyt ze skanu · XII 2026
+
+89. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 29: Firchau, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
