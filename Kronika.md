@@ -178,6 +178,14 @@ Gazeta ze Szczecina o ludziach, którzy w ulewie oblegali dworzec w Wierzchow
 
 W styczniu 1912 roku gazeta z Wrocławia podała, że wielki pożar zniszczył zamek pana von Parparta „w Firchau”, czyli w Wierzchowie. Przepadło całe wyposażenie i wiele cennych zabytków. Ogień miał się zacząć w pokoju dla służby. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4) Najpewniej chodziło o zamek w Zamartem. Tamtejszy dwór nazywał się od 1909 roku Bonstetten i należał do von Parpartów. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4FS3T5MKNWUQJPS4RRTVK2V4MXLSVTS?issuepage=10) [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RHW77TGWIUW3MAHZ2RCOWUISGTBW2NMA?issuepage=7) Opis zabytku też mówi o pożarze, ale podaje rok 1913. [134](https://zabytek.pl/pl/obiekty/zamarte-zespol-palacowy) Wierzchowo trafiło do gazety pewnie dlatego, że dwór miał adres „Bonstetten koło Firchau”. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=4)
 
+Właściciel Zamartego, Franz von Parpart, miał też dużą kolekcję sztuki. W 1884 roku mieszkał jeszcze w Szwajcarii, w zamku Hünegg nad jeziorem Thun. Wiosną gazeta podała, że urodził mu się syn. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBLV6JJ36O57TB7HKDZI4GQDOX5ATVY6?issuepage=4) [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG7LTJDB7PZRE2PBAPN56TAPHQWE24E2?issuepage=7) Zamek odziedziczył po bogatej krewnej, Adelheid von Parpart z domu von Bonstetten. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KO4ELM6BW6PG5C3YASAKFJ2UH7FG3ET2?issuepage=3) [142](https://www.plattformj.ch/artikel/137986/) Może od jej nazwiska wzięła się nowa nazwa dworu w Zamartem. Żadne źródło nie mówi tego wprost.
+
+18 marca 1912 roku, dwa miesiące po wiadomości o pożarze, w Berlinie zaczęła się licytacja tej kolekcji. Trwała pięć dni. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21) [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) Część rzeczy pochodziła jeszcze z zamku Hünegg. [143](https://archive.org/details/kunstsammlungenf00parp) Na początku najwięcej, 25 000 marek, dano za srebrną, złoconą czarę z Zurychu z XVI wieku. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3J6BYCQN2FUG666SOAATEJQFAAI5HYK?issuepage=15) Za 1252 pozycje z katalogu, bez obrazów, zapłacono razem około 300 000 marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) Pożar nie był powodem tej sprzedaży. Zapowiedziano ją już we wrześniu 1911 roku, wtedy na początek lutego. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6O7KUNQPFSXU2JWKN5JQRMTBJYUNP55Y?issuepage=16) Czy coś z kolekcji spłonęło w zamku, nie wiemy.
+
+![Kolekcja pana von Parparta](assets/u_parpart1912.webp)
+
+Ogłoszenie licytacji od 18 do 22 marca 1912 roku w Berlinie. Niżej jest druga kolekcja, porcelana z Wiednia. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21)
+
 ### Dwie osady
 
 W 1885 roku na dworcu mieszkały 84 osoby, w siedmiu domach. Cała gmina miała 445 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Wieś żyła z rolnictwa oraz handlu zbożem i drewnem. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
@@ -239,6 +247,10 @@ W grudniu 1906 roku gazeta opisała podróż stolarza Sch. z [Jęcznik Wielkic
 ### Majątek przy młynie
 
 W kwietniu 1913 roku gazeta podała, że Büttner sprzedał majątek Bruchmühle. Kupił go Dittrich, gospodarz z Wierzchowa. Zapłacił 245 000 marek. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1) Bruchmühle to najpewniej młyn koło wsi. W 1885 roku mieszkało tam 27 osób. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+
+Max Büttner był młynarzem i miał młyn wodny. Jego firmę sąd w [Człuchowie](https://adamzorib.github.io/czluchow/) wpisał w listopadzie 1906 roku. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODMTUSBIRYEEHIQVWN4TVHWASP5NHBHB?issuepage=28) Wykreślił ją 29 września 1913 roku, pół roku po wiadomości o sprzedaży. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKTSWINHR7JFLBOST4U7GGRUEIAH6CW3?issuepage=25)
+
+Dittrich to najpewniej Adolf Dietrich, w 1924 roku właściciel młyna w Bruchmühle. Razem z dwoma ludźmi z [Wielkich Jęcznik](https://adamzorib.github.io/jeczniki/), gospodarzem Johannem Konitzerem i kierownikiem mleczarni Viktorem Gornym, zamykał wtedy spółkę przy dworcu Firchau. Wspólnicy rozwiązali ją 22 września 1923 roku. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUUYSRD5KZ3OGACINUCXOXZ4T6S3U7K6?issuepage=20) Czym się zajmowała, nie wiemy.
 
 ### Listy strat
 
@@ -543,6 +555,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1906** — Gazeta pisze o stolarzu, który pojechał do Chojnic na zderzakach. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
 
 **I 1912** — Gazeta pisze o pożarze zamku, najpewniej w Zamartem. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4)
+
+**18–22 III 1912** — W Berlinie licytują kolekcję von Parparta z Zamartego. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21)
 
 **IV 1913** — Dittrich z Wierzchowa kupuje majątek Bruchmühle. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1)
 
@@ -1156,6 +1170,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [Deutsche Tageszeitung, 21 IV 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RHW77TGWIUW3MAHZ2RCOWUISGTBW2NMA?issuepage=7) · DE  
    S. 7: von Parpart jako właściciel dóbr Bonstetten. — Odczyt ze skanu · XII 2026
+
+136. [Deutscher Reichsanzeiger, 15 XI 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODMTUSBIRYEEHIQVWN4TVHWASP5NHBHB?issuepage=28) · DE  
+   S. 28: wpis firmy młynarza Maxa Büttnera z 5 listopada. — Odczyt ze skanu · XII 2026
+
+137. [Deutscher Reichsanzeiger, 1 X 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKTSWINHR7JFLBOST4U7GGRUEIAH6CW3?issuepage=25) · DE  
+   S. 25: firma Büttnera wykreślona 29 września. — Odczyt ze skanu · XII 2026
+
+138. [Deutscher Reichsanzeiger, 16 IV 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUUYSRD5KZ3OGACINUCXOXZ4T6S3U7K6?issuepage=20) · DE  
+   S. 20: spółka przy dworcu Firchau rozwiązana uchwałą z 22 IX 1923, kto ją zamyka. — Odczyt ze skanu · XII 2026
+
+139. [Der Reichsbote, 5 IV 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBLV6JJ36O57TB7HKDZI4GQDOX5ATVY6?issuepage=4) · DE  
+   S. 4: syn kapitana Franza von Parparta, zamek Hünegg. — Odczyt ze skanu · XII 2026
+
+140. [Bonner Zeitung, 27 V 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KO4ELM6BW6PG5C3YASAKFJ2UH7FG3ET2?issuepage=3) · DE  
+   S. 3, za gazetą z Berna: spadkobierca pani von Parpart, wdowy „von Rougemont-Bonstetten”, wywozi dzieła sztuki z zamku Hünegg. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Deutsche Tageszeitung, 28 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG7LTJDB7PZRE2PBAPN56TAPHQWE24E2?issuepage=7) · DE  
+   S. 7: Franz von Parpart, kapitan i szambelan, właściciel Jakobsdorf, ojciec Heriberta. — Odczyt ze skanu · XII 2026
+
+142. [Plattform J, artykuł o zamku Hünegg w Hilterfingen](https://www.plattformj.ch/artikel/137986/) · DE  
+   Zamek Alberta von Parparta i Adelheid z domu von Bonstetten. Krewny Franz (Neffe) sprzedał w 1884 roku dużą część zbiorów. — Opracowanie wtórne · odczyt XII 2026
+
+143. [Kunstsammlungen F. v. Parpart, katalog nr 1635 domu aukcyjnego Rudolph Lepke, Berlin 1912](https://archive.org/details/kunstsammlungenf00parp) · DE  
+   Wstęp: skąd pochodzi kolekcja. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Norddeutsche Allgemeine Zeitung, 30 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6O7KUNQPFSXU2JWKN5JQRMTBJYUNP55Y?issuepage=16) · DE  
+   S. 16: zapowiedź licytacji zbiorów szambelana von Parparta na początek lutego 1912 roku. — Odczyt ze skanu · XII 2026
+
+145. [Berliner Tageblatt, 12 III 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21) · DE  
+   S. 21: ogłoszenie licytacji od 18 do 22 marca. — Odczyt ze skanu · XII 2026
+
+146. [Tägliche Rundschau, 19 III 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3J6BYCQN2FUG666SOAATEJQFAAI5HYK?issuepage=15) · DE  
+   S. 15: początek licytacji i najwyższa cena. — Odczyt ze skanu · XII 2026
+
+147. [Berliner Abendpost, 23 III 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) · DE  
+   S. 3: koniec licytacji, 1252 numery za około 300 000 marek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
