@@ -104,6 +104,12 @@ Zmarł w 1881 roku. Dzień wcześniej zasłabł pod koniec mszy we własnej ka
 
 ## 1871–1918 · Dworzec na dwóch gruntach
 
+### Cztery pociągi dziennie
+
+Jesienią 1871 roku urząd zapowiedział, że 15 listopada ruszy kolej ze Złotowa do Chojnic. Wydrukował też rozkład jazdy. Przez Wierzchowo miały jeździć cztery pociągi dziennie, po dwa w każdą stronę. Były mieszane, czyli wiozły ludzi i towary. Do Chojnic odjeżdżały o 9.55 i o 20.10. Jechały 25 minut. W stronę Piły odjeżdżały o 8.29 i o 18.44. [84](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720)
+
+Według tego rozkładu można było rano pojechać do Chojnic i wieczorem wrócić.
+
 ### Gdzie do kościoła?
 
 Stację zbudowano między wsiami. Część budynków stanęła na ziemi Wierzchowa, część na ziemi Jęcznik. Były to dwie różne parafie. W 1874 roku urząd rozstrzygnął, że ewangelicy z dworca należą do Człuchowa. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
@@ -148,6 +154,10 @@ W 1885 roku na dworcu mieszkały 84 osoby, w siedmiu domach. Cała gmina mia�
 
 Na roboty do Saksonii jeździło stąd około 1890 roku tylko dwoje ludzi. W biedniejszej [Łękini](https://adamzorib.github.io/lekinia/#saksonia) wyjeżdżał co szósty mieszkaniec. [73](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
 
+### Nauczyciel w reklamie pigułek
+
+W lutym 1891 roku gazeta z Grudziądza wydrukowała reklamę szwajcarskich pigułek aptekarza Richarda Brandta. Był w niej list podpisany nazwiskiem Adalberta Escha, nauczyciela z Wierzchowa. Według reklamy Esch długo miał kłopoty z żołądkiem, a pigułki przyniosły mu dużą ulgę. Pudełko kosztowało markę. Reklama zapewniała też, że podpis jest poświadczony. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_040_245452/page/n5) Innego źródła o tym nie znamy. Czy Esch naprawdę tak uważał i czy dostał za to pieniądze, nie wiemy.
+
 ### Trzydzieści tysięcy cegieł
 
 Latem 1893 roku cegielnia z Piły wysłała koleją kilkaset tysięcy cegieł. Z dworca w Wierzchowie woźnica miał je zawieźć na budowę. Przy odbiorze okazało się, że brakuje około trzydziestu tysięcy. Cegłami, jak napisała gazeta, prowadzono już podobno „ożywiony handel”. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up) Kto je kupował, nie wiemy.
@@ -156,9 +166,23 @@ Latem 1893 roku cegielnia z Piły wysłała koleją kilkaset tysięcy cegieł.
 
 W środę 23 stycznia 1895 roku późnym wieczorem nauczyciel Dobrindt z Wierzchowa szedł do domu z dworca w Bukowie. Nagle ktoś zaczął go bić po głowie. Stracił przytomność i spadł ze skarpy. Leżał tam kilka godzin, w styczniu. Potem z trudem doszedł z powrotem do dworca i tam opatrzył go lekarz. Płaszcz i czapkę miał pocięte nożem. Sprawców nie znaleziono. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4)
 
+### „Chojnice, wysiadać”
+
+W lutym 1896 roku gazeta opisała żart z pociągu. Żona szklarza ze Złotowa jechała do Chojnic. W wagonie siedział hipnotyzer i pokazywał na podróżnych swoją sztukę, także na niej. Na stacji w Wierzchowie zawołał: „Chojnice, wysiadać”. Kobieta i pewien rolnik wysiedli, a pociąg pojechał dalej. Według gazety byli wtedy pozbawieni własnej woli. Dopiero potem zrozumieli, że to był żart. Rolnik miał sprawę w sądzie w Chojnicach i na nią nie zdążył. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n2)
+
+![„Konitz, aussteigen”](assets/u_hipnotyzer1896.webp)
+
+Po polsku: Chojnice, wysiadać. Tak hipnotyzer zawołał na stacji Firchau, czyli w Wierzchowie. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n2)
+
 ### Listonosz Nowitzki
 
 Listy z poczty w Wierzchowie roznosił po wsiach listonosz Nowitzki. W 1899 roku był już na emeryturze i mieszkał w [Jęcznikach Wielkich](https://adamzorib.github.io/jeczniki/). Jesienią dostał za swoją pracę państwową odznakę. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4)
+
+### Za późno na wysiadanie
+
+27 października 1900 roku wieczorem starsza kobieta jechała pociągiem do krewnych w [Ględowie](https://adamzorib.github.io/gledowo/). Na dworcu w Wierzchowie za późno się dowiedziała, że to już tutaj. Wyskoczyła z jadącego pociągu, obładowana bagażami. Koła obcięły jej prawą nogę poniżej kolana. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5)
+
+Na miejscu był sanitariusz ze związku byłych żołnierzy w Człuchowie. Założył jej opatrunek. Jeszcze tej nocy kobieta trafiła do szpitala w Człuchowie. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5)
 
 ### Skok z pociągu
 
@@ -167,6 +191,10 @@ W połowie sierpnia 1904 roku nocnym pociągiem wieziono kobietę do aresztu w
 ### Śmierć w Afryce
 
 8 grudnia 1905 roku pod Sandfontein, w dzisiejszej Namibii, zginął żołnierz Franz Bruessau „z Firchau”, najpewniej z naszego Wierzchowa. Dostał kulę w pierś. Razem z nim poległo czterech innych. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0) Niemieckie wojsko tłumiło tam powstanie miejscowych ludów, Herero i Nama. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [78](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
+
+### Na zderzakach
+
+W grudniu 1906 roku gazeta opisała podróż stolarza Sch. z [Jęcznik Wielkich](https://adamzorib.github.io/jeczniki/#zderzaki1906). Chciał jechać z Wierzchowa do Chojnic. Bilet jeszcze kupił, ale gdy wyszedł na peron, pociąg już ruszał. Wskoczył więc na zderzaki. Po drodze zobaczyli go dróżnicy. W Chojnicach kolejarze już na niego czekali. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1) Czy dostał karę, gazeta nie napisała.
 
 ### Majątek przy młynie
 
@@ -358,6 +386,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 VII 1856** — Jeschke zostaje biskupem pomocniczym. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
+**15 XI 1871** — Według zapowiedzi rusza kolej ze Złotowa do Chojnic. [84](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720)
+
 **1872** — Order dla nauczyciela Escha. [14](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262)
 
 **1872** — Zaczynają się przygotowania do budowy drugiego toru. [15](https://www.digitale-sammlungen.de/de/view/bsb10934041?page=1173)
@@ -370,13 +400,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 XI 1881** — Umiera biskup Jeschke. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
 
+**II 1891** — Reklama pigułek na żołądek powołuje się na nauczyciela Escha. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_040_245452/page/n5)
+
 **VIII 1893** — Za dworcem giną cegły. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up)
 
 **23 I 1895** — Napad na nauczyciela Dobrindta. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4)
 
+**II 1896** — Gazeta opisuje żart hipnotyzera na stacji. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n2)
+
+**27 X 1900** — Kobieta wyskakuje z pociągu i traci nogę. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5)
+
 **VIII 1904** — Aresztowana kobieta wyskakuje z pociągu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1)
 
 **8 XII 1905** — W Afryce ginie Franz Bruessau. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0)
+
+**XII 1906** — Gazeta pisze o stolarzu, który pojechał do Chojnic na zderzakach. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
 
 **IV 1913** — Dittrich z Wierzchowa kupuje majątek Bruchmühle. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1)
 
@@ -808,6 +846,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [„Die Presse”, Toruń, nr 89, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1) · DE  
    Wiadomość z Człuchowa z 13 kwietnia: sprzedaż majątku Bruchmühle — Odczyt ze skanu · XII 2026
+
+84. [Dziennik urzędowy rejencji w Kwidzynie, nr 46, 15 XI 1871](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720) · DE  
+   S. 214–215, nr 8: otwarcie odcinka Flatow–Conitz 15 listopada i rozkład jazdy, stacja Firchau — Odczyt ze skanu · XII 2026
+
+85. [„Der Gesellige”, Grudziądz, nr 40, 17 II 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_040_245452/page/n5) · DE  
+   Reklama szwajcarskich pigułek z listem nauczyciela Adalberta Escha z Firchau — Odczyt ze skanu · XII 2026
+
+86. [„Der Gesellige”, Grudziądz, nr 31, 6 II 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n2) · DE  
+   Wiadomość ze Złotowa z 3 lutego: żart hipnotyzera na stacji Firchau — Odczyt ze skanu · XII 2026
+
+87. [„Der Gesellige”, Grudziądz, nr 256, 1 XI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5) · DE  
+   Wiadomość z powiatu człuchowskiego z 28 października: wypadek na dworcu Firchau — Odczyt ze skanu · XII 2026
+
+88. [„Thorner Zeitung”, Toruń, nr 293, 15 XII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1) · DE  
+   Wiadomość z Chojnic z 12 grudnia: stolarz z Gr.-Jenznik jedzie na zderzakach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
