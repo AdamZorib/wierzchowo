@@ -420,6 +420,12 @@ W 2009 roku Dom Dziecka przeniósł się do Człuchowa, a część dzieci do 
 
 Na początku sierpnia 2009 roku starosta nie wiedział jeszcze, co będzie potem w budynku w Wierzchowie. Myślał o domu pomocy społecznej albo o ośrodku dla młodzieży. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82450) Rok później w Wierzchowie działał już Młodzieżowy Ośrodek Socjoterapii, czyli szkoła z internatem dla młodzieży, która potrzebuje pomocy. Mieści się najpewniej w dawnym Domu Dziecka. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637) Działa do dziś, na Dworcu przy ulicy Szkolnej. [99](https://moswierzchowo.pl/)
 
+### Hala przy szkole
+
+We wrześniu 2009 roku przy szkole na Dworcu zaczęto budować halę sportową. Miała kosztować 3,5 miliona złotych i być gotowa na początku 2011 roku. Po jej budowie szkoła miała mieć dwa razy więcej powierzchni do ogrzania, więc powiększano też kotłownię na słomę. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
+
+Obok planowano Orlik, czyli boisko z rządowego programu. Gmina starała się o nie na 2009 rok, ale trafiła na listę rezerwową. Rok później pieniądze się znalazły. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) Dalszego ciągu nie znaleźliśmy.
+
 ### Dziś
 
 W 2025 roku wieś miała 302 mieszkańców, a Dworzec 535. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Osada przy torach jest dziś większa od wsi, od której wzięła nazwę. Duży kościół parafialny został jednak we wsi. Proboszcz nazwał to w 2009 roku paradoksem. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
@@ -549,6 +555,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jesień 2005** — Uczniowie zbierają ponad dwie tony żołędzi i kasztanów. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
 **2009** — Dom Dziecka przenosi się do Człuchowa i Czarnego. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+
+**IX 2009** — Początek budowy hali przy szkole na Dworcu. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
 **VII 2010** — W Wierzchowie działa już ośrodek socjoterapii. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
 
@@ -1062,6 +1070,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Freiberger Anzeiger und Tageblatt, 18 X 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3POS2MJL4OWJJP3NWD5T4M6TOUAZQFES?issuepage=5) · DE  
    s. 5: linia Firchau–Malbork otwarta dla cywilów. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
+   S. 3: budowa hali i kotłowni, plan boiska Orlik przy szkole w Wierzchowie Dworcu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
