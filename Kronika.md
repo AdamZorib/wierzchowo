@@ -28,7 +28,7 @@ Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi s
 
 ### Kościół i karczma
 
-W 1570 roku wieś miała kościół, karczmę i 60 łanów. Dziewięć stało pustych. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) Drewniany kościół świętej Anny zbudowano podobno w 1546 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+W 1570 roku wieś miała kościół, karczmę i 60 łanów. Dziewięć stało pustych. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n239/mode/1up) Drewniany kościół świętej Anny zbudowano podobno w 1546 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Gazeta z 1927 roku podała inną datę, 1599 rok. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6)
 
 ### Trzy lata bez młyna
 
@@ -40,13 +40,15 @@ Pismo dla młynarza Bonina, druk z 1935 roku. [40](https://polona.pl/preview/8
 
 W zamian chłopi z czterech wsi mieli mleć tylko w tutejszych młynach. Bonin miał za to żywić zamkowe psy myśliwskie i co roku utuczyć wieprza. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Pismo potwierdził w Warszawie król Zygmunt III. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+4 sierpnia 1615 roku pismo potwierdził w Warszawie król Zygmunt III. [40](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Dniem i nocą
 
 Drugi młyn nazywano wierzchowskim. W 1622 roku starosta zatwierdził w nim Christoffa Bonina. Wieś musiała mu pomagać, kiedy przychodziła wielka woda. Ludzie mieli stawać przy grobli „za dnia i w nocy, ilekroć trzeba”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Młynarz płacił też wsi pięć grzywien rocznie. Były na wypadek wojny, żeby wieś mogła wystawić żołnierza. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W 1635 roku obaj młynarze z Wierzchowa zgodzili się mleć ludziom z [Mosin](https://adamzorib.github.io/mosiny/) i [Słupi](https://adamzorib.github.io/slupia/) za połowę zwykłej zapłaty. Gospodarze i sołtysi mieli im za to dawać po trzy korce żyta na świętego Marcina. [42](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Jeden z szesnastu
 
@@ -64,7 +66,7 @@ W 1695 roku w dzwonnicy wisiały trzy dzwony. Ksiądz przyjeżdżał co drug�
 
 ## 1772–1871 · Msza za żywego
 
-W 1773 roku wieś miała 113 mieszkańców. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) W grudniu 1867 roku było ich 314, a cztery lata później 372, razem z młynem i dworcem. [57](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) W 1813 roku przechodzili tędy żołnierze wracający spod Moskwy. Przynieśli zarazę. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+W 1773 roku wieś miała 113 mieszkańców. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) W 1813 roku przechodzili tędy żołnierze wracający spod Moskwy. Przynieśli zarazę. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html) W grudniu 1867 roku wieś miała 314 mieszkańców, a cztery lata później 372, razem z młynem i dworcem. [57](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ![Dwa młyny i klasztor](assets/mapa17961802.webp)
 
@@ -78,7 +80,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [76](https://w
 
 ### Chałupa i młyn
 
-W 1834 roku w człuchowskiej gospodzie „Pod Komturem” licytowano prawo do polowania na polach wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) Dwa lata wcześniej na sprzedaż poszło wolne sołectwo Gottlieba Hellera. Wyceniono je na 950 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) W 1836 roku sąd ogłosił sprzedaż domu Daniela Schütta, razem ze stodołą i ogrodem. Ten był wart 61 talarów. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) Jedenaście lat później na sprzedaż poszedł młyn Ernsta Rosenowa. Był wart 20 475 talarów. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) Za taką sumę można by kupić ponad trzysta chałup Schütta.
+W 1832 roku na sprzedaż poszło wolne sołectwo Gottlieba Hellera. Wyceniono je na 950 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) Dwa lata później w człuchowskiej gospodzie „Pod Komturem” licytowano prawo do polowania na polach wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) W 1836 roku sąd ogłosił sprzedaż domu Daniela Schütta, razem ze stodołą i ogrodem. Dom był wart 61 talarów. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) W 1847 roku na sprzedaż poszedł młyn Ernsta Rosenowa. Był wart 20 475 talarów. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043)
 
 ![Chałupa za 61 talarów](assets/chalupa1836.webp)
 
@@ -132,13 +134,15 @@ Jesienią 1871 roku urząd zapowiedział, że 15 listopada ruszy kolej ze Złot
 
 Według tego rozkładu można było rano pojechać do Chojnic i wieczorem wrócić.
 
+W 1872 roku zaczęto przygotowania do budowy drugiego toru. [15](https://www.digitale-sammlungen.de/de/view/bsb10934041?page=1173)
+
 ### Drezyna we mgle
 
 10 października 1873 roku około wpół do siódmej rano między Wierzchowem a Chojnicami jechała drezyna, mały wózek szynowy. Był na niej mistrz torowy i czterech robotników. Od strony Chojnic nadjechał pociąg roboczy. Według gazety zawiniła podobno gęsta mgła, przez którą nie było go widać na czas. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3WN63RZ23CPVVO4B5ORHWTYQJYUHGAQ?issuepage=3)
 
 Dwaj robotnicy zdążyli zeskoczyć. Dwaj inni byli ciężko ranni. Mistrz torowy zmarł. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3WN63RZ23CPVVO4B5ORHWTYQJYUHGAQ?issuepage=3)
 
-### Gdzie do kościoła?
+### Dworzec, parafia i urząd
 
 Stację zbudowano między wsiami. Część budynków stanęła na ziemi Wierzchowa, część na ziemi Jęcznik. Były to dwie różne parafie. W 1874 roku urząd rozstrzygnął, że ewangelicy z dworca należą do Człuchowa. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
 
@@ -146,9 +150,11 @@ Stację zbudowano między wsiami. Część budynków stanęła na ziemi Wierzcho
 
 Urzędowe pismo o tym, dokąd ewangelicy ze stacji mają chodzić do kościoła. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
 
-### 20 marca 1875
+W 1874 roku zaczął też działać w Wierzchowie urząd stanu cywilnego. Zapisywano w nim narodziny, śluby i zgony także z Bukowa. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
-Tego dnia na stacji zderzyły się dwa pociągi towarowe. Lokomotywa i kilka wagonów wypadły z szyn. Pięciu kolejarzy odniosło rany. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255) Pisała o tym gazeta w dalekim Lipsku.
+### Zderzenie na stacji
+
+20 marca 1875 roku na stacji zderzyły się dwa pociągi towarowe. Lokomotywa i kilka wagonów wypadły z szyn. Pięciu kolejarzy odniosło rany. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255) Pisała o tym gazeta w dalekim Lipsku.
 
 ![„Wypadki”](assets/zderzenie1875.webp)
 
@@ -161,8 +167,6 @@ W maju 1878 roku urzędowa gazeta wydrukowała statut związku łąkowego z [D
 ### Nauczyciel Esch
 
 W 1872 roku nauczyciel Esch dostał od króla order. [14](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262) Piętnaście lat później uczył tu Adalbert Esch. Miał 107 uczniów i żadnej pomocy. W roku orderu miał dopiero 24 lata, więc nagrodzono raczej kogoś starszego, może jego ojca. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
-
-W 1874 roku w Wierzchowie zaczął działać urząd stanu cywilnego. Zapisywano w nim narodziny, śluby i zgony także z Bukowa. [17](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 ### Cesarz się nie pokazał
 
@@ -179,16 +183,6 @@ W Chojnicach pleciono wieńce i girlandy. Dziewczynki miały stanąć na dworc
 Gazeta ze Szczecina o ludziach, którzy w ulewie oblegali dworzec w Wierzchowie. [67](https://archive.org/details/jbc.bj.uj.edu.pl.0423_NDIGCZAS042923_110114024/page/n1/mode/1up)
 
 10 września osobny pociąg przywiózł całe gimnazjum z Chojnic. Cesarz w ostatniej chwili zmienił plan i pojechał prosto do Berlina. Uczniowie powitali więc jego syna. Następca tronu porozmawiał z dyrektorem i z kilkoma chłopcami. [68](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=54) Zjadł na dworcu śniadanie i też odjechał. [69](https://www.digitale-sammlungen.de/de/view/bsb00085440?page=184) Wcześniej, przy zamku w Zamartem, spotkał szkołę z [Debrzna](https://adamzorib.github.io/debrzno/#najmniejszy1881) i podniósł wysoko najmniejszego ucznia.
-
-W styczniu 1912 roku gazeta z Wrocławia podała, że wielki pożar zniszczył zamek pana von Parparta „w Firchau”, czyli w Wierzchowie. Przepadło całe wyposażenie i wiele cennych zabytków. Ogień miał się zacząć w pokoju dla służby. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4) Najpewniej chodziło o zamek w Zamartem. Tamtejszy dwór nazywał się od 1909 roku Bonstetten i należał do von Parpartów. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4FS3T5MKNWUQJPS4RRTVK2V4MXLSVTS?issuepage=10) [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RHW77TGWIUW3MAHZ2RCOWUISGTBW2NMA?issuepage=7) Opis zabytku też mówi o pożarze, ale podaje rok 1913. [134](https://zabytek.pl/pl/obiekty/zamarte-zespol-palacowy) Wierzchowo trafiło do gazety pewnie dlatego, że dwór miał adres „Bonstetten koło Firchau”. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=4)
-
-Właściciel Zamartego, Franz von Parpart, miał też dużą kolekcję sztuki. W 1884 roku mieszkał jeszcze w Szwajcarii, w zamku Hünegg nad jeziorem Thun. Wiosną gazeta podała, że urodził mu się syn. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBLV6JJ36O57TB7HKDZI4GQDOX5ATVY6?issuepage=4) [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG7LTJDB7PZRE2PBAPN56TAPHQWE24E2?issuepage=7) Zamek odziedziczył po bogatej krewnej, Adelheid von Parpart z domu von Bonstetten. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KO4ELM6BW6PG5C3YASAKFJ2UH7FG3ET2?issuepage=3) [142](https://www.plattformj.ch/artikel/137986/) Może od jej nazwiska wzięła się nowa nazwa dworu w Zamartem. Żadne źródło nie mówi tego wprost.
-
-18 marca 1912 roku, dwa miesiące po wiadomości o pożarze, w Berlinie zaczęła się licytacja tej kolekcji. Trwała pięć dni. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21) [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) Część rzeczy pochodziła jeszcze z zamku Hünegg. [143](https://archive.org/details/kunstsammlungenf00parp) Na początku najwięcej, 25 000 marek, dano za srebrną, złoconą czarę z Zurychu z XVI wieku. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3J6BYCQN2FUG666SOAATEJQFAAI5HYK?issuepage=15) Za 1252 pozycje z katalogu, bez obrazów, zapłacono razem około 300 000 marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) Pożar nie był powodem tej sprzedaży. Zapowiedziano ją już we wrześniu 1911 roku, wtedy na początek lutego. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6O7KUNQPFSXU2JWKN5JQRMTBJYUNP55Y?issuepage=16) Czy coś z kolekcji spłonęło w zamku, nie wiemy.
-
-![Kolekcja pana von Parparta](assets/u_parpart1912.webp)
-
-Ogłoszenie licytacji od 18 do 22 marca 1912 roku w Berlinie. Niżej jest druga kolekcja, porcelana z Wiednia. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21)
 
 ### Dwie osady
 
@@ -252,6 +246,18 @@ Po kilku minutach cały był w ogniu. Obsługa z trudem go odczepiła i odsun
 
 W grudniu 1906 roku gazeta opisała podróż stolarza Sch. z [Jęcznik Wielkich](https://adamzorib.github.io/jeczniki/#zderzaki1906). Chciał jechać z Wierzchowa do Chojnic. Bilet jeszcze kupił, ale gdy wyszedł na peron, pociąg już ruszał. Wskoczył więc na zderzaki. Po drodze zobaczyli go dróżnicy. W Chojnicach kolejarze już na niego czekali. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1) Czy dostał karę, gazeta nie napisała.
 
+### Pożar zamku i licytacja w Berlinie
+
+W styczniu 1912 roku gazeta z Wrocławia podała, że wielki pożar zniszczył zamek pana von Parparta „w Firchau”, czyli w Wierzchowie. Przepadło całe wyposażenie i wiele cennych zabytków. Ogień miał się zacząć w pokoju dla służby. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4) Najpewniej chodziło o zamek w Zamartem, do którego w 1881 roku miał pojechać cesarz. Tamtejszy dwór nazywał się od 1909 roku Bonstetten i należał do von Parpartów. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4FS3T5MKNWUQJPS4RRTVK2V4MXLSVTS?issuepage=10) [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RHW77TGWIUW3MAHZ2RCOWUISGTBW2NMA?issuepage=7) Opis zabytku też mówi o pożarze, ale podaje rok 1913. [134](https://zabytek.pl/pl/obiekty/zamarte-zespol-palacowy) Wierzchowo trafiło do gazety pewnie dlatego, że dwór miał adres „Bonstetten koło Firchau”. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=4)
+
+Właściciel Zamartego, Franz von Parpart, miał też dużą kolekcję sztuki. W 1884 roku mieszkał jeszcze w Szwajcarii, w zamku Hünegg nad jeziorem Thun. Wiosną gazeta podała, że urodził mu się syn. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PBLV6JJ36O57TB7HKDZI4GQDOX5ATVY6?issuepage=4) [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HG7LTJDB7PZRE2PBAPN56TAPHQWE24E2?issuepage=7) Zamek odziedziczył po bogatej krewnej, Adelheid von Parpart z domu von Bonstetten. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KO4ELM6BW6PG5C3YASAKFJ2UH7FG3ET2?issuepage=3) [142](https://www.plattformj.ch/artikel/137986/) Może od jej nazwiska wzięła się nowa nazwa dworu w Zamartem. Żadne źródło nie mówi tego wprost.
+
+18 marca 1912 roku, dwa miesiące po wiadomości o pożarze, w Berlinie zaczęła się licytacja tej kolekcji. Trwała pięć dni. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21) [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) Część rzeczy pochodziła jeszcze z zamku Hünegg. [143](https://archive.org/details/kunstsammlungenf00parp) Na początku najwięcej, 25 000 marek, dano za srebrną, złoconą czarę z Zurychu z XVI wieku. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3J6BYCQN2FUG666SOAATEJQFAAI5HYK?issuepage=15) Za 1252 pozycje z katalogu, bez obrazów, zapłacono razem około 300 000 marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) Pożar nie był powodem tej sprzedaży. Zapowiedziano ją już we wrześniu 1911 roku, wtedy na początek lutego. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6O7KUNQPFSXU2JWKN5JQRMTBJYUNP55Y?issuepage=16) Czy coś z kolekcji spłonęło w zamku, nie wiemy.
+
+![Kolekcja pana von Parparta](assets/u_parpart1912.webp)
+
+Ogłoszenie licytacji od 18 do 22 marca 1912 roku w Berlinie. Niżej jest druga kolekcja, porcelana z Wiednia. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W6YU47XZSJESNXPFDSMMDBV6RTFBDETS?issuepage=21)
+
 ### Majątek przy młynie
 
 W kwietniu 1913 roku gazeta podała, że Büttner sprzedał majątek Bruchmühle. Kupił go Dittrich, gospodarz z Wierzchowa. Zapłacił 245 000 marek. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1) Bruchmühle to najpewniej młyn koło wsi. W 1885 roku mieszkało tam 27 osób. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
@@ -264,7 +270,7 @@ Dittrich to najpewniej Adolf Dietrich, w 1924 roku właściciel młyna w Bruc
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 46 wpisów z miejscem Firchau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Firschau. To 40 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Josef Wiese, Paul Theus, Gustav Kroloff, Johann Schmidt. Z 1916 roku: August Domrose. Z 1917 roku: Ludwig Koch, Wilhelm Döpke, Franz Döbke. [82](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1915 roku: Josef Wiese, Paul Theus, Gustav Kroloff, Johann Schmidt. Z 1916 roku: August Domrose. Z 1917 roku: Ludwig Koch, Wilhelm Döpke, Franz Döbke. [82](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Siedmiu innych jest wśród zaginionych. [82](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -288,7 +294,7 @@ Ogłoszenie starosty chojnickiego. [32](https://polona.pl/preview/106aa5c8-16ab-
 
 Celnicy w Wierzchowie pilnowali, żeby nikt nie wywoził towarów bez pozwolenia. Najpewniej na początku 1922 roku zabrali skórzaną aktówkę. Jechał z nią kierownik oddziału hamburskiej firmy w Rewlu, dzisiejszym Tallinie. Woził w niej papiery. Poskarżył się, ale urząd odpisał, że na aktówkę też trzeba pozwolenia. Wystarczyłoby jedno, na pierwszy wyjazd. Jeśli podróżny się nie zgadza, może złożyć skargę, a rozstrzygnie ją Sąd Gospodarczy Rzeszy. Gazeta z Hamburga kpiła, że taki sąd ma się zająć pustą aktówką. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5IMLWBQHKB72TUFGVORCPCBCATC6JGH?issuepage=5) Jak to się skończyło, nie wiemy.
 
-W sierpniu dziennikarz berlińskiej gazety opisał podróż do Gdańska. Niemiecki celnik wszedł do wagonu w nocy, niedługo za Piłą. Sięgnął do walizki, zapytał o gotówkę i cygara. U pewnego cudzoziemca znalazł szlachetne kamienie, które ten próbował przemycić. W Wierzchowie ten człowiek musiał wysiąść, razem z kamieniami, nowymi butami, skarpetami i krawatami. Pociąg pojechał dalej bez niego. Skąd był i jaką dostał karę, dziennikarz nie napisał. W Chojnicach byli już polscy celnicy. Tam z bagażem wychodzili wszyscy, do małej drewnianej budki. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/25FAV3ZMXT5EHVEECJYZ3DHHLSLHNEK2?issuepage=1)
+W sierpniu 1922 roku dziennikarz berlińskiej gazety opisał podróż do Gdańska. Niemiecki celnik wszedł do wagonu w nocy, niedługo za Piłą. Sięgnął do walizki, zapytał o gotówkę i cygara. U pewnego cudzoziemca znalazł szlachetne kamienie, które ten próbował przemycić. W Wierzchowie ten człowiek musiał wysiąść, razem z kamieniami, nowymi butami, skarpetami i krawatami. Pociąg pojechał dalej bez niego. Skąd był i jaką dostał karę, dziennikarz nie napisał. W Chojnicach byli już polscy celnicy. Tam z bagażem wychodzili wszyscy, do małej drewnianej budki. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/25FAV3ZMXT5EHVEECJYZ3DHHLSLHNEK2?issuepage=1)
 
 Na granicy bano się też chorób. Wiosną 1922 roku na stacji działała placówka lekarska i stał wagon do odwszawiania. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GEH4ARGLKGLGUWUYCPJSG52Y7RLMNPUT?issuepage=1) [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4KEMJMVRMO27D72QJVEGEU5TCGL53RKQ?issuepage=2) Niedługo potem placówkę zamknięto i połączono z placówką w Pile, a pociąg do odwszawiania przeniesiono do Krzyża, po niemiecku Kreuz. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OMJSBTEU74AQFM2Q6OUFLVZFLW7NY73S?issuepage=10)
 
@@ -364,7 +370,7 @@ Kilka dni później do tego samego obozu jechał korespondent gazety. Pociąg po
 
 ### Nowy kościół
 
-Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano najpóźniej w czerwcu 1927 roku. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. Mieszkali tam urzędnicy i robotnicy, którzy przyjechali z nową granicą. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
+W 1923 roku, już po zmianie granic, Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano najpóźniej w czerwcu 1927 roku. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. Mieszkali tam urzędnicy i robotnicy, którzy przyjechali z nową granicą. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
 
 ![Stary kościół](assets/kosciol1927.webp)
 
@@ -398,13 +404,13 @@ W sobotę 8 sierpnia 1936 roku poleciały dalej, do Zagłębia Ruhry. Było ic
 
 ### 1 września 1939
 
-Nad ranem niemiecki pociąg pancerny wjechał na dworzec w Chojnicach. Polacy go odparli, a dowódca pociągu zginął. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/) [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Po południu Niemcy i tak zajęli miasto. [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Według jednego z opracowań pociąg ruszył właśnie stąd, około czwartej rano. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+1 września 1939 roku Niemcy napadły na Polskę. Nad ranem niemiecki pociąg pancerny wjechał na dworzec w Chojnicach. Polacy go odparli, a dowódca pociągu zginął. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/) [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Po południu Niemcy i tak zajęli miasto. [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Według jednego z opracowań pociąg ruszył właśnie stąd, około czwartej rano. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
-1 września 1939 roku Niemcy napadły na Polskę i zajęły te ziemie. 18 października niemiecka gazeta podała, że w Tczewie gotowy jest prowizoryczny most kolejowy. Linię z Wierzchowa przez Chojnice i Tczew do Malborka otwarto w ograniczonym zakresie dla cywilów. Trzeba było mieć dowód ze zdjęciem. Na zajętej polskiej ziemi nie wolno było wysiadać. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3POS2MJL4OWJJP3NWD5T4M6TOUAZQFES?issuepage=5)
+18 października niemiecka gazeta podała, że w Tczewie gotowy jest prowizoryczny most kolejowy. Linię z Wierzchowa przez Chojnice i Tczew do Malborka otwarto w ograniczonym zakresie dla cywilów. Trzeba było mieć dowód ze zdjęciem. Na zajętej polskiej ziemi nie wolno było wysiadać. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3POS2MJL4OWJJP3NWD5T4M6TOUAZQFES?issuepage=5)
 
-### 12 grudnia 1941
+### Transport do Rygi
 
-Tego dnia przez stację Firchau przejechał pociąg, którym niemiecka policja wywoziła Żydów z Nadrenii do getta w Rydze. Wiemy o tym z poufnego raportu, który napisał dowódca eskorty, kapitan policji Paul Salitter. Według niego w wagonach było 1007 osób, od niemowląt po ludzi 65-letnich. Jechali od poprzedniego dnia. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
+12 grudnia 1941 roku przez stację Firchau przejechał pociąg, którym niemiecka policja wywoziła Żydów z Nadrenii do getta w Rydze. Wiemy o tym z poufnego raportu, który napisał dowódca eskorty, kapitan policji Paul Salitter. Według niego w wagonach było 1007 osób, od niemowląt po ludzi 65-letnich. Jechali od poprzedniego dnia. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
 
 Salitter zapisał, że o dziesiątej rano kazał ze stacji Firchau zawiadomić Chojnice. Pociąg miał tam stanąć na godzinę na bocznym torze. Dowódca chciał przesadzić część ludzi do pustego wagonu, dać im wodę i przestawić wagon swojej straży. Tuż przed Chojnicami przeciążony wagon się rozerwał. Pociąg naprawiono prowizorycznie i pojechał dalej. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
 
@@ -414,7 +420,7 @@ To relacja sprawcy, pisana dla przełożonych. Kolejarza z Chojnic, który nie 
 
 20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i Dębnicy ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
-Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, [Słupi](https://adamzorib.github.io/slupia/) i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
+Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, Słupi i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
 
 ## Od 1945 · Zapas na sto lat
 
@@ -502,7 +508,7 @@ Jesienią 2001 roku do Domu Dziecka przyjechały dary z Anglii i Holandii. An
 
 W listopadzie 2001 roku mieszkaniec Wierzchowa opowiadał w gazecie o śladach dawnej granicy. W jego domu mieszkali kiedyś niemieccy celnicy. Koło późniejszego Domu Dziecka były kwatery oficerów. W niemieckim urzędzie celnym był w 2001 roku bar i mieszkanie. W budynku polskiego urzędu do niedawna działała leśniczówka, ale potem został po nim pusty plac. Można go było poznać po wysokich świerkach. Rosły w jednym rzędzie, bo kiedyś posadzono je wokół budynków. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
-### Dwie tony żołędzi i kasztanów
+### Kotłownia na słomę i dwie tony żołędzi
 
 W 2003 roku szkoła w Wierzchowie była największa w gminie Człuchów. Razem z filią uczyło się w niej blisko czterystu uczniów podstawówki i gimnazjum. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) 30 września ruszyła przy niej kotłownia na słomę. W szkołach gminy była to pierwsza taka kotłownia. Kosztowała 355 tysięcy złotych. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74585)
 
@@ -594,13 +600,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 I 1889** — Rolnicy mają razem kupować nawozy. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
-**II 1891** — Reklama pigułek na żołądek powołuje się na nauczyciela Escha. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_040_245452/page/n5)
-
-**VIII 1893** — Za dworcem giną cegły. [70](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up)
-
 **23 I 1895** — Napad na nauczyciela Dobrindta. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4)
-
-**II 1896** — Gazeta opisuje żart hipnotyzera na stacji. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_031_257446/page/n2)
 
 **27 X 1900** — Kobieta wyskakuje z pociągu i traci nogę. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_256_260935/page/n5)
 
@@ -609,8 +609,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 IX 1905** — Między stacjami płonie wagon z jedwabiem i kiełbasą. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S46KO3RZYTIWEBOYCIQLC3BWYK6LID3M?issuepage=9)
 
 **8 XII 1905** — W Afryce ginie Franz Bruessau. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0)
-
-**XII 1906** — Gazeta pisze o stolarzu, który pojechał do Chojnic na zderzakach. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
 
 **I 1912** — Gazeta pisze o pożarze zamku, najpewniej w Zamartem. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4)
 
@@ -627,8 +625,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1922** — Podróżny zostaje na stacji bez kapelusza i płaszcza. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101589/page/n5/mode/1up)
 
 **1923** — Własna parafia katolicka. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
-
-**IX 1924** — Gazeta pisze o Polce, która pojechała do Malborka nie tym pociągiem. [152](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_206_265834/page/n1)
 
 **26 III 1927** — Umowa o pociągach przez Polskę. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
@@ -656,25 +652,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1949** — Otwarcie Domu Dziecka. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
 
+**jesień 1954** — Koniec gminy Wierzchowo. Wieś trafia do gromady Jęczniki Wielkie. [90](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+**1960** — Na Dworcu zaczyna się budowa szkoły. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+
 **IX 1972** — Gazeta opisuje nagrodzoną oborę z zawieszoną kolejką. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71989)
 
 **IX 1982** — Filia ogniska muzycznego dla Domu Dziecka. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688)
-
-**XII 1982** — Hodowca krów skarży się na „męczenie” mleka. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
 
 **8 IV 1983** — Bułki pod ladą. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
 **Zima 1985/1986** — Mieszkańcy Dworca robią lodowisko. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
-**VI 2001** — Gazeta: obraz „Astry” sprzedano na licytacji za 250 złotych. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67595)
-
-**VII 2001** — Licytacja domku z 27 tysięcy zapałek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
-
 **XI 2001** — Holendrzy przywożą jedenaście ton darów. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
-
-**XI 2001** — Mieszkaniec opowiada w gazecie o śladach dawnej granicy. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
-
-**V 2002** — Na pikniku licytują model Domu Dziecka z marcepanu. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384)
 
 **30 IX 2003** — Rusza kotłownia na słomę. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74585)
 
