@@ -424,6 +424,8 @@ Do 1954 roku Wierzchowo było siedzibą gminy. [1](https://pl.wikipedia.org/wik
 
 W marcu 1947 roku wydrukowano listę niemieckich firm, które przechodziły na własność państwa. Jest na niej stacja benzynowa przy dworcu w Wierzchowie. Należała do Johanna Nassa. Miał on też stacje w Człuchowie, [Przechlewie](https://adamzorib.github.io/przechlewo/) i [Uniechowie](https://adamzorib.github.io/uniechow/#nazwa). [150](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up)
 
+Na podobnym wykazie z połowy marca są piekarnia, bez nazwiska, i młyn wodny, przy którym zapisano „Wisbert Fetke”. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1924 roku młyn w Bruchmühle, najpewniej koło wsi, miał Adolf Dietrich. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUUYSRD5KZ3OGACINUCXOXZ4T6S3U7K6?issuepage=20) Czy to ten sam młyn, nie wiemy.
+
 ### Sto czternaście rodzin
 
 We wrześniu 1947 roku mieszkały w Wierzchowie 103 rodziny polskie i 11 ukraińskich. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [54](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
@@ -1255,6 +1257,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 152. [Dziennik Pomorski, 5 IX 1924](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_206_265834/page/n1) · PL  
    S. 2: „Skutki nieświadomości”. Polka z biletem do Malborka musi wysiąść w Chojnicach. — Odczyt ze skanu · XII 2026
+
+153. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4164: młyn wodny, „Wizrechowo”, Wisbert Fetke; s. 147, nr 3736: piekarnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
