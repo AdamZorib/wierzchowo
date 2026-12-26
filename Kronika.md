@@ -22,7 +22,7 @@ Druk z 1921 roku. „Von erbarn altsessenen luten” znaczy „od czcigodnych,
 
 Wieś miała 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Cztery dostał pleban, „wszystkim wiernym duszom ku pociesze”. Od każdego czynszowego łanu trzeba było oddać pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna), dwie kury, owies i trzy dni pracy przy sianie. Sołtys mógł łowić ryby za własnym podwórzem, wędką albo saczkiem. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi sędzia Kunke Zcenge. Wśród świadków był Rudiger z Lessin, pisarz komtura. Był chyba także plebanem w sąsiednim [Bukowie](https://adamzorib.github.io/bukowo/). [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi sędzia Kunke Zcenge. Wśród świadków był Rudiger z Lessin, pisarz komtura. Był chyba także plebanem w sąsiednim Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Woda przerwała groblę
 
@@ -298,7 +298,7 @@ Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wier
 
 ## Od 1945 · Zapas na sto lat
 
-Do 1954 roku Wierzchowo było siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) Dworzec nazywał się wtedy przez jakiś czas Załęże. [44](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+Do 1954 roku Wierzchowo było siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) Dworzec nazywał się wtedy przez jakiś czas Załęże. [44](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Jesienią 1954 roku gminę podzielono. Wierzchowo trafiło do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Jęczniki Wielkie](https://adamzorib.github.io/jeczniki/). [90](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 ### Sto czternaście rodzin
 
@@ -318,11 +318,21 @@ Jeden z chłopców trafił do Domu Dziecka w wieku czterech lat, koło 1954 r
 
 W 1960 roku zaczęto budować szkołę na Dworcu. Wiejską szkołę, z jednym nauczycielem, zamknięto. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
+### Nuty i cztery ściany
+
+We wrześniu 1982 roku ognisko muzyczne z Człuchowa otworzyło w Wierzchowie filię. Uczyło się w niej czterdzieścioro dzieci z Domu Dziecka. Gazeta napisała, że grają „z takim zapałem, że chyba niedługo… zaczną koncertować publicznie”. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688)
+
+Filię założył plastyk Zbigniew Januszewski, prezes Towarzystwa Miłośników Ziemi Człuchowskiej. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688) Dla Domu Dziecka wykonał też cztery dzieła na ścianach. Pokazał na nich legendę o Lechu, Stefana Czarnieckiego pod Człuchowem oraz sceny związane z Kopernikiem i Staszicem. Czy były to malowidła, gazeta nie napisała. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747) Czy coś z nich zostało, nie wiemy.
+
 ### Bułki pod ladą
 
 8 kwietnia 1983 roku klient sklepu poprosił o trzy bułki. Sprzedawczyni porozmawiała z koleżanką, schowała bułki pod ladę i wróciła z wiadomością, że już ich nie ma. Wszystko widział. Opisał to w książce skarg i wniosków. Miejsce na odpowiedź zostało puste. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
 Inny klient chciał się w sklepie schronić przed ulewą. Nie dał rady wejść, bo lało się z urwanej rynny. „Nie można wymagać od klienta, aby kupił sobie parasol wchodząc do waszego sklepu”, napisał. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) W 1986 roku ktoś dla odmiany pochwalił „miłe panie”. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+
+### Lodowisko
+
+Zimą 1985/1986 mieszkańcy Dworca zrobili sobie lodowisko. Skończyli też budowę wiejskiego stadionu. Pracowali w [czynie społecznym](https://adamzorib.github.io/czarne/slownik.html#czyn). Gazeta podała, że ich praca była warta dwa miliony złotych. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
 ### Domy kolejarzy
 
@@ -342,7 +352,17 @@ Na Boże Narodzenie 2000 roku część dzieci miała wyjechać do rodzin. Okoł
 
 Jesienią 2001 roku do Domu Dziecka przyjechały dary z Anglii i Holandii. Anglicy dali tapety i pokoje zmieniły wygląd. Sami Holendrzy przywieźli ponad jedenaście ton: telewizory, komputery, meble, rowery. W jednym z transportów było też kilka wielkich worków kolorowych sznurówek. „Starczyłoby ich chyba na 100 lat”, mówiła z uśmiechem dyrektorka. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
+### Dwie tony żołędzi i kasztanów
+
+W 2003 roku szkoła w Wierzchowie była największa w gminie Człuchów. Razem z filią uczyło się w niej blisko czterystu uczniów podstawówki i gimnazjum. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) 30 września ruszyła przy niej kotłownia na słomę. W szkołach gminy była to pierwsza taka kotłownia. Kosztowała 355 tysięcy złotych. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74585)
+
+Jesienią 2005 roku uczniowie z Wierzchowa i [Bukowa](https://adamzorib.github.io/bukowo/) nazbierali dla leśnych zwierząt blisko 2,4 tony żołędzi i kasztanów. Klasa piąta „a” z Wierzchowa przyniosła 541 kilogramów, najwięcej ze wszystkich. Myśliwi obiecali szkole łącze internetowe i sprzęt sportowy. Dwie najlepsze klasy miały zimą pojechać na kulig. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
+
+### Po Domu Dziecka
+
 W 2009 roku Dom Dziecka przeniósł się do Człuchowa, a część dzieci do Czarnego. W Wierzchowie mieszkało wtedy 78 dzieci. Nowe przepisy pozwalały na trzydzieści w jednym budynku. Dzieci miały odtąd mieszkać w grupach po dziesięcioro, „na kształt dużego rodzeństwa”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+
+Na początku sierpnia 2009 roku starosta nie wiedział jeszcze, co będzie potem w budynku w Wierzchowie. Myślał o domu pomocy społecznej albo o ośrodku dla młodzieży. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82450) Rok później w Wierzchowie działał już Młodzieżowy Ośrodek Socjoterapii, czyli szkoła z internatem dla młodzieży, która potrzebuje pomocy. Mieści się najpewniej w dawnym Domu Dziecka. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637) Działa do dziś, na Dworcu przy ulicy Szkolnej. [99](https://moswierzchowo.pl/)
 
 ### Dziś
 
@@ -442,13 +462,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1949** — Otwarcie Domu Dziecka. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3968)
 
+**IX 1982** — Filia ogniska muzycznego dla Domu Dziecka. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688)
+
 **8 IV 1983** — Bułki pod ladą. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
+
+**Zima 1985/1986** — Mieszkańcy Dworca robią lodowisko. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
 **VII 2001** — Licytacja domku z 27 tysięcy zapałek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
 
 **XI 2001** — Holendrzy przywożą jedenaście ton darów. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
+**30 IX 2003** — Rusza kotłownia na słomę. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74585)
+
+**Jesień 2005** — Uczniowie zbierają ponad dwie tony żołędzi i kasztanów. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
+
 **2009** — Dom Dziecka przenosi się do Człuchowa i Czarnego. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+
+**VII 2010** — W Wierzchowie działa już ośrodek socjoterapii. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637)
 
 ## Liczby, nazwy, osoby
 
@@ -864,6 +894,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 29: Firchau, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+90. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   S. 97, § 3 pkt 14: gromada Jęczniki Wielkie z dotychczasowych gromad Jęczniki Wielkie i Wierzchowo z gminy Wierzchowo oraz Ględowo z gminy Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+91. [Głos Pomorza, listopad 1982, numer kolejny 9409](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688) · PL  
+   Ognisko muzyczne z Człuchowa ma od września filię w Wierzchowie Człuchowskim. Uczy się w niej czterdzieścioro dzieci z Domu Dziecka. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Głos Pomorza, styczeń 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747) · PL  
+   Artykuł o Towarzystwie Miłośników Ziemi Człuchowskiej. Zbigniew Januszewski wykonał dla Domu Dziecka w Wierzchowie cztery dzieła ścienne. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [Głos Pomorza, 24 III 1986, nr 70 (10499)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590) · PL  
+   Czyny społeczne w gminie Człuchów. Wierzchowo Dworzec: lodowisko i stadion wiejski, prace warte 2 miliony złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 II 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) · PL  
+   Szkoła Podstawowa i gimnazjum w Wierzchowie, największa placówka oświatowa gminy Człuchów, razem z filią blisko 400 uczniów. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 X 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74585) · PL  
+   Kotłownia na słomę przy szkole w Wierzchowie ruszyła 30 września. Pierwsza taka szkolna kotłownia w gminie, 355 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
+   Uczniowie z Wierzchowa i Bukowa nazbierali blisko 2,4 tony żołędzi i kasztanów. Nagrody od koła łowieckiego „Szarak”. — Tekst rozpoznany maszynowo · XII 2026
+
+97. [Dziennik Bałtycki, wydanie człuchowskie, 7 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82450) · PL  
+   Starosta o budynku po Domu Dziecka: filia domu pomocy społecznej albo ośrodek socjoterapii. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Dziennik Bałtycki, wydanie człuchowskie, 30 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82637) · PL  
+   Wśród placówek powiatu do ocieplenia jest Młodzieżowy Ośrodek Socjoterapii w Wierzchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Młodzieżowy Ośrodek Socjoterapii w Wierzchowie Dworcu, strona internetowa](https://moswierzchowo.pl/) · PL  
+   Adres: Wierzchowo Dworzec, ul. Szkolna 9. Strona w przebudowie, odczyt 26 XII 2026. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
