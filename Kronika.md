@@ -642,7 +642,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 113 | Kataster po rozbiorze. Większość to katolicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) |
 | 1789 | 19 dymów | Domy z kominem. [39](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=201) |
-| przed 1867 | 295 | Sama wieś. 194 katolików, 101 ewangelików. Druk z 1868 roku. [38](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) |
+| 1864 | 295 | Sama wieś. 194 katolików, 101 ewangelików. Druk z 1868 roku. [38](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n211/mode/1up) |
 | 1867 | 314 | Cała gmina. [57](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 372 | 44 domy. We wsi 313 osób, w młynie 30, na dworcu 29. 197 katolików, 175 ewangelików. [57](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 445 | 275 katolików, 170 ewangelików. Na dworcu 84 osoby. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
