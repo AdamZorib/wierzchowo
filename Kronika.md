@@ -78,7 +78,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [76](https://w
 
 ### Chałupa i młyn
 
-W 1834 roku w człuchowskiej gospodzie „Pod Komturem” licytowano prawo do polowania na polach wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) Dwa lata wcześniej na sprzedaż poszło wolne sołectwo Gottlieba Hellera. Wyceniono je na 950 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) W 1836 roku sąd ogłosił sprzedaż domu Daniela Schütta, razem ze stodołą i ogrodem. Ten był wart 61 talarów. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) Jedenaście lat później na sprzedaż poszedł młyn Ernsta Rosenowa. Był wart 20 475 talarów. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) Za taką sumę można by kupić ponad trzysta chałup Schütta.
+W 1834 roku w człuchowskiej gospodzie „Pod Komturem” licytowano prawo do polowania na polach wsi. [11](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=755) Dwa lata wcześniej na sprzedaż poszło wolne sołectwo Gottlieba Hellera. Wyceniono je na 950 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [10](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=377) W 1836 roku sąd ogłosił sprzedaż domu Daniela Schütta, razem ze stodołą i ogrodem. Ten był wart 61 talarów. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887) Jedenaście lat później na sprzedaż poszedł młyn Ernsta Rosenowa. Był wart 20 475 talarów. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) Za taką sumę można by kupić ponad trzysta chałup Schütta.
 
 ![Chałupa za 61 talarów](assets/chalupa1836.webp)
 
@@ -167,6 +167,14 @@ W połowie sierpnia 1904 roku nocnym pociągiem wieziono kobietę do aresztu w
 ### Śmierć w Afryce
 
 8 grudnia 1905 roku pod Sandfontein, w dzisiejszej Namibii, zginął żołnierz Franz Bruessau „z Firchau”, najpewniej z naszego Wierzchowa. Dostał kulę w pierś. Razem z nim poległo czterech innych. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0) Niemieckie wojsko tłumiło tam powstanie miejscowych ludów, Herero i Nama. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [78](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 46 wpisów z miejscem Firchau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Firschau. To 40 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Josef Wiese, Paul Theus, Gustav Kroloff, Johann Schmidt. Z 1916 roku: August Domrose. Z 1917 roku: Ludwig Koch, Wilhelm Döpke, Franz Döbke. [82](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Siedmiu innych jest wśród zaginionych. [82](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Ostatnia stacja
 
@@ -365,6 +373,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1904** — Aresztowana kobieta wyskakuje z pociągu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1)
 
 **8 XII 1905** — W Afryce ginie Franz Bruessau. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0)
+
+**1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
 
 **1920** — Wierzchowo staje się stacją graniczną. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w))
 
@@ -581,7 +591,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 529: przymusowa sprzedaż chałupy nr 7 Daniela Schütta, termin 6 II 1837. — Odczyt ze skanu · XII 2026
 
 13. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) · DE  
-   S. 637, ogłoszenie 28: młyn nr 2 Ernsta Friedricha Augusta Rosenowa, wycena 20 475 talarów. — Odczyt ze skanu · XII 2026
+   S. 637, ogłoszenie 28: młyn nr 2 Ernsta Friedricha Augusta Rosenowa, wycena 20 475 talarów. — Odczyt ze skanu · XII 2026
 
 14. [Centralblatt für die gesammte Unterrichts-Verwaltung in Preußen, 1872](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262) · DE  
    S. 254: katolicki nauczyciel Esch z Firchau odznaczony orłem Orderu Domowego Hohenzollernów. — Odczyt ze skanu · XII 2026
@@ -752,7 +762,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Po paradzie 48 szwadronów następca tronu zjadł śniadanie na dworcu Firchau i odjechał do Berlina. — Tekst rozpoznany maszynowo · XII 2026
 
 70. [Posener Zeitung, nr 551, 9 VIII 1893, „Schneidemühl, 7. Aug.”](https://archive.org/details/jbc.bj.uj.edu.pl.0551_NDIGCZAS040439_106785371/page/n4/mode/1up) · DE  
-   Cegły z Piły jadą koleją na dworzec Firchau, stamtąd furmanką na budowę; przy odbiorze brakuje około 30 000 sztuk. — Odczyt ze skanu · XII 2026
+   Cegły z Piły jadą koleją na dworzec Firchau, stamtąd furmanką na budowę; przy odbiorze brakuje około 30 000 sztuk. — Odczyt ze skanu · XII 2026
 
 71. [Dziennik Człuchowski (Dziennik Bałtycki), 24 X 2008, „Niczego mi tam nie brakowało”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82582) · PL  
    Wspomnienia wychowanka Domu Dziecka w Wierzchowie z lat ok. 1954–1969: gospodarstwo, traktor, sala gimnastyczna, ciocia Jadzia. — Tekst rozpoznany maszynowo · XII 2026
@@ -786,6 +796,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [„Der Gesellige”, Grudziądz, nr 231, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4) · DE  
    Odznaczenie listonosza Nowitzkiego, wrzesień 1899 — Odczyt ze skanu · XII 2026
+
+82. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 46 wpisów z miejscem Firchau, Kreis Schlochau, 40 różnych nazwisk z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Firschau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
