@@ -88,6 +88,28 @@ Ogłoszenie o sprzedaży domu Daniela Schütta. [12](https://www.digitale-samml
 
 Ogłoszenie o sprzedaży młyna Rosenowa. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043)
 
+### Licytacja odwołana
+
+Wiosną 1837 roku sąd ogłosił sprzedaż młyna małżeństwa Schmidtów w Wierzchowie. Wyceniono go na 5633 talary, 26 srebrnych groszy i 8 fenigów. Termin wyznaczono na 6 listopada. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ES6M3VZJD4KPHHZ2M2VCHYLRN5CUKW5U?issuepage=10) Już 17 lipca licytację odwołano. [124](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n512/mode/1up) Na liście z 1842 roku jest „właściciel młyna F. Schmidt” z Wierzchowa. Za spaloną stodołę przyznano mu sto talarów. [125](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up) Najpewniej młyn został więc u Schmidtów. Czy to ten sam młyn, który w 1847 roku miał Rosenow, nie wiemy.
+
+### „Chłop księdza”
+
+Johanna Berndta nazywano „Priesterbauer”, po polsku „chłop księdza”. Najpewniej gospodarzył na ziemi, która należała do parafii. W lutym 1839 roku i on, i jego żona już nie żyli. Sąd wezwał wszystkich, którym byli coś winni. Mieli się zgłosić do 6 maja. [126](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n228/mode/1up)
+
+### Zakaz handlu owcami
+
+W lutym 1841 roku owce w Wierzchowie i w [Białym Borze](https://adamzorib.github.io/bialy-bor/) chorowały na świerzb. Urząd zamknął obie miejscowości dla handlu owcami, wełną, skórami, sianem i słomą. [127](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n161/mode/1up) 29 listopada tego samego roku ogłoszono, że świerzb znów jest w Wierzchowie i że wieś znowu zamknięto. [128](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up)
+
+### Młyn wraca pod młotek
+
+W październiku 1853 roku młyn Rosenowów znów był na sprzedaż. Miał 858 mórg ziemi, ponad dwieście hektarów. Wyceniono go na 19 815 talarów, trochę mniej niż w 1847 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043) Licytację wyznaczono na 4 maja 1854 roku. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MKUGPSIKJBDRJVAOSWUIS3C25GW2KTQ7?issuepage=3)
+
+![Przymusowa sprzedaż młyna](assets/u_mlyn1853.webp)
+
+Ogłoszenie z 11 października 1853 roku: młyn Rosenowów z 858 morgami ziemi, wycena 19 815 talarów. „Firchau” to Wierzchowo. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MKUGPSIKJBDRJVAOSWUIS3C25GW2KTQ7?issuepage=3)
+
+W 1869 roku młyn miał już kupiec Baer Jacoby i jego żona Bertha z domu Horrwitz. Sąd wycenił go na 32 154 talary i 15 srebrnych groszy i wyznaczył licytację na 9 września. Szukał też ludzi, którym należały się pieniądze, a nie znał ich adresu. Byli wśród nich spadkobiercy młynarza Tonna i dzierżawca młyna Wilhelm Fleischfresser. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13) O kupcu Jacobim i jego żonie Bercie pisze też kronika [Jęcznik](https://adamzorib.github.io/jeczniki/). To najpewniej ci sami ludzie.
+
 ### Georg Jeschke
 
 Georg Jeschke urodził się w Wierzchowie w 1808 roku. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45) Rodzice byli chłopami. Chodził do wiejskiej szkoły, potem do gimnazjum w Chojnicach i na uniwersytet we Wrocławiu. Został księdzem. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
@@ -464,9 +486,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 X 1836** — Ogłoszenie o sprzedaży chałupy Schütta. [12](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=887)
 
+**17 VII 1837** — Odwołana licytacja młyna Schmidtów. [124](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n512/mode/1up)
+
+**9 II 1839** — Sąd wzywa wierzycieli Johanna Berndta. [126](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n228/mode/1up)
+
+**16 II 1841** — Świerzb u owiec, wieś zamknięta dla handlu. [127](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n161/mode/1up)
+
+**29 XI 1841** — Wieś zamknięta po raz drugi. [128](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up)
+
 **16 IX 1847** — Ogłoszenie o sprzedaży młyna Rosenowa. [13](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=1043)
 
+**4 V 1854** — Termin licytacji młyna Rosenowów. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MKUGPSIKJBDRJVAOSWUIS3C25GW2KTQ7?issuepage=3)
+
 **20 VII 1856** — Jeschke zostaje biskupem pomocniczym. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+
+**9 IX 1869** — Termin licytacji młyna małżeństwa Jacoby. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13)
 
 **15 XI 1871** — Według zapowiedzi rusza kolej ze Złotowa do Chojnic. [84](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720)
 
@@ -597,6 +631,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Daniel Schütt** — właściciel chałupy za 61 talarów
 
 **Ernst Friedrich August Rosenow** — właściciel młyna
+
+**Baer i Bertha Jacoby** — kupiec i jego żona, właściciele młyna w 1869 roku
 
 **Georg Jeschke** — chłopski syn, biskup pomocniczy
 
@@ -1073,6 +1109,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
    S. 3: budowa hali i kotłowni, plan boiska Orlik przy szkole w Wierzchowie Dworcu. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Berlinische Nachrichten, 8 IV 1837](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ES6M3VZJD4KPHHZ2M2VCHYLRN5CUKW5U?issuepage=10) · DE  
+   licytacja młyna małżeństwa Schmidtów — Odczyt ze skanu · XII 2026
+
+124. [Amtsblatt der Regierung zu Marienwerder, 1837, s. 321](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n512/mode/1up) · DE  
+   odwołanie licytacji młyna Schmidtów, 17 lipca 1837 roku — Odczyt ze skanu · XII 2026
+
+125. [Amtsblatt der Regierung zu Marienwerder, 1842, s. 100](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up) · DE  
+   wypłaty dla pogorzelców, właściciel młyna F. Schmidt — Odczyt ze skanu · XII 2026
+
+126. [Amtsblatt der Regierung zu Marienwerder, 1839, s. 105](https://archive.org/details/bub_gb_qrMDAAAAcAAJ/page/n228/mode/1up) · DE  
+   wezwanie do wierzycieli Johanna Berndta, 9 lutego 1839 roku — Odczyt ze skanu · XII 2026
+
+127. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 78](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n161/mode/1up) · DE  
+   świerzb u owiec, zamknięcie wsi 16 lutego 1841 roku — Odczyt ze skanu · XII 2026
+
+128. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 384](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n851/mode/1up) · DE  
+   świerzb u owiec, zamknięcie wsi 29 listopada 1841 roku — Odczyt ze skanu · XII 2026
+
+129. [Königlich Preußischer Staats-Anzeiger, 11 X 1853](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MKUGPSIKJBDRJVAOSWUIS3C25GW2KTQ7?issuepage=3) · DE  
+   licytacja młyna małżeństwa Rosenowów — Odczyt ze skanu · XII 2026
+
+130. [Königlich Preußischer Staats-Anzeiger, 3 IV 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13) · DE  
+   licytacja młyna małżeństwa Jacoby — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
