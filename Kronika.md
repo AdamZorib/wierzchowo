@@ -154,6 +154,10 @@ Tego dnia na stacji zderzyły się dwa pociągi towarowe. Lokomotywa i kilka wa
 
 Notatka z tygodnika wydawanego w Lipsku. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255)
 
+### Staw do spuszczenia
+
+W maju 1878 roku urzędowa gazeta wydrukowała statut związku łąkowego z [Dębnicy](https://adamzorib.github.io/debnica/#laki1878). Gospodarze chcieli mieć więcej dobrych łąk. Plan był taki: spuścić staw młyński w Wierzchowie, osuszyć część jeziora w Mąkowie i poprawić koryto Kamionki nad jeziorem. [148](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0) Czy staw naprawdę spuszczono, nie wiemy. Jezioro zostało. W 1934 roku przewodnik pisał, że stacja leży „am Mankauer See”, czyli nad jeziorem w Mąkowie. [35](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607)
+
 ### Nauczyciel Esch
 
 W 1872 roku nauczyciel Esch dostał od króla order. [14](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262) Piętnaście lat później uczył tu Adalbert Esch. Miał 107 uczniów i żadnej pomocy. W roku orderu miał dopiero 24 lata, więc nagrodzono raczej kogoś starszego, może jego ojca. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up)
@@ -191,6 +195,10 @@ Ogłoszenie licytacji od 18 do 22 marca 1912 roku w Berlinie. Niżej jest drug
 W 1885 roku na dworcu mieszkały 84 osoby, w siedmiu domach. Cała gmina miała 445 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Wieś żyła z rolnictwa oraz handlu zbożem i drewnem. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
 
 Na roboty do Saksonii jeździło stąd około 1890 roku tylko dwoje ludzi. W biedniejszej [Łękini](https://adamzorib.github.io/lekinia/#saksonia) wyjeżdżał co szósty mieszkaniec. [73](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=276)
+
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Wierzchowo trafiło do jednego związku z [Ględowem](https://adamzorib.github.io/gledowo/), [Wielkimi Jęcznikami](https://adamzorib.github.io/jeczniki/#zwiazki1889) i [Dębnicą](https://adamzorib.github.io/debnica/). [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 ### Nauczyciel w reklamie pigułek
 
@@ -388,13 +396,17 @@ To relacja sprawcy, pisana dla przełożonych. Kolejarza z Chojnic, który nie 
 
 ### Luty 1945
 
-20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i [Dębnicy](https://adamzorib.github.io/debnica/) ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Czekała na rozkaz. [56](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Z okolic Wierzchowa i Dębnicy ostrzeliwano Człuchów. Sama wieś „wiele nie ucierpiała”. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
 
 Natarcie ruszyło 24 lutego. Pod tą datą kalendarz walk zapisał zajęcie Wierzchowa, Dębnicy, [Słupi](https://adamzorib.github.io/slupia/) i kilkunastu innych wsi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji mieszkańców nie znaleźliśmy.
 
 ## Od 1945 · Zapas na sto lat
 
 Do 1954 roku Wierzchowo było siedzibą gminy. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) Dworzec nazywał się wtedy przez jakiś czas Załęże. [44](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Jesienią 1954 roku gminę podzielono. Wierzchowo trafiło do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Jęczniki Wielkie](https://adamzorib.github.io/jeczniki/). [90](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+### Benzyna przy dworcu
+
+W marcu 1947 roku wydrukowano listę niemieckich firm, które przechodziły na własność państwa. Jest na niej stacja benzynowa przy dworcu w Wierzchowie. Należała do Johanna Nassa. Miał on też stacje w Człuchowie, [Przechlewie](https://adamzorib.github.io/przechlewo/) i [Uniechowie](https://adamzorib.github.io/uniechow/#nazwa). [150](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up)
 
 ### Sto czternaście rodzin
 
@@ -532,9 +544,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 III 1875** — Zderzenie pociągów towarowych. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255)
 
+**V 1878** — Druk statutu: staw młyński ma zniknąć. [148](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0)
+
 **10 IX 1881** — Uczniowie z Chojnic witają na dworcu następcę tronu. [68](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=54)
 
 **7 XI 1881** — Umiera biskup Jeschke. [9](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=205)
+
+**24 I 1889** — Rolnicy mają razem kupować nawozy. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 **II 1891** — Reklama pigułek na żołądek powołuje się na nauczyciela Escha. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_040_245452/page/n5)
 
@@ -1206,6 +1222,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 147. [Berliner Abendpost, 23 III 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/347OPGGTFVSE25U3RH2LTQ6642SWCZV6?issuepage=3) · DE  
    S. 3: koniec licytacji, 1252 numery za około 300 000 marek. — Odczyt ze skanu · XII 2026
+
+148. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 22, 29 V 1878](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0) · DE  
+   S. 129: statut związku łąkowego z Dębnicy z 13 kwietnia, staw młyński w Wierzchowie i jezioro w Mąkowie. — Tekst rozpoznany maszynowo · XII 2026
+
+149. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w pierwszym Wierzchowo. — Odczyt ze skanu · XII 2026
+
+150. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) · PL  
+   Poz. 35, s. 186, nr 4812: stacje benzynowe Johanna Nassa, wśród nich przy dworcu w Wierzchowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
