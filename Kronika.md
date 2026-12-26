@@ -314,6 +314,22 @@ Przedwojenna pocztówka, autor nieznany. Odbitka z pisma z 2000 roku. [31](ht
 
 Droga do Polski na przedwojennej pocztówce, autor nieznany. [31](https://polona.pl/preview/fe7b1e81-75fd-4dc8-9d7e-522427a987ac)
 
+### Bilet nie na ten pociąg
+
+We wrześniu 1924 roku gazeta z Chojnic opisała podróż Polki, która mieszkała po niemieckiej stronie. Kobieta kupiła na stacji w Wierzchowie bilet do Malborka. Był ważny tylko w pociągach tranzytowych, czyli takich, które przejeżdżały przez Polskę bez wysiadania. Ona wsiadła do zwykłego. [152](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_206_265834/page/n1)
+
+W Chojnicach musiała wysiąść. Nie miała pieniędzy na nowy bilet. Zastawiła więc zegarek w restauracji na dworcu i pojechała dalej. [152](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_206_265834/page/n1) Czy odzyskała zegarek, nie wiemy.
+
+![„Skutki nieświadomości”](assets/u_zegarek1924_115.webp)
+
+Notatka z września 1924 roku. Firchau to niemiecka nazwa stacji w Wierzchowie. [152](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_206_265834/page/n1)
+
+### Chcieli wyjechać do Palestyny
+
+Najpewniej pod koniec września 1924 roku sąd w Chojnicach sądził kilku ludzi z Mławy i Grodna. Opowiadali, że chcieli wyjechać do Palestyny. W Gdańsku oszust obiecał im dokumenty, a potem ich okradł. Pojechali do Berlina. Gdy wracali, Niemcy wyrzucili ich w Wierzchowie. [151](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_227_265909/page/n1)
+
+Polski sąd skazał każdego na 26 dni więzienia, bo weszli do pasa przy granicy. W areszcie siedzieli już od 1 września i to im wliczono. Za dolary, które rok wcześniej wywieźli z Polski, mieli też zapłacić po sto złotych. [151](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_227_265909/page/n1) Czy ktoś z nich dotarł do Palestyny, nie wiemy.
+
 ### Pociąg bez wysiadania
 
 Niemcy jeździli do Prus Wschodnich przez Polskę. 26 marca 1927 roku oba kraje podpisały umowę o tej trasie. Pociąg pospieszny miał kursować codziennie, a luksusowy raz w tygodniu. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
@@ -585,6 +601,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1922** — Podróżny zostaje na stacji bez kapelusza i płaszcza. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101589/page/n5/mode/1up)
 
 **1923** — Własna parafia katolicka. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+
+**IX 1924** — Gazeta pisze o Polce, która pojechała do Malborka nie tym pociągiem. [152](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_206_265834/page/n1)
 
 **26 III 1927** — Umowa o pociągach przez Polskę. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
@@ -1231,6 +1249,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 150. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) · PL  
    Poz. 35, s. 186, nr 4812: stacje benzynowe Johanna Nassa, wśród nich przy dworcu w Wierzchowie. — Odczyt ze skanu · XII 2026
+
+151. [Dziennik Pomorski, 1 X 1924](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_227_265909/page/n1) · PL  
+   S. 2: wyrok w Chojnicach na ludzi, których Niemcy wyrzucili w Wierzchowie. — Odczyt ze skanu · XII 2026
+
+152. [Dziennik Pomorski, 5 IX 1924](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_206_265834/page/n1) · PL  
+   S. 2: „Skutki nieświadomości”. Polka z biletem do Malborka musi wysiąść w Chojnicach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
