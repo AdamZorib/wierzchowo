@@ -396,13 +396,13 @@ W 2000 roku na Dworcu mieszkało w kolejowych domach około 700 osób. Miesz
 
 Potem z dworca zaczęły znikać rzeczy. Do wiosny 2002 roku przepadło około stu przęseł płotu, 111 metrów siatki, cztery słupy, kilkanaście lamp i kostka z chodnika. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
 
-### Domek z zapałek
-
-Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 roku na zlocie motocyklistów wylicytowano go za 900 złotych dla Domu Dziecka. Ale Domu Dziecka nie było stać na kolejny wyjazd i nikt nie przyjechał po pieniądze. Motocykliści zabrali swoją część. Do odebrania zostało 450 złotych i domek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
-
 ### Lalka pod choinkę
 
 Na Boże Narodzenie 2000 roku część dzieci miała wyjechać do rodzin. Około trzydzieściorga miało zostać w Domu Dziecka. Pięcioletnia dziewczynka chciała dostać lalkę, która siusia. Miała już taką, która płacze i mówi. „Tu chcę spędzić święta, bo tu mi się podoba”, powiedziała gazecie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
+
+### Domek z zapałek
+
+Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 roku na zlocie motocyklistów wylicytowano go za 900 złotych dla Domu Dziecka. Ale Domu Dziecka nie było stać na kolejny wyjazd i nikt nie przyjechał po pieniądze. Motocykliści zabrali swoją część. Do odebrania zostało 450 złotych i domek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
 
 ### Sznurówki
 
