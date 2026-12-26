@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Starzy ludzie pamiętają
 
-Są dwa Wierzchowa. Stara wieś leży nad strugą, w gminie [Człuchów](https://adamzorib.github.io/czluchow/). Dwa kilometry dalej jest Wierzchowo-Dworzec, które wyrosło przy kolei. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Do 1945 roku nazywały się Firchau i Bahnhof Firchau.
+Są dwa Wierzchowa. Stara wieś leży nad strugą, w gminie Człuchów. Dwa kilometry dalej jest Wierzchowo-Dworzec, które wyrosło przy kolei. [1](https://pl.wikipedia.org/wiki/Wierzchowo_(wojew%C3%B3dztwo_pomorskie)) [2](https://pl.wikipedia.org/wiki/Wierzchowo-Dworzec) Do 1945 roku nazywały się Firchau i Bahnhof Firchau.
 
 ### Najpierw były osady
 
@@ -110,6 +110,12 @@ Jesienią 1871 roku urząd zapowiedział, że 15 listopada ruszy kolej ze Złot
 
 Według tego rozkładu można było rano pojechać do Chojnic i wieczorem wrócić.
 
+### Drezyna we mgle
+
+10 października 1873 roku około wpół do siódmej rano między Wierzchowem a Chojnicami jechała drezyna, mały wózek szynowy. Był na niej mistrz torowy i czterech robotników. Od strony Chojnic nadjechał pociąg roboczy. Według gazety zawiniła podobno gęsta mgła, przez którą nie było go widać na czas. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3WN63RZ23CPVVO4B5ORHWTYQJYUHGAQ?issuepage=3)
+
+Dwaj robotnicy zdążyli zeskoczyć. Dwaj inni byli ciężko ranni. Mistrz torowy zmarł. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3WN63RZ23CPVVO4B5ORHWTYQJYUHGAQ?issuepage=3)
+
 ### Gdzie do kościoła?
 
 Stację zbudowano między wsiami. Część budynków stanęła na ziemi Wierzchowa, część na ziemi Jęcznik. Były to dwie różne parafie. W 1874 roku urząd rozstrzygnął, że ewangelicy z dworca należą do Człuchowa. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
@@ -188,6 +194,16 @@ Na miejscu był sanitariusz ze związku byłych żołnierzy w Człuchowie. Zał
 
 W połowie sierpnia 1904 roku nocnym pociągiem wieziono kobietę do aresztu w Królewcu. Między Wierzchowem a Chojnicami wyskoczyła z jadącego wagonu i uciekła. Pociąg stanął i zaczęto szukać. Na próżno. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1) Kim była i o co ją podejrzewano, gazeta nie napisała.
 
+### Wagon w ogniu
+
+Wieczorem 22 września 1905 roku koło stacji w Wierzchowie jechał pociąg z Berlina do Ejtkun, na granicę z Rosją. Czwarty za lokomotywą jechał wagon z jedwabiem, owocami i kiełbasą, a zaraz za nim wagon pocztowy. Z poczty ktoś pociągnął za hamulec. Pociąg stanął między stacjami. Wagon z towarem się palił. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S46KO3RZYTIWEBOYCIQLC3BWYK6LID3M?issuepage=9)
+
+![Gazeta o pożarze wagonu](assets/u_wagon1905.webp)
+
+Wiadomość o pożarze wagonu koło Wierzchowa w berlińskiej gazecie, 27 września 1905 roku. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S46KO3RZYTIWEBOYCIQLC3BWYK6LID3M?issuepage=9)
+
+Po kilku minutach cały był w ogniu. Obsługa z trudem go odczepiła i odsunęła od reszty. Lokomotywa pojechała do Chojnic po wodę i węże. Tymczasem wagon spłonął aż do osi. Z towaru nic nie uratowano. Pociąg pospieszny do Królewca, który jechał z tyłu, musiał od Piły do Chojnic korzystać z drugiego toru. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S46KO3RZYTIWEBOYCIQLC3BWYK6LID3M?issuepage=9) Skąd wziął się ogień, nie wyjaśniono.
+
 ### Śmierć w Afryce
 
 8 grudnia 1905 roku pod Sandfontein, w dzisiejszej Namibii, zginął żołnierz Franz Bruessau „z Firchau”, najpewniej z naszego Wierzchowa. Dostał kulę w pierś. Razem z nim poległo czterech innych. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0) Niemieckie wojsko tłumiło tam powstanie miejscowych ludów, Herero i Nama. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [78](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
@@ -224,6 +240,14 @@ Do Zamartego, już w Polsce, szło się szosą. W 1927 roku przejście było 
 
 Ogłoszenie starosty chojnickiego. [32](https://polona.pl/preview/106aa5c8-16ab-478d-bb27-a70547760e7e)
 
+### Klejnoty i pusta aktówka
+
+Celnicy w Wierzchowie pilnowali, żeby nikt nie wywoził towarów bez pozwolenia. Najpewniej na początku 1922 roku zabrali skórzaną aktówkę. Jechał z nią kierownik oddziału hamburskiej firmy w Rewlu, dzisiejszym Tallinie. Woził w niej papiery. Poskarżył się, ale urząd odpisał, że na aktówkę też trzeba pozwolenia. Wystarczyłoby jedno, na pierwszy wyjazd. Jeśli podróżny się nie zgadza, może złożyć skargę, a rozstrzygnie ją Sąd Gospodarczy Rzeszy. Gazeta z Hamburga kpiła, że taki sąd ma się zająć pustą aktówką. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5IMLWBQHKB72TUFGVORCPCBCATC6JGH?issuepage=5) Jak to się skończyło, nie wiemy.
+
+W sierpniu dziennikarz berlińskiej gazety opisał podróż do Gdańska. Niemiecki celnik wszedł do wagonu w nocy, niedługo za Piłą. Sięgnął do walizki, zapytał o gotówkę i cygara. U pewnego cudzoziemca znalazł szlachetne kamienie, które ten próbował przemycić. W Wierzchowie ten człowiek musiał wysiąść, razem z kamieniami, nowymi butami, skarpetami i krawatami. Pociąg pojechał dalej bez niego. Skąd był i jaką dostał karę, dziennikarz nie napisał. W Chojnicach byli już polscy celnicy. Tam z bagażem wychodzili wszyscy, do małej drewnianej budki. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/25FAV3ZMXT5EHVEECJYZ3DHHLSLHNEK2?issuepage=1)
+
+Na granicy bano się też chorób. Wiosną 1922 roku na stacji działała placówka lekarska i stał wagon do odwszawiania. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GEH4ARGLKGLGUWUYCPJSG52Y7RLMNPUT?issuepage=1) [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4KEMJMVRMO27D72QJVEGEU5TCGL53RKQ?issuepage=2) Niedługo potem placówkę zamknięto i połączono z placówką w Pile, a pociąg do odwszawiania przeniesiono do Krzyża, po niemiecku Kreuz. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OMJSBTEU74AQFM2Q6OUFLVZFLW7NY73S?issuepage=10)
+
 ### Bez kapelusza na Wigilię
 
 W grudniu, najpewniej 1922 roku, młody człowiek jechał z Berlina do rodziców, do Nowego nad Wisłą. Płaszcz i kapelusz zdjął w wagonie. W Wierzchowie urzędnik kazał mu iść do bagażowni i otworzyć kufer. Kufra tam nie było. Został w pociągu. Kiedy rozmawiali, pociąg odjechał. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101589/page/n5/mode/1up)
@@ -256,19 +280,37 @@ Tekst niemiecki i polski obok siebie. [23](https://www.digitale-sammlungen.de/d
 
 Kto jechał bez przerwy z Wierzchowa do Malborka, nie potrzebował paszportu. W Polsce wsiadać i wysiadać można było tylko w Chojnicach i Tczewie. A kto chciał jechać dalej, nie mógł tam nawet zejść na peron. Niczego nie wolno było też podawać do pociągu ani z pociągu. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372) Zwykłego podróżnego sprawdzano dwa razy: najpierw w Wierzchowie, a dwanaście kilometrów dalej w Chojnicach. [35](https://archive.org/details/rcin.org.pl.WA51_135563_PANB2064-r1934_Ostpreussen-Danzig_143607)
 
-Węzeł kolejowy w Chojnicach został w Polsce. Niemcy zbudowali więc objazd: tor z Wierzchowa do [Brzeźna](https://adamzorib.github.io/brzezno/). [34](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
+Węzeł kolejowy w Chojnicach został w Polsce. Niemcy zbudowali więc objazd: tor z Wierzchowa do Brzeźna. [34](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
+
+W październiku 1928 roku berliński dziennikarz Ernst Feder opisał czterodniową podróż po pograniczu. Zaprosiły go władze prowincji. Podróż skończył w Wierzchowie. Napisał, że Firchau, dawniej miejscowość bez znaczenia, jest teraz ważną stacją celną. Przechodzi przez nią linia z Rygi do Paryża. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J76HACPOMBXTRTDIES3IPC2QK6A3HDEN?issuepage=1) Rok później inny podróżny zapisał, co widział z okna: na peronie stali celnicy w zielonych mundurach, a zaplombowany pociąg towarowy ruszał przez Polskę na wschód. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M2UPQT26EPWHDXLD5Y6R5ME4YXY4TD4U?issuepage=16)
 
 ### Szkoła dla wszystkich
 
 W 1887 roku szkoła była katolicka i miała jednego nauczyciela. [58](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n131/mode/1up) W wykazie z listopada 1900 roku przy Wierzchowie są już dwie posady i oba wyznania. [89](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku szkoła miała trzy klasy i 86 dzieci: 65 katolickich i 21 ewangelickich. Uczyło w niej dwóch nauczycieli, po jednym z każdego wyznania. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
+### Zaspy na torach
+
+Zimą kolejarze odkopywali tory. W styczniu 1928 roku jeden z nich, z Wierzchowa, robił to nocą w zamieci. Uderzył w niego pociąg pospieszny. Nie przeżył. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6ASI2JE3R7PNGFKIYM3H4ACGJD5O7AGH?issuepage=8)
+
+W środę rano, 13 lutego 1929 roku, między Wierzchowem a [Brzeźnem](https://adamzorib.github.io/brzezno/) utknął pociąg osobowy. Zaspa miała 300 metrów długości i około 40 centymetrów wysokości, a pod spodem był lód. Pług śnieżny najpierw niewiele pomagał. Lokomotywę trzeba było wyrąbać. Pociąg cofnięto do Wierzchowa, a dwa inne w ogóle nie pojechały. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6) Kilka dni później gazeta napisała, że koło Wierzchowa tory odśnieżało wojsko. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPKUOIDPJXTIDSC57FUYEBEUKJDQZJWX?issuepage=1)
+
+### Pociąg z Ejtkun
+
+W poniedziałek 2 grudnia 1929 roku o 19.15 ze stacji Ejtkuny, na granicy z Litwą, ruszył pociąg specjalny. Miał dwanaście wagonów osobowych i jeden bagażowy. Jechali nim uchodźcy ze Związku Radzieckiego, potomkowie niemieckich osadników. Było ich 401: 244 dorosłych i 157 dzieci. W Ejtkunach przeszli dezynfekcję i dostali nowe ubrania. Najpierw jechali przez Prusy Wschodnie, potem przez Polskę. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
+
+Około trzeciej w nocy pociąg był w Wierzchowie, na pierwszej niemieckiej stacji. Tu go obrócono. Przez Brzeźno i [Człuchów](https://adamzorib.github.io/czluchow/) pojechał do [Czarnego](https://adamzorib.github.io/czarne/miasto/), gdzie był obóz. Stanął tam o 4.15. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
+
+Kilka dni później do tego samego obozu jechał korespondent gazety. Pociąg pospieszny z Berlina dowiózł go tylko do Wierzchowa. Dalej wziął wagon motorowy do Człuchowa. Napisał, że w obozie kilka tysięcy ludzi czeka na wyjazd do Kanady. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCYPBAF7UE2HZQ5TVOYTHE6BYWAGOFSA?issuepage=2)
+
 ### Nowy kościół
 
-Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano. Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. Mieszkali tam urzędnicy i robotnicy, którzy przyjechali z nową granicą. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
+Po zmianie granic Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano najpóźniej w czerwcu 1927 roku. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. Mieszkali tam urzędnicy i robotnicy, którzy przyjechali z nową granicą. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
 
 ![Stary kościół](assets/kosciol1927.webp)
 
 Fotografia z albumu wydanego tuż przed budową nowego kościoła. [33](https://polona.pl/preview/ee21c10f-3cc7-4dd9-bfbc-b10c25afdd0c)
+
+Przed rozbiórką zrobiono staremu kościołowi zdjęcie. W czerwcu 1927 roku wydrukowała je gazeta z zachodu Niemiec. Podpis mówi, że kościół zbudowano z drewna w 1599 roku i że zawieziono go już do muzeum w Pile. Strona parafii podaje inną datę budowy, 1546 rok. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Wieża była w ostatnim czasie tak słaba, że dzwon wisiał obok kościoła, na drewnianym rusztowaniu. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) Gazeta nazwała ten kościół najstarszym w Niemczech. To nieprawda, wiele kościołów jest dużo starszych.
 
 ### Kanclerz na peronie
 
@@ -278,9 +320,23 @@ W styczniu 1931 roku na stacji zatrzymał się pociąg kanclerza Niemiec, Hein
 
 Wzmianka w tygodniku „Ostland”. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
 
+### Rower za sześć marek
+
+W czerwcu 1932 roku niemiecka gazeta wydrukowała list rowerzystów z Nadrenii, którzy jechali do Prus Wschodnich. Najpewniej 2 maja minęli Człuchów, a potem wsie ze słomianymi dachami. Na wielu dachach były gniazda bocianów. O pierwszej po południu dojechali na dworzec w Wierzchowie. Przez Polskę też chcieli jechać rowerami, ale im nie pozwolono. Czekali na pociąg do wpół do ósmej rano następnego dnia. Przejazd razem z rowerem kosztował sześć marek. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOX5UJGLWFOOZBHZZXTTRM5ZZKTU54JB?issuepage=6)
+
+W liście jest też niechęć do Polski. Autor pisze, że na widok polskich urzędników i napisów przeszedł ich dreszcz. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOX5UJGLWFOOZBHZZXTTRM5ZZKTU54JB?issuepage=6)
+
+### Gołębie lecą do domu
+
+Hodowcy z głębi Niemiec wysyłali do Wierzchowa gołębie pocztowe. Tu je wypuszczano i sprawdzano, które wrócą najszybciej. 2 lipca 1932 roku o 5.55 rano wystartowało 738 gołębi. Do domu, w okolice Merseburga koło Halle, miały około 450 kilometrów. Po drodze trafiły na burzę. Pierwszego dnia wróciło tylko 76. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZNPXPS65MDXESITVAI6DKUULI4IMRIM?issuepage=3) [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7J2FI5O3JFO4V2YO7YYGQIFLX2G6SNO3?issuepage=4)
+
+W sobotę 8 sierpnia 1936 roku poleciały dalej, do Zagłębia Ruhry. Było ich 1933, a trasa miała 740 kilometrów. Tego dnia nie wrócił, o ile wiedziała gazeta, żaden gołąb. Pierwsze były w domu w niedzielę rano. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWAX4MIGWULO4B6PFUPGUUES3HQVGVZ4?issuepage=4) W sierpniu 1937 roku lot z Wierzchowa zamykał sezon hodowców z Westfalii. Niemiecką prasą sterowali wtedy naziści. Gazeta napisała, że lot miał być „odbiciem niemieckiej woli osiągnięć”. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQQSYLH6LWXCQOHJXKL7YPI7HT74MNGX?issuepage=3)
+
 ### 1 września 1939
 
 Nad ranem niemiecki pociąg pancerny wjechał na dworzec w Chojnicach. Polacy go odparli, a dowódca pociągu zginął. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/) [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Po południu Niemcy i tak zajęli miasto. [25](https://thesecondworldwar.org/invasion-of-poland/battle-of-the-border/chojnice) Według jednego z opracowań pociąg ruszył właśnie stąd, około czwartej rano. [4](http://archiwum.ugczluchow.pl/rys-historyczny-wierzchowo.html)
+
+1 września 1939 roku Niemcy napadły na Polskę i zajęły te ziemie. 18 października niemiecka gazeta podała, że w Tczewie gotowy jest prowizoryczny most kolejowy. Linię z Wierzchowa przez Chojnice i Tczew do Malborka otwarto w ograniczonym zakresie dla cywilów. Trzeba było mieć dowód ze zdjęciem. Na zajętej polskiej ziemi nie wolno było wysiadać. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3POS2MJL4OWJJP3NWD5T4M6TOUAZQFES?issuepage=5)
 
 ### 12 grudnia 1941
 
@@ -412,6 +468,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1872** — Zaczynają się przygotowania do budowy drugiego toru. [15](https://www.digitale-sammlungen.de/de/view/bsb10934041?page=1173)
 
+**10 X 1873** — Pociąg roboczy wpada we mgle na drezynę. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3WN63RZ23CPVVO4B5ORHWTYQJYUHGAQ?issuepage=3)
+
 **26 II 1874** — Ewangelicy z dworca trafiają do parafii w Człuchowie. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
 
 **20 III 1875** — Zderzenie pociągów towarowych. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255)
@@ -432,6 +490,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1904** — Aresztowana kobieta wyskakuje z pociągu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1)
 
+**22 IX 1905** — Między stacjami płonie wagon z jedwabiem i kiełbasą. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S46KO3RZYTIWEBOYCIQLC3BWYK6LID3M?issuepage=9)
+
 **8 XII 1905** — W Afryce ginie Franz Bruessau. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0)
 
 **XII 1906** — Gazeta pisze o stolarzu, który pojechał do Chojnic na zderzakach. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
@@ -442,17 +502,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1920** — Wierzchowo staje się stacją graniczną. [3](https://de.wikipedia.org/wiki/Wierzchowo_(Cz%C5%82uch%C3%B3w))
 
+**III 1922** — Gazeta pisze o aktówce, którą zabrali celnicy. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5IMLWBQHKB72TUFGVORCPCBCATC6JGH?issuepage=5)
+
 **XII 1922** — Podróżny zostaje na stacji bez kapelusza i płaszcza. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101589/page/n5/mode/1up)
 
 **1923** — Własna parafia katolicka. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 **26 III 1927** — Umowa o pociągach przez Polskę. [23](https://www.digitale-sammlungen.de/de/view/bsb00000099?page=372)
 
+**VI 1927** — Gazeta pokazuje zdjęcie starego kościoła, już rozebranego. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6)
+
+**13 II 1929** — Pociąg grzęźnie w zaspie w drodze do Brzeźna. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6)
+
+**3 XII 1929** — W nocy przejeżdża pociąg z 401 Niemcami z Rosji. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
+
 **1930** — Nowy kościół jest gotowy i poświęcony. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 **I 1931** — Kanclerz Brüning na peronie. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.02.14109785/page/n2/mode/1up)
 
+**2 VII 1932** — Na trasę do domu rusza stąd 738 gołębi. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZNPXPS65MDXESITVAI6DKUULI4IMRIM?issuepage=3)
+
 **1 IX 1939** — Pociąg pancerny atakuje dworzec w Chojnicach. [26](https://wielkahistoria.pl/1-wrzesnia-1939-roku-w-chojnicach-polscy-zolnierze-brawurowo-niszcza-niemiecki-pociag-pancerny/)
+
+**18 X 1939** — Gazeta: przez zajętą Polskę znów można jechać do Malborka, ale nie wolno wysiadać. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3POS2MJL4OWJJP3NWD5T4M6TOUAZQFES?issuepage=5)
 
 **12 XII 1941** — Przez stację przejeżdża transport 1007 Żydów do Rygi. [27](https://de.readkong.com/page/der-salitter-bericht-und-sein-verfasser-paul-salitter-9915632)
 
@@ -924,6 +996,72 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Młodzieżowy Ośrodek Socjoterapii w Wierzchowie Dworcu, strona internetowa](https://moswierzchowo.pl/) · PL  
    Adres: Wierzchowo Dworzec, ul. Szkolna 9. Strona w przebudowie, odczyt 26 XII 2026. — Sprawdzono ze źródłem · XII 2026
+
+100. [Königsberger Hartungsche Zeitung, 13 X 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3WN63RZ23CPVVO4B5ORHWTYQJYUHGAQ?issuepage=3) · DE  
+   s. 3: wiadomość z Chojnic z 10 października o drezynie i pociągu roboczym. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+101. [Norddeutsche Allgemeine Zeitung (Berlin), 27 IX 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S46KO3RZYTIWEBOYCIQLC3BWYK6LID3M?issuepage=9) · DE  
+   s. 9: pożar wagonu z towarem koło stacji Firchau. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+102. [Hamburger Fremdenblatt, 23 III 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5IMLWBQHKB72TUFGVORCPCBCATC6JGH?issuepage=5) · DE  
+   s. 5: skórzana aktówka zabrana przez urząd celny w Firchau i odpowiedź urzędu. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+103. [Bensberger Volkszeitung, 10 IV 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GEH4ARGLKGLGUWUYCPJSG52Y7RLMNPUT?issuepage=1) · DE  
+   s. 1: placówki lekarskie na granicy, wśród nich Firchau — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Berliner Börsen-Zeitung, 14 VIII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/25FAV3ZMXT5EHVEECJYZ3DHHLSLHNEK2?issuepage=1) · DE  
+   s. 1: opis podróży z Berlina do Gdańska i kontroli na granicy. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+105. [Sächsische Staatszeitung (Drezno), 21 VI 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4KEMJMVRMO27D72QJVEGEU5TCGL53RKQ?issuepage=2) · DE  
+   s. 2: kontrola zdrowia na wschodniej granicy, placówka w Firchau. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+106. [Hannoverscher Kurier, 24 VI 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OMJSBTEU74AQFM2Q6OUFLVZFLW7NY73S?issuepage=10) · DE  
+   s. 10: to samo sprawozdanie: placówkę zlikwidowano, pociąg do odwszawiania przeniesiono do Kreuz — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Stadtanzeiger für Castrop-Rauxel und Umgebung, 27 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) · DE  
+   s. 6: zdjęcie i podpis: kościół w Firchau przed rozbiórką — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Westdeutsche Landeszeitung (Mönchengladbach), 24 VI 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) · DE  
+   s. 16: ta sama wiadomość bez zdjęcia — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Harburger Tageblatt, 10 I 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6ASI2JE3R7PNGFKIYM3H4ACGJD5O7AGH?issuepage=8) · DE  
+   s. 8: wypadek przy odśnieżaniu torów koło Firchau. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+110. [Berliner Tageblatt, 23 X 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J76HACPOMBXTRTDIES3IPC2QK6A3HDEN?issuepage=1) · DE  
+   s. 1: Ernst Feder, „An der polnischen Grenze entlang”. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+111. [Vorwärts (Berlin), 14 II 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6) · DE  
+   s. 6: mróz i śnieg, pociąg w zaspie między Firchau a Deutsch-Briesen. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+112. [Dresdner Nachrichten, 18 II 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPKUOIDPJXTIDSC57FUYEBEUKJDQZJWX?issuepage=1) · DE  
+   s. 1: wojsko przy odśnieżaniu torów koło Firchau. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+113. [Schwäbische Tagwacht (Stuttgart), 8 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M2UPQT26EPWHDXLD5Y6R5ME4YXY4TD4U?issuepage=16) · DE  
+   s. 16: opis podróży wzdłuż granicy, dworzec w Firchau. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+114. [Haaner Zeitung, 4 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1) · DE  
+   s. 1: pociąg z Niemcami z Rosji z Ejtkun do Czarnego — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Bergedorf-Sander Volksblatt, 10 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCYPBAF7UE2HZQ5TVOYTHE6BYWAGOFSA?issuepage=2) · DE  
+   s. 2: korespondent jedzie przez Firchau do obozu w Czarnem. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+116. [Morgen-Zeitung, 11 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOX5UJGLWFOOZBHZZXTTRM5ZZKTU54JB?issuepage=6) · DE  
+   s. 6: list rowerzystów z drogi do Prus Wschodnich — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Merseburger Korrespondent, 16 VIII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZNPXPS65MDXESITVAI6DKUULI4IMRIM?issuepage=3) · DE  
+   s. 3: wyniki lotów gołębi, wśród nich lot z Firchau — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Merseburger Tageblatt, 16 VIII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7J2FI5O3JFO4V2YO7YYGQIFLX2G6SNO3?issuepage=4) · DE  
+   s. 4: to samo sprawozdanie — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Bochumer Anzeiger, 10 VIII 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWAX4MIGWULO4B6PFUPGUUES3HQVGVZ4?issuepage=4) · DE  
+   s. 4: „Nationalflug ab Firchau” — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Schwerter Zeitung, 14 VIII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQQSYLH6LWXCQOHJXKL7YPI7HT74MNGX?issuepage=3) · DE  
+   s. 3: ostatni lot sezonu z Firchau — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Freiberger Anzeiger und Tageblatt, 18 X 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3POS2MJL4OWJJP3NWD5T4M6TOUAZQFES?issuepage=5) · DE  
+   s. 5: linia Firchau–Malbork otwarta dla cywilów. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
