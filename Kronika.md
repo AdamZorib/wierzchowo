@@ -168,6 +168,10 @@ W połowie sierpnia 1904 roku nocnym pociągiem wieziono kobietę do aresztu w
 
 8 grudnia 1905 roku pod Sandfontein, w dzisiejszej Namibii, zginął żołnierz Franz Bruessau „z Firchau”, najpewniej z naszego Wierzchowa. Dostał kulę w pierś. Razem z nim poległo czterech innych. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0) Niemieckie wojsko tłumiło tam powstanie miejscowych ludów, Herero i Nama. Zginęły dziesiątki tysięcy ludzi. Dziś nazywa się to ludobójstwem. [78](https://pl.wikipedia.org/wiki/Ludob%C3%B3jstwo_Herero_i_Nama)
 
+### Majątek przy młynie
+
+W kwietniu 1913 roku gazeta podała, że Büttner sprzedał majątek Bruchmühle. Kupił go Dittrich, gospodarz z Wierzchowa. Zapłacił 245 000 marek. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1) Bruchmühle to najpewniej młyn koło wsi. W 1885 roku mieszkało tam 27 osób. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 46 wpisów z miejscem Firchau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Firschau. To 40 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
@@ -373,6 +377,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1904** — Aresztowana kobieta wyskakuje z pociągu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1)
 
 **8 XII 1905** — W Afryce ginie Franz Bruessau. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0)
+
+**IV 1913** — Dittrich z Wierzchowa kupuje majątek Bruchmühle. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 8 nazwiskach słowo „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
 
@@ -799,6 +805,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: 46 wpisów z miejscem Firchau, Kreis Schlochau, 40 różnych nazwisk z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Firschau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+83. [„Die Presse”, Toruń, nr 89, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1) · DE  
+   Wiadomość z Człuchowa z 13 kwietnia: sprzedaż majątku Bruchmühle — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
