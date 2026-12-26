@@ -176,6 +176,8 @@ Gazeta ze Szczecina o ludziach, którzy w ulewie oblegali dworzec w Wierzchow
 
 10 września osobny pociąg przywiózł całe gimnazjum z Chojnic. Cesarz w ostatniej chwili zmienił plan i pojechał prosto do Berlina. Uczniowie powitali więc jego syna. Następca tronu porozmawiał z dyrektorem i z kilkoma chłopcami. [68](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=54) Zjadł na dworcu śniadanie i też odjechał. [69](https://www.digitale-sammlungen.de/de/view/bsb00085440?page=184) Wcześniej, przy zamku w Zamartem, spotkał szkołę z [Debrzna](https://adamzorib.github.io/debrzno/#najmniejszy1881) i podniósł wysoko najmniejszego ucznia.
 
+W styczniu 1912 roku gazeta z Wrocławia podała, że wielki pożar zniszczył zamek pana von Parparta „w Firchau”, czyli w Wierzchowie. Przepadło całe wyposażenie i wiele cennych zabytków. Ogień miał się zacząć w pokoju dla służby. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4) Najpewniej chodziło o zamek w Zamartem. Tamtejszy dwór nazywał się od 1909 roku Bonstetten i należał do von Parpartów. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4FS3T5MKNWUQJPS4RRTVK2V4MXLSVTS?issuepage=10) [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RHW77TGWIUW3MAHZ2RCOWUISGTBW2NMA?issuepage=7) Opis zabytku też mówi o pożarze, ale podaje rok 1913. [134](https://zabytek.pl/pl/obiekty/zamarte-zespol-palacowy) Wierzchowo trafiło do gazety pewnie dlatego, że dwór miał adres „Bonstetten koło Firchau”. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=4)
+
 ### Dwie osady
 
 W 1885 roku na dworcu mieszkały 84 osoby, w siedmiu domach. Cała gmina miała 445 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Wieś żyła z rolnictwa oraz handlu zbożem i drewnem. [37](https://polona.pl/preview/094a2d84-c18d-4032-9765-7f6eb565ef45)
@@ -539,6 +541,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 XII 1905** — W Afryce ginie Franz Bruessau. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549692/page/n0)
 
 **XII 1906** — Gazeta pisze o stolarzu, który pojechał do Chojnic na zderzakach. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592532/page/n1)
+
+**I 1912** — Gazeta pisze o pożarze zamku, najpewniej w Zamartem. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4)
 
 **IV 1913** — Dittrich z Wierzchowa kupuje majątek Bruchmühle. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1)
 
@@ -1137,6 +1141,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Königlich Preußischer Staats-Anzeiger, 3 IV 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13) · DE  
    licytacja młyna małżeństwa Jacoby — Odczyt ze skanu · XII 2026
+
+131. [Breslauer Zeitung, 19 I 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FI5DO427234BPHNZXMVRRFUHV4AYTQQO?issuepage=4) · DE  
+   S. 4: pożar zamku pana von Parparta „w Firchau”. — Odczyt ze skanu · XII 2026
+
+132. [Deutsche Tageszeitung, 10 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X4FS3T5MKNWUQJPS4RRTVK2V4MXLSVTS?issuepage=10) · DE  
+   S. 10: okręg dworski Jakobsdorf w powiecie chojnickim dostaje nazwę Bonstetten. — Odczyt ze skanu · XII 2026
+
+133. [Deutsche Tageszeitung, 27 I 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PAM6LXMSUMHP6GBJTD3B54TPJZ443G2?issuepage=4) · DE  
+   S. 4: ogłoszenie z adresem „Rittergut Bonstetten b. Firchau”. — Odczyt ze skanu · XII 2026
+
+134. [Zamarte, zespół pałacowy, zabytek.pl](https://zabytek.pl/pl/obiekty/zamarte-zespol-palacowy) · PL  
+   Pałac Franza von Parparta z 1883 roku, przebudowany po pożarze w 1913 roku. — Strona internetowa · XII 2026
+
+135. [Deutsche Tageszeitung, 21 IV 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RHW77TGWIUW3MAHZ2RCOWUISGTBW2NMA?issuepage=7) · DE  
+   S. 7: von Parpart jako właściciel dóbr Bonstetten. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
