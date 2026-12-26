@@ -156,6 +156,10 @@ Latem 1893 roku cegielnia z Piły wysłała koleją kilkaset tysięcy cegieł.
 
 W środę 23 stycznia 1895 roku późnym wieczorem nauczyciel Dobrindt z Wierzchowa szedł do domu z dworca w Bukowie. Nagle ktoś zaczął go bić po głowie. Stracił przytomność i spadł ze skarpy. Leżał tam kilka godzin, w styczniu. Potem z trudem doszedł z powrotem do dworca i tam opatrzył go lekarz. Płaszcz i czapkę miał pocięte nożem. Sprawców nie znaleziono. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4)
 
+### Listonosz Nowitzki
+
+Listy z poczty w Wierzchowie roznosił po wsiach listonosz Nowitzki. W 1899 roku był już na emeryturze i mieszkał w [Jęcznikach Wielkich](https://adamzorib.github.io/jeczniki/). Jesienią dostał za swoją pracę państwową odznakę. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4)
+
 ### Skok z pociągu
 
 W połowie sierpnia 1904 roku nocnym pociągiem wieziono kobietę do aresztu w Królewcu. Między Wierzchowem a Chojnicami wyskoczyła z jadącego wagonu i uciekła. Pociąg stanął i zaczęto szukać. Na próżno. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539762/page/n1) Kim była i o co ją podejrzewano, gazeta nie napisała.
@@ -779,6 +783,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [„Der Gesellige”, Grudziądz, nr 24, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_024_257254/page/n4) · DE  
    Wiadomość z Człuchowa z 26 stycznia: napad na nauczyciela Dobrindta — Odczyt ze skanu · XII 2026
+
+81. [„Der Gesellige”, Grudziądz, nr 231, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_231_259475/page/n4) · DE  
+   Odznaczenie listonosza Nowitzkiego, wrzesień 1899 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
