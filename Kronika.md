@@ -450,6 +450,12 @@ We wrześniu 1982 roku ognisko muzyczne z Człuchowa otworzyło w Wierzchowie
 
 Filię założył plastyk Zbigniew Januszewski, prezes Towarzystwa Miłośników Ziemi Człuchowskiej. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688) Dla Domu Dziecka wykonał też cztery dzieła na ścianach. Pokazał na nich legendę o Lechu, Stefana Czarnieckiego pod Człuchowem oraz sceny związane z Kopernikiem i Staszicem. Czy były to malowidła, gazeta nie napisała. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747) Czy coś z nich zostało, nie wiemy.
 
+### Męczenie mleka
+
+W grudniu 1982 roku gazeta rozmawiała z hodowcą krów z Wierzchowa. Kierował radą nadzorczą mleczarni w Człuchowie. Narzekał na „męczenie” mleka, czyli wożenie go zbyt daleko. Rolnicy, najpewniej z [Jęcznik](https://adamzorib.github.io/jeczniki/), mieli do mleczarni pięć kilometrów. Ich mleko wożono jednak najpierw do Wierzchowa, a dopiero stamtąd do zakładu. Robiło przy okazji dwanaście kilometrów. Mleczarnia umiała odbierać mleko z cystern, a z konwi nie. Hodowca zapowiadał, że zmieni się to w następnym roku, po remoncie. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
+
+Chwalił za to dostawy. Nabiał, jak mówił, przywożono do wsi codziennie, a dawniej raz na tydzień. Gorzej było z wyborem, zwłaszcza twarogów. Dziennikarz zdziwił się, że w sklepie mleczarni w Człuchowie widział „chyba ze sześć gatunków sera twardego”. Zapytał, czy nie może tak być wszędzie. „Powinno być”, odpowiedział hodowca. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
+
 ### Bułki pod ladą
 
 8 kwietnia 1983 roku klient sklepu poprosił o trzy bułki. Sprzedawczyni porozmawiała z koleżanką, schowała bułki pod ladę i wróciła z wiadomością, że już ich nie ma. Wszystko widział. Opisał to w książce skarg i wniosków. Miejsce na odpowiedź zostało puste. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
@@ -470,6 +476,12 @@ Potem z dworca zaczęły znikać rzeczy. Do wiosny 2002 roku przepadło około
 
 Na Boże Narodzenie 2000 roku część dzieci miała wyjechać do rodzin. Około trzydzieściorga miało zostać w Domu Dziecka. Pięcioletnia dziewczynka chciała dostać lalkę, która siusia. Miała już taką, która płacze i mówi. „Tu chcę spędzić święta, bo tu mi się podoba”, powiedziała gazecie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944)
 
+### To nie są słoneczniki
+
+Wiosną 2001 roku w Domu Dziecka licytowano obrazy namalowane przez wychowanków. Pogoda nie była najładniejsza, więc bawiono się na sali. „Proszę państwa, to nie są „Słoneczniki” Vincenta van Gogha, chociaż ten obraz może je przypominać”, zachwalał prowadzący. Na obrazie były zresztą astry. Każda praca kosztowała na początku dziesięć złotych. O „Astry” walczono zacięcie i poszły za 250. Razem zebrano ponad pięć tysięcy złotych na wakacje dzieci nad Jeziorem Charzykowskim. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67595)
+
+Rok później licytowano model Domu Dziecka z marcepanu. Zrobili go wychowankowie, którzy uczyli się cukiernictwa. Tym razem gości było mniej i zebrano 1500 złotych. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384)
+
 ### Domek z zapałek
 
 Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 roku na zlocie motocyklistów wylicytowano go za 900 złotych dla Domu Dziecka. Ale Domu Dziecka nie było stać na kolejny wyjazd i nikt nie przyjechał po pieniądze. Motocykliści zabrali swoją część. Do odebrania zostało 450 złotych i domek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
@@ -477,6 +489,10 @@ Stanisław Gradowski z Czerska skleił domek z 27 tysięcy zapałek. W 2001 
 ### Sznurówki
 
 Jesienią 2001 roku do Domu Dziecka przyjechały dary z Anglii i Holandii. Anglicy dali tapety i pokoje zmieniły wygląd. Sami Holendrzy przywieźli ponad jedenaście ton: telewizory, komputery, meble, rowery. W jednym z transportów było też kilka wielkich worków kolorowych sznurówek. „Starczyłoby ich chyba na 100 lat”, mówiła z uśmiechem dyrektorka. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
+
+### Świerki w jednym rzędzie
+
+W listopadzie 2001 roku mieszkaniec Wierzchowa opowiadał w gazecie o śladach dawnej granicy. W jego domu mieszkali kiedyś niemieccy celnicy. Koło późniejszego Domu Dziecka były kwatery oficerów. W niemieckim urzędzie celnym był w 2001 roku bar i mieszkanie. W budynku polskiego urzędu do niedawna działała leśniczówka, ale potem został po nim pusty plac. Można go było poznać po wysokich świerkach. Rosły w jednym rzędzie, bo kiedyś posadzono je wokół budynków. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
 ### Dwie tony żołędzi i kasztanów
 
@@ -634,13 +650,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1982** — Filia ogniska muzycznego dla Domu Dziecka. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3688)
 
+**XII 1982** — Hodowca krów skarży się na „męczenie” mleka. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724)
+
 **8 IV 1983** — Bułki pod ladą. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
 **Zima 1985/1986** — Mieszkańcy Dworca robią lodowisko. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
+**VI 2001** — Gazeta: obraz „Astry” sprzedano na licytacji za 250 złotych. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67595)
+
 **VII 2001** — Licytacja domku z 27 tysięcy zapałek. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601)
 
 **XI 2001** — Holendrzy przywożą jedenaście ton darów. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
+
+**XI 2001** — Mieszkaniec opowiada w gazecie o śladach dawnej granicy. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
+
+**V 2002** — Na pikniku licytują model Domu Dziecka z marcepanu. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384)
 
 **30 IX 2003** — Rusza kotłownia na słomę. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74585)
 
@@ -1260,6 +1284,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 153. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4164: młyn wodny, „Wizrechowo”, Wisbert Fetke; s. 147, nr 3736: piekarnia. — Odczyt ze skanu · XII 2026
+
+154. [Głos Pomorza, 8 XII 1982, nr 242 (9494)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3724) · PL  
+   S. 6: „Głos mają działacze samorządu wiejskiego”, rozmowa z hodowcą krów z Wierzchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+155. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VI 2001, nr 24 (137)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67595) · PL  
+   S. 5: „Astry i słonecznik”, licytacja w Domu Dziecka. — Tekst rozpoznany maszynowo · XII 2026
+
+156. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 V 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384) · PL  
+   S. 9: „Majówka receptą na wakacje”, piknik w Domu Dziecka. — Tekst rozpoznany maszynowo · XII 2026
+
+157. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 XI 2001, nr 45 (158)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) · PL  
+   S. 4: reportaż o dawnej granicy polsko-niemieckiej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
