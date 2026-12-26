@@ -1055,7 +1055,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 5: skórzana aktówka zabrana przez urząd celny w Firchau i odpowiedź urzędu. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 103. [Bensberger Volkszeitung, 10 IV 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GEH4ARGLKGLGUWUYCPJSG52Y7RLMNPUT?issuepage=1) · DE  
-   s. 1: placówki lekarskie na granicy, wśród nich Firchau — Tekst rozpoznany maszynowo · XII 2026
+   s. 1: placówki lekarskie na granicy, wśród nich Firchau — Odczyt ze skanu · XII 2026
 
 104. [Berliner Börsen-Zeitung, 14 VIII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/25FAV3ZMXT5EHVEECJYZ3DHHLSLHNEK2?issuepage=1) · DE  
    s. 1: opis podróży z Berlina do Gdańska i kontroli na granicy. Skan obejrzany — Odczyt ze skanu · XII 2026
@@ -1088,13 +1088,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 16: opis podróży wzdłuż granicy, dworzec w Firchau. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 114. [Haaner Zeitung, 4 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1) · DE  
-   s. 1: pociąg z Niemcami z Rosji z Ejtkun do Czarnego — Tekst rozpoznany maszynowo · XII 2026
+   s. 1: pociąg z Niemcami z Rosji z Ejtkun do Czarnego — Odczyt ze skanu · XII 2026
 
 115. [Bergedorf-Sander Volksblatt, 10 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCYPBAF7UE2HZQ5TVOYTHE6BYWAGOFSA?issuepage=2) · DE  
    s. 2: korespondent jedzie przez Firchau do obozu w Czarnem. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 116. [Morgen-Zeitung, 11 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOX5UJGLWFOOZBHZZXTTRM5ZZKTU54JB?issuepage=6) · DE  
-   s. 6: list rowerzystów z drogi do Prus Wschodnich — Tekst rozpoznany maszynowo · XII 2026
+   s. 6: list rowerzystów z drogi do Prus Wschodnich — Odczyt ze skanu · XII 2026
 
 117. [Merseburger Korrespondent, 16 VIII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZNPXPS65MDXESITVAI6DKUULI4IMRIM?issuepage=3) · DE  
    s. 3: wyniki lotów gołębi, wśród nich lot z Firchau — Tekst rozpoznany maszynowo · XII 2026
@@ -1103,10 +1103,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 4: to samo sprawozdanie — Tekst rozpoznany maszynowo · XII 2026
 
 119. [Bochumer Anzeiger, 10 VIII 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWAX4MIGWULO4B6PFUPGUUES3HQVGVZ4?issuepage=4) · DE  
-   s. 4: „Nationalflug ab Firchau” — Tekst rozpoznany maszynowo · XII 2026
+   s. 4: „Nationalflug ab Firchau” — Odczyt ze skanu · XII 2026
 
 120. [Schwerter Zeitung, 14 VIII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQQSYLH6LWXCQOHJXKL7YPI7HT74MNGX?issuepage=3) · DE  
-   s. 3: ostatni lot sezonu z Firchau — Tekst rozpoznany maszynowo · XII 2026
+   s. 3: ostatni lot sezonu z Firchau — Odczyt ze skanu · XII 2026
 
 121. [Freiberger Anzeiger und Tageblatt, 18 X 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3POS2MJL4OWJJP3NWD5T4M6TOUAZQFES?issuepage=5) · DE  
    s. 5: linia Firchau–Malbork otwarta dla cywilów. Skan obejrzany — Odczyt ze skanu · XII 2026
