@@ -176,7 +176,7 @@ W kwietniu 1913 roku gazeta podała, że Büttner sprzedał majątek Bruchmüh
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 46 wpisów z miejscem Firchau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Firschau. To 40 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 8 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [82](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Josef Wiese, Paul Theus, Gustav Kroloff, Johann Schmidt. Z 1916 roku: August Domrose. Z 1917 roku: Ludwig Koch, Wilhelm Döpke, Franz Döbke. [82](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1915 roku: Josef Wiese, Paul Theus, Gustav Kroloff, Johann Schmidt. Z 1916 roku: August Domrose. Z 1917 roku: Ludwig Koch, Wilhelm Döpke, Franz Döbke. [82](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Siedmiu innych jest wśród zaginionych. [82](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -804,7 +804,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Odznaczenie listonosza Nowitzkiego, wrzesień 1899 — Odczyt ze skanu · XII 2026
 
 82. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 46 wpisów z miejscem Firchau, Kreis Schlochau, 40 różnych nazwisk z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Firschau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 46 wpisów z miejscem Firchau, Kreis Schlochau, 40 różnych nazwisk z imieniem, 8 ze słowem „tot”. Także z przekręconą nazwą, na przykład Firschau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 83. [„Die Presse”, Toruń, nr 89, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_089_168335/page/n1) · DE  
    Wiadomość z Człuchowa z 13 kwietnia: sprzedaż majątku Bruchmühle — Odczyt ze skanu · XII 2026
