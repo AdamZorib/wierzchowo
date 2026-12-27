@@ -12,7 +12,9 @@ Nad strugą mieszkano na długo przed Krzyżakami. Archeolodzy zapisali tu ponad
 
 ### Heyne od wdowy
 
-Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) obiecał pierwszemu sołtysowi ziemię i prawa. O dokumencie nikt nie wspomina. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur nazywał się najpewniej Dietrich von Lichtenhain i rządził w latach 1323–1326. [75](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379)
+Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) obiecał pierwszemu sołtysowi przywilej. Czy go wtedy spisano, nie wiemy. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dokument z 1372 roku nazywa tego komtura Ditterich von Lichtenhagen. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej Dietrich von Lichtenhain, komtur z lat 1323–1326. [75](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-95)
 
 22 lipca 1372 roku inny komtur, Heinrich von Grobitz, to naprawił. Co obiecano, dowiedział się od ludzi, którzy żyli tu najdłużej. Na ich słowo dał przywilej sołtysowi Heynemu, zwanemu „od wdowy”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -20,9 +22,9 @@ Wieś założono najpewniej w latach dwudziestych XIV wieku. Ówczesny [komtur]
 
 Druk z 1921 roku. „Von erbarn altsessenen luten” znaczy „od czcigodnych, dawno osiadłych ludzi”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Wieś miała 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Cztery dostał pleban, „wszystkim wiernym duszom ku pociesze”. Od każdego czynszowego łanu trzeba było oddać pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna), dwie kury, owies i trzy dni pracy przy sianie. Sołtys mógł łowić ryby za własnym podwórzem, wędką albo saczkiem. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś miała 64 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Cztery dostał pleban, „wszystkim wiernym duszom ku pociesze”. Od każdego czynszowego łanu trzeba było oddać pół [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna), dwie kury i trzy dni pracy przy sianie. Owies dawano z każdego łanu, także z wolnego. Sołtys mógł łowić ryby za własnym podwórzem, wędką, więcierzem albo saczkiem. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi sędzia Kunke Zcenge. Wśród świadków był Rudiger z Lessin, pisarz komtura. Był chyba także plebanem w sąsiednim Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Spisano też granice, wieś po wsi, aż do jeziora. Osiem łanów miał we wsi sędzia Kunke Zcenge. Wśród świadków był Rudiger z Lessin, pisarz komtura. Był także plebanem w sąsiednim Bukowie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Woda przerwała groblę
 
@@ -128,6 +130,12 @@ Zmarł w 1881 roku. Dzień wcześniej zasłabł pod koniec mszy we własnej ka
 
 ## 1871–1918 · Dworzec na dwóch gruntach
 
+### Dwanaście srebrnych groszy dziennie
+
+W 1870 roku budowano kolej z Piły w stronę Chojnic i Tczewa. Od 1 października pociągi miały jeździć tylko do Złotowa. W czerwcu Człuchów, Chojnice i inne miejscowości poprosiły, żeby otworzyć tor aż do Wierzchowa. Tu miała być stacja najbliższa Człuchowa. [160](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604543/page/n1)
+
+W grudniu między Piłą a Wierzchowem jeździły już pociągi robocze. Robotnicy na tej budowie pracowali od siódmej rano do piątej po południu. Dostawali dwanaście srebrnych groszy dziennie, czyli mniej niż pół talara. Most koło Wierzchowa budowano długo, ale miał być gotowy jeszcze w grudniu. [161](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604910/page/n2) Zwykli podróżni mieli pojechać dopiero prawie rok później. [84](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720)
+
 ### Cztery pociągi dziennie
 
 Jesienią 1871 roku urząd zapowiedział, że 15 listopada ruszy kolej ze Złotowa do Chojnic. Wydrukował też rozkład jazdy. Przez Wierzchowo miały jeździć cztery pociągi dziennie, po dwa w każdą stronę. Były mieszane, czyli wiozły ludzi i towary. Do Chojnic odjeżdżały o 9.55 i o 20.10. Jechały 25 minut. W stronę Piły odjeżdżały o 8.29 i o 18.44. [84](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720)
@@ -155,6 +163,8 @@ W 1874 roku zaczął też działać w Wierzchowie urząd stanu cywilnego. Zap
 ### Zderzenie na stacji
 
 20 marca 1875 roku na stacji zderzyły się dwa pociągi towarowe. Lokomotywa i kilka wagonów wypadły z szyn. Pięciu kolejarzy odniosło rany. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255) Pisała o tym gazeta w dalekim Lipsku.
+
+Berliński dziennik urzędowy podał inny dzień, 21 marca, i przyczynę wypadku. Było po szóstej rano. Pociągu z zachodu nie zahamowano na czas. Nie zatrzymał się na stacji i wpadł na drugi, który w tej samej chwili wjeżdżał ze wschodu. Poważnie ranny był jeden hamulcowy, czyli kolejarz od hamulców w wagonach. Ucierpieli też kierownik pociągu i trzej inni hamulcowi. Tor był zablokowany przez kilka godzin. Powtórzyła to 23 marca gazeta z Gdańska. [162](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659366/page/n1) Tygodnik z Lipska wyszedł dopiero 3 kwietnia i opisał wypadek krócej. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255) Dlatego najpewniej dobra jest data 21 marca.
 
 ![„Wypadki”](assets/zderzenie1875.webp)
 
@@ -370,13 +380,13 @@ Kilka dni później do tego samego obozu jechał korespondent gazety. Pociąg po
 
 ### Nowy kościół
 
-W 1923 roku, już po zmianie granic, Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano najpóźniej w czerwcu 1927 roku. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) Miał stanąć w skansenie w Pile, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Ewangelicy modlili się przy dworcu. Mieszkali tam urzędnicy i robotnicy, którzy przyjechali z nową granicą. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) W 1929 roku dostali trzy dzwony. Największy ważył 516 kilogramów. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
+W 1923 roku, już po zmianie granic, Wierzchowo dostało własną parafię. Pierwszym proboszczem był ksiądz Alojzy Wenda. Stary drewniany kościół rozebrano najpóźniej w czerwcu 1927 roku. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2F5Z45VR6WMNBTQFTQYNJ5I3TTVMMX4?issuepage=16) Gazety pisały, że zawieziono go do muzeum w Pile. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) Miał tam stanąć na nowo, ale nigdy do tego nie doszło. Nowy był gotowy w 1930 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Dla ewangelików zbudowano niewielki kościół przy dworcu. Mieszkali tam urzędnicy i robotnicy, którzy przyjechali z nową granicą. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71103171/page/n4/mode/1up) Atlas dziedzictwa Poewangelicku podaje, że 2 czerwca 1929 roku poświęcono tam trzy dzwony. Odlała je z brązu firma Schilling z Apoldy, miasta w Turyngii. Ważyły 516, 305 i około 195 kilogramów, a kosztowały razem 3512 marek. Na drugim był napis, że to dar parafii w Wierzchowie. Wisiały w małej wieżyczce na dachu. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html) Dziś ten budynek jest najpewniej kościołem katolickim. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
 
 ![Stary kościół](assets/kosciol1927.webp)
 
 Fotografia z albumu wydanego tuż przed budową nowego kościoła. [33](https://polona.pl/preview/ee21c10f-3cc7-4dd9-bfbc-b10c25afdd0c)
 
-Przed rozbiórką zrobiono staremu kościołowi zdjęcie. W czerwcu 1927 roku wydrukowała je gazeta z zachodu Niemiec. Podpis mówi, że kościół zbudowano z drewna w 1599 roku i że zawieziono go już do muzeum w Pile. Strona parafii podaje inną datę budowy, 1546 rok. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Wieża była w ostatnim czasie tak słaba, że dzwon wisiał obok kościoła, na drewnianym rusztowaniu. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) Gazeta nazwała ten kościół najstarszym w Niemczech. To nieprawda, wiele kościołów jest dużo starszych.
+Przed rozbiórką zrobiono staremu kościołowi zdjęcie. W czerwcu 1927 roku wydrukowała je gazeta z zachodu Niemiec. Podpis mówi, że kościół zbudowano z drewna w 1599 roku, że niedawno go rozebrano i zawieziono do muzeum w Pile i że ma tam stanąć na nowo. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) Historia parafii, wydrukowana w 2009 roku, podaje inną datę budowy, 1546 rok. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Wieża była w ostatnim czasie tak słaba, że dzwon wisiał obok kościoła, na drewnianym rusztowaniu. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6) Gazeta nazwała ten kościół najstarszym w Niemczech. To nieprawda, wiele kościołów jest dużo starszych.
 
 ![Kościół przed rozbiórką](assets/u_kosciol1927.webp)
 
@@ -586,6 +596,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 IX 1869** — Termin licytacji młyna małżeństwa Jacoby. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13)
 
+**VI 1870** — Prośba, żeby otworzyć kolej aż do Wierzchowa. [160](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604543/page/n1)
+
+**XII 1870** — Do Wierzchowa jeżdżą pociągi robocze. [161](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604910/page/n2)
+
 **15 XI 1871** — Według zapowiedzi rusza kolej ze Złotowa do Chojnic. [84](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720)
 
 **1872** — Order dla nauczyciela Escha. [14](https://www.digitale-sammlungen.de/de/view/bsb11045373?page=262)
@@ -596,7 +610,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 II 1874** — Ewangelicy z dworca trafiają do parafii w Człuchowie. [16](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=153)
 
-**20 III 1875** — Zderzenie pociągów towarowych. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255)
+**20/21 III 1875** — Zderzenie pociągów towarowych. Gazety podają dwie daty. [18](https://www.digitale-sammlungen.de/de/view/bsb11307652?page=255) [162](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659366/page/n1)
 
 **V 1878** — Druk statutu: staw młyński ma zniknąć. [148](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0)
 
@@ -637,6 +651,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1927** — Gazeta pokazuje zdjęcie starego kościoła, już rozebranego. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G7SSDONPC3X6JXGSXSAQH2PJCLI4UZJI?issuepage=6)
 
 **13 II 1929** — Pociąg grzęźnie w zaspie w drodze do Brzeźna. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UMLQPAV4FEXD7HKSAXELH7KKLVHZKQC?issuepage=6)
+
+**2 VI 1929** — Poświęcenie trzech dzwonów dla ewangelików przy dworcu. [5](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo.html)
 
 **3 XII 1929** — W nocy przejeżdża pociąg z 401 Niemcami z Rosji. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOSB76PCGIEYP2SJNS7656R6AMMPJKOF?issuepage=1)
 
@@ -1311,6 +1327,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 159. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
    S. 12: „Zaczęło się od Hubala”, Stowarzyszenie Miłośników Kawalerii Polskiej w Wierzchowie. — Tekst rozpoznany maszynowo · XII 2026
 
+160. [„Danziger Zeitung”, nr 6121, 18 VI 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604543/page/n1) · DE  
+   S. 2, list ze Złotowa z 17 czerwca: prośba, żeby otworzyć kolej aż do Wierzchowa (Firchau) — Odczyt ze skanu · XII 2026
+
+161. [„Danziger Zeitung”, nr 6429, 15 XII 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604910/page/n2) · DE  
+   S. 3, list z Chojnic z 14 grudnia: płaca i godziny pracy przy budowie kolei, pociągi robocze i most koło Wierzchowa (Firchau) — Odczyt ze skanu · XII 2026
+
+162. [„Danziger Zeitung”, nr 9036, 23 III 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659366/page/n1) · DE  
+   S. 2, za „Reichsanzeigerem”: zderzenie pociągów na stacji Firchau 21 marca i jego przyczyna — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1372–1635 znamy z wydań drukowanych, nie z oryginałów. Zapis o transporcie z 1941 roku pochodzi z raportu dowódcy eskorty. Znamy go z odpisu, który w 2011 roku ogłosiła Ingrid Schupetta. Tygodnik „Ostland” był pismem propagandowym. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1372–1635 znamy z wydań drukowanych, nie z oryginałów. Zapis o transporcie z 1941 roku pochodzi z raportu dowódcy eskorty. Znamy go z odpisu, który w 2011 roku ogłosiła Ingrid Schupetta. Tygodnik „Ostland” był pismem propagandowym. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Wierzchowa, w: Ziemia Czarne, https://adamzorib.github.io/wierzchowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
