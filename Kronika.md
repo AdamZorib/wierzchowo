@@ -110,7 +110,7 @@ W październiku 1853 roku młyn Rosenowów znów był na sprzedaż. Miał 858 
 
 Ogłoszenie z 11 października 1853 roku: młyn Rosenowów z 858 morgami ziemi, wycena 19 815 talarów. „Firchau” to Wierzchowo. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MKUGPSIKJBDRJVAOSWUIS3C25GW2KTQ7?issuepage=3)
 
-W 1869 roku młyn miał już kupiec Baer Jacoby i jego żona Bertha z domu Horrwitz. Sąd wycenił go na 32 154 talary i 15 srebrnych groszy i wyznaczył licytację na 9 września. Szukał też ludzi, którym należały się pieniądze, a nie znał ich adresu. Byli wśród nich spadkobiercy młynarza Tonna i dzierżawca młyna Wilhelm Fleischfresser. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13) O kupcu Jacobim i jego żonie Bercie pisze też kronika [Jęcznik](https://adamzorib.github.io/jeczniki/). To najpewniej ci sami ludzie.
+W 1869 roku młyn miał już kupiec Baer Jacoby i jego żona Bertha z domu Horrwitz. Sąd wycenił go na 32 154 talary i 15 srebrnych groszy i wyznaczył licytację na 9 września. Szukał też ludzi, którym należały się pieniądze, a nie znał ich adresu. Byli wśród nich spadkobiercy młynarza Tonna i dzierżawca młyna Wilhelm Fleischfresser. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWAMBNFPQ4CWLOXL4BS4J3UVVGJ6ZOTF?issuepage=13) O kupcu Jacobim i jego żonie Bercie pisze też kronika [Jęcznik](https://adamzorib.github.io/jeczniki/). To najpewniej ci sami ludzie. Pod koniec 1868 roku sąd ogłosił [upadłość Baera Jacobiego](https://adamzorib.github.io/czluchow/#bankruci1869) z Człuchowa.
 
 ### Georg Jeschke
 
