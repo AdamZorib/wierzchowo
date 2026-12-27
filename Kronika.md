@@ -514,6 +514,12 @@ W 2003 roku szkoła w Wierzchowie była największa w gminie Człuchów. Raz
 
 Jesienią 2005 roku uczniowie z Wierzchowa i [Bukowa](https://adamzorib.github.io/bukowo/) nazbierali dla leśnych zwierząt blisko 2,4 tony żołędzi i kasztanów. Klasa piąta „a” z Wierzchowa przyniosła 541 kilogramów, najwięcej ze wszystkich. Myśliwi obiecali szkole łącze internetowe i sprzęt sportowy. Dwie najlepsze klasy miały zimą pojechać na kulig. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
+### Mundury i szable
+
+Wiosną 2007 roku zebrali się w Wierzchowie miłośnicy kawalerii, czyli wojska na koniach. W lipcu założyli stowarzyszenie „Hubal”. Jesienią miało 23 członków, kobiety i mężczyzn w różnym wieku. Uczyli się jeździć konno, także po ułańsku, i brali udział w pokazach bitwy pod Krojantami. Zbierali mundury z czasów drugiej wojny światowej, szable i kulbaki, czyli wojskowe siodła. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+
+Gazeta zapytała, skąd to wszystko mają. „To wiedza znana tylko członkom”, śmiał się prezes. Potem dodał, że rzeczy odkupują, remontują i przerabiają, a jak miały wyglądać, sprawdzają w źródłach historycznych i w internecie. Zapraszali też tych, którzy jeszcze nie umieli jeździć. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+
 ### Po Domu Dziecka
 
 W 2009 roku Dom Dziecka przeniósł się do Człuchowa, a część dzieci do Czarnego. W Wierzchowie mieszkało wtedy 78 dzieci. Nowe przepisy pozwalały na trzydzieści w jednym budynku. Dzieci miały odtąd mieszkać w grupach po dziesięcioro, „na kształt dużego rodzeństwa”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
@@ -669,6 +675,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 IX 2003** — Rusza kotłownia na słomę. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74585)
 
 **Jesień 2005** — Uczniowie zbierają ponad dwie tony żołędzi i kasztanów. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
+
+**VII 2007** — Powstaje stowarzyszenie miłośników kawalerii. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
 **2009** — Dom Dziecka przenosi się do Człuchowa i Czarnego. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
 
@@ -1299,6 +1307,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 158. [„Głos Koszaliński”, nr 250 (6371), 6 IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71989) · PL  
    S. 5: „Na inwestycje nie szczędzić pieniędzy...”, gospodarstwo w Wierzchowie w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+159. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
+   S. 12: „Zaczęło się od Hubala”, Stowarzyszenie Miłośników Kawalerii Polskiej w Wierzchowie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
