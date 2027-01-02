@@ -534,6 +534,10 @@ Wiosną 2007 roku zebrali się w Wierzchowie miłośnicy kawalerii, czyli wojs
 
 Gazeta zapytała, skąd to wszystko mają. „To wiedza znana tylko członkom”, śmiał się prezes. Potem dodał, że rzeczy odkupują, remontują i przerabiają, a jak miały wyglądać, sprawdzają w źródłach historycznych i w internecie. Zapraszali też tych, którzy jeszcze nie umieli jeździć. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
+### Zawsze późną jesienią
+
+Od około 2001 roku małżeństwo ze Sztokholmu przyjeżdżało co roku do Domu Dziecka. Wyjechali z Polski z powodu stanu wojennego. Pojawiali się zawsze późną jesienią i zawsze coś przywozili. W listopadzie 2007 roku było to dwa tysiące euro. Pieniądze i pluszowe maskotki dali właściciele firmy ze Sztokholmu, która szyła misie. Dyrektorka mówiła, że od sześciu lat nie musi się martwić o zimowe buty i kurtki dla dzieci. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271) To samo małżeństwo pomagało też [Debrznu](https://adamzorib.github.io/debrzno/#szwecja2002).
+
 ### Po Domu Dziecka
 
 W 2009 roku Dom Dziecka przeniósł się do Człuchowa, a część dzieci do Czarnego. W Wierzchowie mieszkało wtedy 78 dzieci. Nowe przepisy pozwalały na trzydzieści w jednym budynku. Dzieci miały odtąd mieszkać w grupach po dziesięcioro, „na kształt dużego rodzeństwa”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
@@ -701,6 +705,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jesień 2005** — Uczniowie zbierają ponad dwie tony żołędzi i kasztanów. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
 **VII 2007** — Powstaje stowarzyszenie miłośników kawalerii. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+
+**XI 2007** — Małżeństwo ze Sztokholmu przywozi Domowi Dziecka dwa tysiące euro. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271)
 
 **2009** — Dom Dziecka przenosi się do Człuchowa i Czarnego. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
 
@@ -1346,6 +1352,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 163. [„Głos Pomorza”, nr 36 (11376), 11–12 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
    S. 1: „O »okrągłym stole« powiedzieli nam”, wypowiedź rolnika. — Tekst rozpoznany maszynowo · I 2027
+
+164. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 23 XI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82271) · PL  
+   S. 2: „Polonia nie zapomniała o dzieciach”, dary dla Domu Dziecka. — Tekst rozpoznany maszynowo · I 2027
 
 ## O opracowaniu
 
