@@ -490,6 +490,10 @@ Inny klient chciał się w sklepie schronić przed ulewą. Nie dał rady wejś�
 
 Zimą 1985/1986 mieszkańcy Dworca zrobili sobie lodowisko. Skończyli też budowę wiejskiego stadionu. Pracowali w [czynie społecznym](https://adamzorib.github.io/czarne/slownik.html#czyn). Gazeta podała, że ich praca była warta dwa miliony złotych. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
+### „Nie jestem optymistą”
+
+W lutym 1989 roku władza i opozycja zaczęły rozmowy przy okrągłym stole. „Głos Pomorza”, gazeta partii, zapytał o nie rolnika z Wierzchowa. Oglądał początek obrad w telewizji i śledził, co dalej. „Nie jestem optymistą”, powiedział. Bał się, że na wsi powstanie za dużo organizacji i że więcej będzie tych, którzy chcą rządzić, niż tych, którzy pracują na roli. Liczył jednak, że stół rozwiąże wiele dawnych kłopotów. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
+
 ### Domy kolejarzy
 
 W 2000 roku na Dworcu mieszkało w kolejowych domach około 700 osób. Mieszkańcy skarżyli się, że kolej nie robiła remontów od piętnastu lat. Na ścianach wciąż było widać ślady wojennych kul. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876)
@@ -551,6 +555,8 @@ W 2025 roku wieś miała 302 mieszkańców, a Dworzec 535. [1](https://pl.wik
 28 czerwca 2024 roku. Fot. Stiopa, CC BY 4.0, zdjęcie zmniejszono. [53](https://commons.wikimedia.org/wiki/File:Stiopa-Wierzchowo_Cz%C5%82uchowskie.jpg)
 
 Z dawnego folwarku zostały zabudowania, kuźnia i „sześciorak”, dom dla sześciu rodzin z 1891 roku. Wszystko to jest w wykazie zabytków gminy. [62](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
+Są w nim też trzy cmentarze. [62](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Jeden z nich, ewangelicki, leży według atlasu poza wsią. W 1992 roku zostały po nim dwie mogiły i fundamenty muru. Nagrobków już nie było. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html)
 
 ## Kalendarium
 
@@ -685,6 +691,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 IV 1983** — Bułki pod ladą. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388)
 
 **Zima 1985/1986** — Mieszkańcy Dworca robią lodowisko. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
+
+**II 1989** — Gazeta pyta rolnika z Wierzchowa o okrągły stół. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914)
 
 **XI 2001** — Holendrzy przywożą jedenaście ton darów. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618)
 
@@ -866,7 +874,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Dzwony z Apoldy 1929, wizytacje 1653 i 1695, ludność 1818–1925; podaje swoje źródła. — Opracowanie wtórne · odczyt XII 2026
 
 6. [Wierzchowo – cmentarz ewangelicki, atlas poewangelicku.pl, 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/wierzchowo-cmentarz.html) · PL  
-   Karta cmentarza z 30 IX 1992, dwie mogiły przy drodze do młyna w Łężku; kataster z 20 II 1773. — Opracowanie wtórne · odczyt XII 2026
+   Karta cmentarza z 30 IX 1992, dwie mogiły i fundamenty muru; kataster z 20 II 1773. — Opracowanie wtórne · odczyt XII 2026
 
 7. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 95](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 110–111 (obrazy 132–133): Człuchów, 22 VII 1372, przywilej komtura Heinricha von Grobitz dla sołtysa Heynego „der witwen genant”. — Odczyt ze skanu · XII 2026
@@ -1335,6 +1343,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [„Danziger Zeitung”, nr 9036, 23 III 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659366/page/n1) · DE  
    S. 2, za „Reichsanzeigerem”: zderzenie pociągów na stacji Firchau 21 marca i jego przyczyna — Odczyt ze skanu · XII 2026
+
+163. [„Głos Pomorza”, nr 36 (11376), 11–12 II 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3914) · PL  
+   S. 1: „O »okrągłym stole« powiedzieli nam”, wypowiedź rolnika. — Tekst rozpoznany maszynowo · I 2027
 
 ## O opracowaniu
 
